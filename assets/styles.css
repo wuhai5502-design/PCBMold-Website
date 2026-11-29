@@ -88,8 +88,8 @@ a:hover > .arrow, .journey-card:hover .arrow { transform: translateX(3px); }
 .mark-enclosure::after { inset: 15px 13px 14px; border-radius: 1px; }
 .mark-files::before { inset: 9px 12px 9px 11px; border-radius: 2px; }
 .mark-files::after { inset: 15px 16px 16px 15px; border-left: 0; border-right: 0; }
-.mark-concept::before { inset: 9px 10px 11px; border-radius: 50% 50% 48% 48%; }
-.mark-concept::after { inset: auto 15px 8px; border-width: 0 0 2px; }
+.mark-new::before { inset: 9px 10px 11px; border-radius: 50% 50% 48% 48%; }
+.mark-new::after { inset: auto 15px 8px; border-width: 0 0 2px; }
 .capability-band { padding: 73px 0 78px; background: var(--soft); border-block: 1px solid var(--line); }
 .service-card { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
 .card-media { overflow: hidden; display: block; aspect-ratio: 16/10; background: #e2eae4; }
