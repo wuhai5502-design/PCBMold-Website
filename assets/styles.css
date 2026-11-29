@@ -126,6 +126,7 @@ a:hover > .arrow, .journey-card:hover .arrow { transform: translateX(3px); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
 .footer-grid h2 { font-size: 1rem; letter-spacing: -.02em; margin-bottom: 11px; }
 .footer-grid p { margin-top: 11px; max-width: 30ch; }
+.footer-grid .footer-contact { font-size: .88rem; line-height: 1.65; max-width: 36ch; }
 .footer-grid div:not(:first-child) a { display: block; width: fit-content; }
 .footer-grid a:not(.brand), .footer-bottom a { color: var(--muted); font-size: .92rem; text-decoration: none; margin-bottom: 5px; overflow-wrap: anywhere; }
 .footer-grid a:hover, .footer-bottom a:hover { text-decoration: underline; }
