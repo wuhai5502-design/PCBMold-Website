@@ -3,15 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Request an Electronics Project Quote | PCBMold</title>
-  <meta name="description" content="Prepare a project brief for a custom PCB, enclosure or full assembly quote.">        
-    
-    
-    
-    
-    
-    
-      <meta name="theme-color" content="#f7f9f6">
+  <title>Request a Quote | PCBMold</title>
+  <meta name="description" content="Tell PCBMold your email and a short project summary. We will reply with the next steps for your PCB, enclosure or assembly project.">
+  <meta name="theme-color" content="#f7f9f6">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/site.js" defer></script>
@@ -51,81 +45,57 @@
 </head>
 <body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
-      <header class="site-header"><div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a>      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="index.html#capabilities" >Capabilities</a>
-                  <a href="project-cases.html" >Project Cases</a>
-        <a href="index.html#oem-odm" >OEM / ODM</a>
-        <a href="news.html" >News</a>
-                  <a href="engineering-guides.html" >Engineering Guides</a>
-                <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>      </nav>
-    </div></header>
-    <main id="main" tabindex="-1"><section class="container page-intro quote-intro">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Request a Quote</span></nav>  <h1>Request a Quote</h1>
-  <p>Prepare a project brief for your PCB, enclosure or assembly quote.</p>
-</section>
-<section class="container quote-grid">
-  <form class="quote-form" method="post" action="request-a-quote.html" data-project-brief>
-            <fieldset><legend>Project scope</legend>
-      <div class="form-grid">
-        <label class="span-all">Where are you starting?
-          <select name="mode" required><option value="">Select a starting point</option><option value="enclosure">I need an enclosure for my PCB</option><option value="files">I have PCB and enclosure files</option><option value="newproduct">I am developing a new product</option></select>
-        </label>
-        <label>Service needed
-          <select name="service" required><option value="integrated" selected>PCB + enclosure</option><option value="pcb">PCB fabrication / assembly</option><option value="enclosure">Enclosure design / manufacturing</option><option value="box">Box build assembly</option><option value="unsure">Help me scope the project</option></select>
-        </label>
-        <label>Stage
-          <select name="stage"><option value="newproduct">New product</option><option value="prototype">Prototype</option><option value="pilot">Pilot build</option><option value="production">Production</option><option value="unsure" selected>Still deciding</option></select>
-        </label>
-        <label>Prototype quantity<input name="proto_qty" maxlength="32" placeholder="e.g. 5 units" value=""></label>
-        <label>Estimated production quantity<input name="production_qty" maxlength="32" placeholder="e.g. 1,000 units" value=""></label>
-        <label>Target delivery date<input name="date_target" type="date" value=""></label>
-        <label class="span-all">Project details <span class="required" aria-label="required">*</span>
-          <textarea name="details" rows="5" minlength="10" maxlength="4000" required placeholder="Describe the product, key dimensions, required features and what you want delivered."></textarea>
-        </label>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a>    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#capabilities">Capabilities</a>
+      <a href="project-cases.html">Project Cases</a>
+      <a href="index.html#oem-odm">OEM / ODM</a>
+      <a href="news.html">News</a>
+      <a href="engineering-guides.html">Engineering Guides</a>
+      <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </div></header>
+  <main id="main" tabindex="-1"><section class="container page-intro quote-intro">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Request a Quote</span></nav>
+    <h1>Request a Quote</h1>
+    <p>Send your email and a short project summary. We will reply with the next steps.</p>
+  </section>
+  <section class="container quote-grid">
+    <form class="quote-form" action="mailto:sales@pcbmold.com" method="post" data-project-brief>
+      <fieldset><legend>Your project</legend>
+        <div class="form-grid">
+          <label class="span-all">Work email <span class="required" aria-label="required">*</span>
+            <input name="email" type="email" maxlength="160" autocomplete="email" placeholder="you@company.com" required>
+          </label>
+          <label class="span-all">Project summary <span class="required" aria-label="required">*</span>
+            <textarea name="details" rows="7" minlength="10" maxlength="4000" required placeholder="A few sentences are enough: product type, PCB or enclosure needs, quantity and target date."></textarea>
+          </label>
+        </div>
+      </fieldset>
+      <div class="form-actions">
+        <button type="submit" class="button" data-send-brief>Email Your Project <span class="arrow" aria-hidden="true">→</span></button>
+        <a href="privacy.html">Privacy &amp; file handling</a>
       </div>
-    </fieldset>
-    <fieldset><legend>Engineering files</legend>
-      <p class="field-note">Include any drawings, BOM or board models when you share your brief.</p>      <label class="checkbox"><input type="checkbox" name="nda" value="1" > I’d like to arrange an NDA before sharing files.</label>
-    </fieldset>
-    <fieldset><legend>Contact details</legend>
-      <div class="form-grid">
-        <label>Your name *<input name="name" maxlength="100" autocomplete="name" required value=""></label>
-        <label>Work email *<input name="email" type="email" maxlength="160" autocomplete="email" required value=""></label>
-        <label>Company<input name="company" maxlength="120" autocomplete="organization" value=""></label>
-        <label>Country or region<input name="country" maxlength="90" autocomplete="country-name" value=""></label>
-      </div>
-    </fieldset>
-    <div class="form-actions">
-              <button type="submit" class="button" disabled data-download-brief>Download Project Brief <span class="arrow" aria-hidden="true">→</span></button>
-        <noscript><p>Enable JavaScript to generate a project brief in your browser.</p></noscript>
-            <a href="privacy.html">Privacy &amp; file handling</a>
-    </div>
-    <p class="field-note" aria-live="polite" data-brief-result></p>  </form>
-  <aside class="quote-aside">
-    <div class="aside-card"><h2>What to prepare</h2><dl>
-      <dt>PCB fabrication or assembly</dt><dd>Gerber and drill files, BOM and placement file.</dd>
-      <dt>Enclosure</dt><dd>STEP model, measured board photos or a drawing showing mounting and connectors.</dd>
-      <dt>Box build</dt><dd>Assembly drawings, wiring details and the tests you want included.</dd>
-    </dl></div>
-    <div class="aside-card">
-              <h2>Your project brief</h2><p>Save the brief as a text file and send it with any engineering attachments to <a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a>, or call <a href="tel:+8613927498231">+86 139 2749 8231</a>.</p>
-                  </div>
-  </aside>
-</section>
+      <p class="field-note" aria-live="polite" data-brief-result></p>
+    </form>
+    <aside class="quote-aside">
+      <div class="aside-card"><h2>What happens next</h2><p>Send a short description of what you need. Our team will reply by email with the next steps.</p><p>Prefer chat? Use the WhatsApp button at the bottom right.</p><p><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+    </aside>
+  </section>
 </main>
-      <footer class="site-footer"><div class="container">
-      <div class="footer-grid">
-        <div><a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a><p>Custom circuit boards, enclosures and finished electronics assemblies.</p><p class="footer-contact">Shenzhen Xinjiahong Technology Co., Ltd.<br>深圳市歆佳鸿科技有限公司<br>No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China<br>深圳市龙岗区坂田街道坂田社区天安路38号<br><a href="tel:+8613927498231">+86 139 2749 8231</a></p></div>
-        <div><h2>Capabilities</h2>
-          <a href="pcb-assembly.html">PCB &amp; PCBA</a><a href="custom-electronics-enclosures.html">Custom Enclosures</a><a href="box-build-assembly.html">Box Build Assembly</a><a href="index.html#oem-odm">OEM / ODM</a>        </div>
-        <div><h2>Projects</h2>
-          <a href="news.html">News</a>
-          <a href="project-cases.html">Project Cases</a><a href="engineering-guides.html">Engineering Guides</a>          <a href="request-a-quote.html">Request a Quote</a>
-                  </div>
-      </div>
-      <div class="footer-bottom"><span>© 2026 PCBMold</span><a href="privacy.html">Privacy &amp; File Handling</a></div>
-    </div></footer>
-  </body>
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div><a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a><p>Custom circuit boards, enclosures and finished electronics assemblies.</p><p class="footer-contact">Shenzhen Xinjiahong Technology Co., Ltd.<br>深圳市歆佳鸿科技有限公司<br>No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China<br>深圳市龙岗区坂田街道坂田社区天安路38号<br><a href="tel:+8613927498231">+86 139 2749 8231</a><br><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+    <div><h2>Capabilities</h2>
+      <a href="pcb-assembly.html">PCB &amp; PCBA</a><a href="custom-electronics-enclosures.html">Custom Enclosures</a><a href="box-build-assembly.html">Box Build Assembly</a><a href="index.html#oem-odm">OEM / ODM</a>
+    </div>
+    <div><h2>Projects</h2>
+      <a href="news.html">News</a><a href="project-cases.html">Project Cases</a><a href="engineering-guides.html">Engineering Guides</a><a href="request-a-quote.html">Request a Quote</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 PCBMold</span><a href="privacy.html">Privacy &amp; File Handling</a></div>
+</div></footer>
+<a class="whatsapp-pill" href="https://wa.me/8613927498231" target="_blank" rel="noopener" aria-label="Chat with PCBMold on WhatsApp">WhatsApp</a>
+</body>
 </html>
