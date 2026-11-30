@@ -5,6 +5,8 @@
 ## Main pages
 
 - [Home](https://www.pcbmold.com/)
+- [News](https://www.pcbmold.com/news.html)
+- [From Idea to Finished Unit](https://www.pcbmold.com/news-full-process-solution.html)
 - [OEM / ODM support](https://www.pcbmold.com/#oem-odm)
 - [Project cases](https://www.pcbmold.com/project-cases.html)
 - [Engineering guides](https://www.pcbmold.com/engineering-guides.html)
