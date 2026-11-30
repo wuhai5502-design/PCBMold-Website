@@ -84,13 +84,7 @@
     <p>Send your email and a short project summary. We will reply with the next steps.</p>
   </section>
   <section class="container quote-grid">
-    <form class="quote-form" action="https://formsubmit.co/sales@pcbmold.com" method="POST" autocomplete="on">
-      <input type="hidden" name="_subject" value="New project inquiry from PCBMold website">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_replyto" value="email">
-      <input type="hidden" name="_next" value="https://www.pcbmold.com/thanks.html">
-      <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+    <form class="quote-form" autocomplete="on" data-project-brief>
       <fieldset><legend>Your project</legend>
         <div class="form-grid">
           <label class="span-all">Work email <span class="required" aria-label="required">*</span>
@@ -105,10 +99,10 @@
         <button type="submit" class="button">Send Project Inquiry <span class="arrow" aria-hidden="true">→</span></button>
         <a href="privacy.html">Privacy &amp; file handling</a>
       </div>
-      <p class="field-note">Your email and project summary are sent directly to our team.</p>
+      <p class="field-note" aria-live="polite" data-form-result>We will reply within 24 hours after receiving your email.</p>
     </form>
     <aside class="quote-aside">
-      <div class="aside-card"><h2>What happens next</h2><p>Send a short description of what you need. Our team will reply by email with the next steps.</p><p>Prefer chat? Use the WhatsApp button at the bottom right.</p><p><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+      <div class="aside-card"><h2>What happens next</h2><p>Send a short description of what you need. We will reply within 24 hours after receiving your email.</p><p>Prefer chat? Use the WhatsApp button at the bottom right.</p><p><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
     </aside>
   </section>
 </main>
