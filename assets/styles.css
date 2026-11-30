@@ -342,5 +342,6 @@ input[readonly] { background: var(--paper); }
 }
 
 .article-meta { margin-top: 8px; color: var(--muted); font-size: .85rem; }
+.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 .footer-heading { margin: 0 0 10px; font-weight: 700; color: var(--ink); font-size: 1rem; }
