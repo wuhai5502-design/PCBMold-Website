@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>PCBMold Updates</title>
+    <link>https://www.pcbmold.com/</link>
+    <description>Custom PCBs, enclosures, box build assembly and OEM / ODM manufacturing from PCBMold.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Custom PCBs, Enclosures and Assembly</title>
+      <link>https://www.pcbmold.com/</link>
+      <guid>https://www.pcbmold.com/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>PCB fabrication, enclosure manufacturing and box build assembly in one manufacturing project.</description>
+    </item>
+    <item>
+      <title>OEM / ODM Support</title>
+      <link>https://www.pcbmold.com/#oem-odm</link>
+      <guid>https://www.pcbmold.com/#oem-odm</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Manufacturing to approved files and development from new product requirements.</description>
+    </item>
+    <item>
+      <title>PCB Fabrication and Assembly</title>
+      <link>https://www.pcbmold.com/pcb-assembly.html</link>
+      <guid>https://www.pcbmold.com/pcb-assembly.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Bare boards, component sourcing and SMT assembly planned around the enclosure.</description>
+    </item>
+    <item>
+      <title>Custom Electronics Enclosures</title>
+      <link>https://www.pcbmold.com/custom-electronics-enclosures.html</link>
+      <guid>https://www.pcbmold.com/custom-electronics-enclosures.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Enclosure design and manufacturing choices for different stages and volumes.</description>
+    </item>
+    <item>
+      <title>Box Build Assembly</title>
+      <link>https://www.pcbmold.com/box-build-assembly.html</link>
+      <guid>https://www.pcbmold.com/box-build-assembly.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Board, housing, wiring and controls integrated into one assembly with an agreed test plan.</description>
+    </item>
+    <item>
+      <title>Design an Enclosure for an Existing PCB</title>
+      <link>https://www.pcbmold.com/design-enclosure-for-existing-pcb.html</link>
+      <guid>https://www.pcbmold.com/design-enclosure-for-existing-pcb.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Engineering guide covering fit, mounting and connector access for an existing board.</description>
+    </item>
+    <item>
+      <title>Compact IoT Controller</title>
+      <link>https://www.pcbmold.com/compact-iot-controller.html</link>
+      <guid>https://www.pcbmold.com/compact-iot-controller.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Controller assembly showing PCB mounting, connector openings and a two-part housing.</description>
+    </item>
+    <item>
+      <title>Project Cases</title>
+      <link>https://www.pcbmold.com/project-cases.html</link>
+      <guid>https://www.pcbmold.com/project-cases.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Electronics projects spanning boards, housings, tooling and assembly.</description>
+    </item>
+    <item>
+      <title>Engineering Guides</title>
+      <link>https://www.pcbmold.com/engineering-guides.html</link>
+      <guid>https://www.pcbmold.com/engineering-guides.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Engineering notes for enclosure fit, prototype checks and production planning.</description>
+    </item>
+  </channel>
+</rss>

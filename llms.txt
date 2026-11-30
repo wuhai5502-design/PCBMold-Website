@@ -1,0 +1,26 @@
+# PCBMold
+
+> Shenzhen Xinjiahong Technology Co., Ltd. provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production.
+
+## Main pages
+
+- [Home](https://www.pcbmold.com/)
+- [OEM / ODM support](https://www.pcbmold.com/#oem-odm)
+- [Project cases](https://www.pcbmold.com/project-cases.html)
+- [Engineering guides](https://www.pcbmold.com/engineering-guides.html)
+- [Request a quote](https://www.pcbmold.com/request-a-quote.html)
+- [Privacy and file handling](https://www.pcbmold.com/privacy.html)
+
+## Capabilities
+
+- [PCB fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): bare boards, component sourcing and SMT assembly.
+- [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html): enclosure design and manufacturing for PCBs.
+- [Box build assembly](https://www.pcbmold.com/box-build-assembly.html): board, housing, wiring and controls integrated into one assembly.
+- [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): fit, mounting and connector planning.
+- [Compact IoT controller](https://www.pcbmold.com/compact-iot-controller.html): controller assembly example showing PCB and housing integration.
+
+## Contact
+
+- Phone: +86 139 2749 8231
+- Address: No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China
+- Website: https://www.pcbmold.com/
