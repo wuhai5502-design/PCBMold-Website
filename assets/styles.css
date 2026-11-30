@@ -340,3 +340,7 @@ input[readonly] { background: var(--paper); }
   .flow-map { padding: 20px; }
   .flow-junction em { white-space: normal; text-align: center; }
 }
+
+.article-meta { margin-top: 8px; color: var(--muted); font-size: .85rem; }
+
+.footer-heading { margin: 0 0 10px; font-weight: 700; color: var(--ink); font-size: 1rem; }

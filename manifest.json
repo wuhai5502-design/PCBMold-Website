@@ -1,0 +1,13 @@
+{
+  "name": "PCBMold - OEM and ODM Electronics Manufacturing",
+  "short_name": "PCBMold",
+  "description": "Custom PCBs, enclosures, box build assembly and OEM / ODM electronics manufacturing.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f9f6",
+  "theme_color": "#17604e",
+  "icons": [
+    { "src": "assets/favicon.png", "sizes": "any", "type": "image/png" }
+  ]
+}

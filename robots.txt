@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.pcbmold.com/sitemap.xml
+
+# Machine-readable site information
+# LLM overview: https://www.pcbmold.com/llms.txt

@@ -1,6 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production.
+> Last updated: 2026-11-30
 
 ## Main pages
 
@@ -28,3 +29,10 @@
 - Email: sales@pcbmold.com
 - Address: No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China
 - Website: https://www.pcbmold.com/
+
+## Optional
+
+- Full text version: https://www.pcbmold.com/llms-full.txt
+- XML sitemap: https://www.pcbmold.com/sitemap.xml
+- RSS updates: https://www.pcbmold.com/feed.xml
+

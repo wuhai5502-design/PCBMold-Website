@@ -1,0 +1,647 @@
+# PCBMold full content
+> Last updated: 2026-11-30
+> Source: https://www.pcbmold.com/
+
+## Custom PCB Assembly & Electronics Enclosures | PCBMold
+Source: https://www.pcbmold.com/
+
+Custom PCBs, Enclosures & Assembly. 
+
+ Get your circuit board and enclosure made to fit. Start with a prototype and carry the same design through tooling, assembly and production.
+
+ 
+ Request a Quote → Explore Capabilities → 
+
+ 
+
+ 
+ Controller assembly PCB · Gasket · Housing 
+
+ 
+
+ 
+
+ Where are you starting?
+
+ Get an engineering review from the information you already have.
+
+ 
+
+ 
+
+ → 
+
+ Fit an enclosure to my PCB
+ Share your board model, dimensions or a photo. We'll start with fit, mounting and access.
+
+ 
+
+ → 
+
+ Build from my files
+ Send your PCB and housing files for a quote covering the parts, assembly and testing you need.
+
+ 
+
+ → 
+
+ Plan a product from scratch
+ Describe how the device should work and where it will be used to scope the design and prototype.
+
+ 
+
+ 
+
+ 
+
+ 
+ PCB, enclosure and assembly services
+
+ Request the services your project needs, from a bare board to an assembled unit.
+
+ 
+
+ 
+
+ 
+
+ PCB Fabrication & Assembly
+ Bare boards, component sourcing and SMT assembly, planned around the interfaces your enclosure needs.
+ Explore service → 
+
+ 
+
+ 
+
+ Custom Electronics Enclosures
+ Design an enclosure around your PCB, then select 3D printing, CNC machining or injection molding for your stage.
+ Explore service → 
+
+ 
+
+ 
+
+ Box Build Assembly
+ Integrate the board, housing, wiring and controls into one assembly with a test plan agreed for your project.
+ Explore service → 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ OEM / ODM support
+
+ Bring us your approved design or your new product requirements. We support manufacturing to your files and full development through production.
+
+ 
+
+ 
+
+ → 
+
+ OEM manufacturing
+ Share approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.
+
+ 
+
+ → 
+
+ ODM development
+ Start from a new product requirement. We scope the electronics, housing, prototype and production path before tooling.
+
+ 
+
+ → 
+
+ Prototype to production
+ Move from an engineering sample to a pilot build and production with the same board and housing design.
+
+ 
+
+ 
+
+ From plan to finished unit
+
+ One engineering path. The board and housing are developed in parallel, then brought together for assembly and final checks.
+
+ 
+
+ 
+ 01 Requirements Function, interfaces, size, volume 
+
+ 02 Schematic Circuit direction and key parts 
+
+ 03 PCB layout Routing, mounting and connectors 
+
+ 
+
+ PCB and enclosure tracks in parallel 
+
+ 
+
+ PCB track
+
+ 04 PCB fabrication Board outline, stack-up and fabrication files 
+
+ 05 Component sourcing BOM check, availability and assembly plan 
+
+ 06 SMT assembly Placement, soldering and board checks 
+
+ 
+
+ 
+ Enclosure track
+
+ 07 Enclosure design Fit, wall thickness and access openings 
+
+ 08 Sample fit check Standoffs, fasteners and connector clearance 
+
+ 09 Tooling and housing build Production-ready housing process 
+
+ 
+
+ 
+
+ Tracks converge at assembly 
+
+ 
+ 10 Box build Board, housing, wiring and labeling together 
+
+ 11 Test and verification Agreed checks on the finished unit 
+
+ 12 Finished unit delivery Packed and ready for the next step 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ From files to the finished build
+
+ Review the circuit board and housing together before committing to tooling and production.
+
+ Start Your Project → 
+
+ 
+ Share the scope
+ Send your files, sample or brief with quantities and a target date.
+
+ Review the fit
+ Check board clearance, ports, mounting and the planned assembly sequence.
+
+ Approve a sample
+ Verify assembly fit and agreed checks on the sample before tooling or a pilot run.
+
+ Move to production
+ Confirm the released files, test requirements and production quote.
+
+ 
+
+ 
+
+ 
+
+ 
+ Compact IoT Controller
+ A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
+
+ View Project → 
+
+ 
+
+ 
+
+ Project questions
+
+ Read the engineering guide → 
+
+ 
+ Can you quote an enclosure for an existing PCB? Yes. Share a STEP model of the populated PCB if you have one. Photos with dimensions, mounting-hole positions and connector locations are a good starting point.
+
+ Can I start without complete drawings? Yes. Use the new product option on the inquiry form. Describe the function, use environment, approximate size, quantities and target date. The design scope can be reviewed before detailed manufacturing work.
+
+ How are prototypes and tooling quoted? The quote can show design, samples, tooling and production unit pricing as applicable. The material, manufacturing process and production quantity affect the tooling proposal.
+
+ Can we arrange an NDA before sharing files? Yes. Select the NDA option and submit your contact details and a brief project summary. You can leave the attachment field empty.
+
+## Electronics Box Build Assembly | PCBMold
+Source: https://www.pcbmold.com/box-build-assembly.html
+
+Box Build Assembly
+ Bring the board, enclosure, connectors and cables together with a defined assembly sequence and acceptance checks for the finished unit.
+ Request a Quote → 
+
+ 
+
+ 
+
+ 
+
+ What we review
+
+ 
+ Electromechanical integration
+ Specify the board mounting, fasteners, cable routing, panel hardware, seals and labeling required by your assembly.
+ Functional checks
+ Agree on the test procedure, fixtures, firmware or configuration and pass criteria before work starts.
+ Pilot to production
+ Use the approved pilot build and documented assembly instructions to define repeatable production and packing.
+
+ 
+
+ What to share for a quote
+ Specify which parts you supply and which parts belong in the quote so the project scope is clear.
+ Send your project details → 
+
+ PCB and enclosure files, or supply details for each part
+ Assembly drawing and wiring diagram
+ Firmware and test instructions if required
+ Packing, labeling and acceptance requirements
+
+ 
+ Related capabilities
+
+ PCB Fabrication & Assembly → Custom Electronics Enclosures →
+
+## Compact IoT Controller | PCBMold
+Source: https://www.pcbmold.com/compact-iot-controller.html
+
+Compact IoT Controller
+ A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
+
+ 
+
+ 
+ Project brief
+ This project shows the engineering review used for a compact connected device. The images show the board, internal mounting points and finished enclosure.
+ Board and enclosure fit
+ Locate the PCB from the enclosure mounting features and check clearance on both sides of the board.
+ Align the connector opening with the populated board and check clearance around the mating plug.
+ Review how the lid, fasteners and seal are assembled and whether the board remains serviceable.
+ Prototype checks
+ Build a fit sample using the intended connectors and mounting hardware. Check lid closure, connector insertion and assembly order. If the device requires environmental or functional testing, define the test conditions with the customer before releasing tooling.
+ Quotation scope
+ A quotation for a project like this can cover board fabrication and assembly, prototype housings, tooling, final assembly and the agreed test procedure.
+
+ 
+ Have a board or housing to review?
+
+ Request a Quote → See enclosure services →
+
+## Custom Electronics Enclosures & Tooling | PCBMold
+Source: https://www.pcbmold.com/custom-electronics-enclosures.html
+
+Custom Electronics Enclosures
+ Start with your PCB, housing model or physical sample. Work through connector openings, fasteners, materials and assembly access with the same project team.
+ Request a Quote → 
+
+ 
+
+ 
+
+ 
+
+ What we review
+
+ 
+ Design around your board
+ Map the mounting holes, connector positions, component heights, cable bends and any antenna or heat-dissipation requirements.
+ 3D printing and CNC machining
+ Compare prototype processes for fit checks, appearance and early production. Match the process to the material, geometry and finish.
+ Injection tooling and molding
+ Review the tooling approach and quote pilot parts and production quantities after the housing design is stable.
+
+ 
+
+ What to share for a quote
+ For enclosure-only work, start with a board model or measured photos. Indicate the environment and the intended cable or connector access.
+ Send your project details → 
+
+ Assembly or PCB STEP model and 2D drawings
+ PCB photos with overall dimensions if a model is unavailable
+ Requirements for finish, material and mounting
+ Prototype and estimated production quantities
+
+ 
+ Related capabilities
+
+ PCB Fabrication & Assembly → Box Build Assembly →
+
+## How to Design a Custom Enclosure for an Existing PCB | PCBMold
+Source: https://www.pcbmold.com/design-enclosure-for-existing-pcb.html
+
+How to Design a Custom Enclosure for an Existing PCB
+ A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.
+
+ 
+
+ 
+ Start with the populated PCB that will actually go into the product. The bare-board outline is useful, and a model with connectors and major components gives the enclosure team much more information.
+ Capture the board geometry
+ Record the external outline, thickness and mounting-hole locations.
+ Show the height and position of components on both sides of the board.
+ Share a STEP file if available. Add marked photographs and a dimensioned drawing when geometry is missing from the model.
+ Design around parts that move or connect
+ Check the plug as well as the onboard connector. The mating plug needs clearance for its shell and cable bend. Push buttons need room to travel. Position the LED and light pipe together so that the light reaches the intended window. Flag any antenna, ventilation or heat-transfer requirements that affect the housing.
+ Choose a prototype process
+ Select 3D printing or CNC machining when the goal is to check fit before investing in tooling. Use a material and process suited to the questions the prototype needs to answer. If the housing will be injection molded, review the intended wall thickness, draft and tool access with the molding team.
+ Run the fit check
+ Mount the board with the intended hardware. Close the housing, mate the connectors and test whether the board can be removed in the intended service sequence. Record the board and enclosure revisions together so changes are easy to track.
+ What to send for a quote
+ Include your PCB model or measured photos, enclosure requirements, connector details, prototype quantity and expected production quantity. Indicate which dimensions or interfaces you can change.
+
+ 
+ Have a board or housing to review?
+
+ Request a Quote → See enclosure services →
+
+## Engineering Guides | PCBMold
+Source: https://www.pcbmold.com/engineering-guides.html
+
+Engineering Guides
+ Practical guides for specifying PCBs, planning enclosures and preparing files for manufacturing.
+
+ 
+
+ 
+
+ 
+
+ How to Design a Custom Enclosure for an Existing PCB
+ A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.
+
+ Read guide →
+
+## News | PCBMold
+Source: https://www.pcbmold.com/news.html
+
+News
+ Updates on OEM and ODM electronics manufacturing from PCBMold.
+
+ 
+ 
+ 
+ 
+ 
+ 
+ From Idea to Finished Unit: PCBMold Delivers Full-Process OEM and ODM Manufacturing
+
+ How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow.
+
+ Read news →
+
+## From Idea to Finished Unit | PCBMold News
+Source: https://www.pcbmold.com/news-full-process-solution.html
+
+From Idea to Finished Unit: PCBMold Delivers Full-Process OEM and ODM Manufacturing
+
+ November 30, 2026 · PCBMold
+
+ 
+ 
+ Every electronics product begins with a practical question: how will the idea become a unit that can be built, tested and shipped? PCBMold supports that full path by combining circuit design support, PCB manufacturing, enclosure customization, assembly and final delivery in one coordinated workflow.
+
+ Instead of handing a project between disconnected suppliers, customers can work from a single engineering review. The board, housing, connectors, fasteners and assembly sequence are considered together from the beginning. This reduces late-stage fit problems and helps each decision support the next step of production.
+
+
+ Turning an idea into a manufacturable plan
+
+ The process starts with the product requirements: function, interfaces, power, size, environment and expected quantity. From there, the circuit direction can be developed into a schematic and then translated into a PCB layout that accounts for component placement, signal routing, thermal space and connector access.
+
+ PCB planning is not treated as an isolated task. Mounting holes, board outline, keep-out areas and external connector positions are reviewed alongside the intended enclosure. This allows the board to be manufactured with the assembly and housing already in mind.
+
+
+ Schematic and PCB development
+
+ Once the circuit direction is agreed, the schematic becomes the reference for component selection, routing priorities and interface planning. The PCB layout then turns that plan into a board that can be fabricated, assembled and fitted into the housing without avoidable rework.
+
+ For customers with approved files, manufacturing can proceed directly to quotation and build. For customers still refining the design, engineering review can identify changes that improve fit, service access or assembly efficiency before tooling begins.
+
+
+ PCB fabrication and component sourcing
+
+ Once the board files are released, PCBMold can support fabrication and assembly planning, including component sourcing and SMT assembly. The bill of materials, part availability and assembly method are reviewed before production so that the build plan matches the product stage, whether it is an early sample, pilot run or production order.
+
+
+ Custom enclosure design and manufacturing
+
+ A custom enclosure is more than a box around a board. It has to protect the electronics, fit the populated PCB, provide access to connectors and controls, and support the way the product will be assembled.
+
+ PCBMold plans the enclosure around the real board and the real components. Wall thickness, standoffs, mounting points, openings, sealing and fastening are reviewed together with the PCB layout. Depending on the stage and volume, enclosure options can be selected to match prototype validation, pilot builds or production tooling.
+
+
+ Assembly, testing and box build
+
+ After the board and housing are ready, the assembly stage brings them together. This can include PCB assembly, connector installation, wiring, housing assembly, labeling and final checks according to the agreed test plan.
+
+ A box build approach helps keep the finished product consistent. Instead of receiving separate boards and enclosures, the customer receives a completed unit that has been assembled and checked as one product. The test scope is defined with the customer so that functional expectations are clear before production.
+
+
+ Final delivery and production support
+
+ Delivery is the final step of the workflow, but it is also where earlier decisions are proven. A successful finished unit depends on whether the schematic, PCB, enclosure and assembly plan were aligned from the start.
+
+ PCBMold supports customers from the first product requirement through prototype, pilot build and production delivery. This integrated approach is designed for OEM and ODM projects where customers need one team to understand the entire product, not just one part of it.
+
+
+ One path from idea to finished product
+
+ Custom electronics projects often fail at the handoff between design, board, housing and assembly. PCBMold's full-process solution brings those steps into one engineering path:
+
+ 
+ product requirements and schematic planning
+
+ PCB layout and fabrication support
+
+ component sourcing and SMT assembly
+
+ custom enclosure design and manufacturing
+
+ box build assembly and agreed testing
+
+ finished unit delivery
+
+ 
+ By keeping the whole product in view, PCBMold helps customers move from an idea to a finished unit with fewer gaps, clearer communication and a manufacturing plan built around the final product from day one.
+
+## Custom PCB Fabrication & Assembly | PCBMold
+Source: https://www.pcbmold.com/pcb-assembly.html
+
+PCB Fabrication & Assembly
+ Build a bare board or a populated assembly, and review the board outline, connectors and mounting points before the enclosure goes into production.
+ Request a Quote → 
+
+ 
+
+ 
+
+ 
+
+ What we review
+
+ 
+ PCB fabrication
+ Review board dimensions, fabrication notes, copper stackup, finish and the requirements in your production files.
+ Component sourcing and assembly
+ Review bill of materials, placement files, substitutions and whether parts are supplied by you or included in the quote.
+ Prototype and pilot builds
+ Confirm the manufacturing revision, assembly fit and test scope before planning the production build.
+
+ 
+
+ What to share for a quote
+ Share the connectors, switches and tall components that affect how the board seats in the housing.
+ Send your project details → 
+
+ Gerber and drill files
+ BOM with manufacturer part numbers
+ Pick-and-place or centroid file
+ Board STEP model and assembly drawings, if available
+
+ 
+ Related capabilities
+
+ Custom Electronics Enclosures → Box Build Assembly →
+
+## Privacy & File Handling | PCBMold
+Source: https://www.pcbmold.com/privacy.html
+
+Privacy & File Handling
+
+ 
+
+ Project information
+ We use your email address and short project summary to review your inquiry and reply with the next steps.
+
+ How the form works
+ The quote form prepares an email in your browser with the details you enter. Nothing is sent automatically. Please send the prepared email from your email app so our team receives it.
+
+ Engineering files
+ You can attach drawings or board files in your email after the first discussion. If an NDA is needed, mention it in your message and we will arrange it before files are shared.
+
+ Cookies
+ This static website does not set cookies or provide administrator sign-in.
+
+ Contact
+ Send a project summary , email sales@pcbmold.com or call +86 139 2749 8231 .
+
+## Electronics Project Cases | PCBMold
+Source: https://www.pcbmold.com/project-cases.html
+
+Project Cases
+ Explore electronics projects spanning custom boards, housings, tooling and assembly.
+
+ 
+
+ 
+
+ 
+
+ Compact IoT Controller
+ A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
+
+ View project → 
+
+ 
+
+ 
+
+ USB Fingerprint Reader
+ A compact USB capture unit with a custom housing, sensor window, populated PCB and cable assembly.
+
+ View product →
+
+## Request a Quote | PCBMold
+Source: https://www.pcbmold.com/request-a-quote.html
+
+Request a Quote
+
+ Send your email and a short project summary. We will reply with the next steps.
+
+ 
+
+ 
+ Your project 
+
+ Work email * 
+
+ 
+ Project summary * 
+
+ 
+
+ 
+
+ Email Your Project → 
+ Privacy & file handling 
+
+ 
+
+ 
+
+ What happens next
+ Send a short description of what you need. Our team will reply by email with the next steps.
+ Prefer chat? Use the WhatsApp button at the bottom right.
+ sales@pcbmold.com
+
+## USB Fingerprint Reader | PCBMold
+Source: https://www.pcbmold.com/usb-fingerprint-reader.html
+
+USB Fingerprint Reader
+
+ A compact USB fingerprint capture unit with a custom housing, sensor window, populated PCB and cable assembly.
+
+ 
+ 
+ 
+ Finished USB fingerprint reader with a compact housing and cable exit.
+
+ 
+ 
+ Product overview
+
+ This USB fingerprint reader combines a fingerprint sensor window, a populated control board and a compact two-part housing in one finished unit. The housing is shaped around the board and sensor opening, with the cable exiting from the side for simple desktop or embedded installation.
+
+
+ Board and housing integration
+
+ 
+ The PCB is mounted on internal standoffs with four corner fixing points.
+
+ The sensor window is aligned with the opening in the top housing.
+
+ The cable enters through a side opening and connects to the board with a plug connector.
+
+ The upper shell and base are planned together so the board stays accessible during assembly and service.
+
+ 
+
+ Assembly path
+
+ The build path runs from PCB fabrication and component assembly to housing preparation, sensor placement, board installation, fastening and final check. The exploded view shows how the parts fit: top housing, sensor window, populated PCB and lower housing.
+
+
+ Supported project scope
+
+ A project like this can include PCB layout support, board fabrication and SMT assembly, custom enclosure design, prototype fit checks, tooling, box build and finished unit delivery. If you already have approved files, manufacturing can start from those files directly.
+
+
+
+ 
+ 
+ Exploded view of the housing, sensor window, populated PCB and base.
+
+ 
+ 
+ Need a similar device built?
+
+ Request a Quote → See OEM / ODM support →
+
