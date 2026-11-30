@@ -42,8 +42,10 @@ if (briefForm) {
     const result = briefForm.querySelector('[data-form-result]');
     if (!result) return;
     result.textContent = '';
-    result.appendChild(document.createTextNode('Thank you. Your email draft is ready in a new tab. Please press Send. We will reply within 24 hours. '));
-    if (!opened) {
+    if (opened) {
+      result.appendChild(document.createTextNode('Thank you. Your email draft is ready in a new tab. Please press Send. We will reply within 24 hours.'));
+    } else {
+      result.appendChild(document.createTextNode('Thank you. Your browser blocked the new tab. Please use this link to send your email. We will reply within 24 hours. '));
       const fallback = document.createElement('a');
       fallback.href = draftUrl;
       fallback.target = '_blank';
