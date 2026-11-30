@@ -311,3 +311,30 @@ input[readonly] { background: var(--paper); }
 @keyframes whatsapp-blink { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .25; transform: scale(.8); } }
 @media (max-width: 640px) { .whatsapp-pill { right: 14px; bottom: 14px; padding: 12px 22px; font-size: 1rem; } }
 @media (prefers-reduced-motion: reduce) { .whatsapp-pill, .whatsapp-pill::before { animation: none; } }
+
+.flow-map { margin-top: 34px; padding: 28px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
+.flow-map-head { margin-bottom: 22px; }
+.flow-map-head h3 { font-size: 1.25rem; }
+.flow-map-head p { margin-top: 6px; color: var(--muted); }
+.flow-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.flow-node { position: relative; min-height: 118px; padding: 16px 16px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.flow-node > span { display: inline-block; margin-bottom: 6px; color: var(--green); font-size: .75rem; font-weight: 800; letter-spacing: .08em; }
+.flow-node strong { display: block; font-size: 1rem; }
+.flow-node small { display: block; margin-top: 5px; color: var(--muted); font-size: .82rem; line-height: 1.45; }
+.flow-row .flow-node:not(:last-child)::after { content: "→"; position: absolute; right: -16px; top: 46%; color: var(--green); font-weight: 800; }
+.flow-junction { display: flex; align-items: center; gap: 12px; margin: 20px 0; color: var(--muted); font-size: .78rem; }
+.flow-junction span { flex: 1; height: 1px; background: var(--line); }
+.flow-junction em { font-style: normal; white-space: nowrap; }
+.flow-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.flow-branch { padding: 18px; border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: var(--radius); background: var(--paper); }
+.flow-branch h4 { margin: 0 0 14px; font-size: .95rem; color: var(--green-deep); }
+.flow-branch .flow-node { margin-bottom: 20px; }
+.flow-branch .flow-node:last-child { margin-bottom: 0; }
+.flow-branch .flow-node:not(:last-child)::after { content: "↓"; position: absolute; left: 50%; bottom: -20px; color: var(--green); font-weight: 800; transform: translateX(-50%); }
+@media (max-width: 900px) {
+  .flow-row { grid-template-columns: 1fr; }
+  .flow-row .flow-node:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -19px; transform: translateX(-50%); }
+  .flow-branches { grid-template-columns: 1fr; }
+  .flow-map { padding: 20px; }
+  .flow-junction em { white-space: normal; text-align: center; }
+}
