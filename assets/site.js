@@ -29,11 +29,54 @@ if (menu && navigation) {
 const briefForm = document.querySelector('[data-project-brief]');
 
 if (briefForm) {
-  briefForm.addEventListener('submit', event => {
+  const button = briefForm.querySelector('[data-send-brief]');
+  const result = briefForm.querySelector('[data-form-result]');
+  const originalLabel = button ? button.innerHTML : '';
+
+  briefForm.addEventListener('submit', async event => {
     event.preventDefault();
-    const result = briefForm.querySelector('[data-form-result]');
-    if (result) {
-      result.textContent = 'Thank you. We will reply within 24 hours. For urgent projects, contact sales@pcbmold.com or use WhatsApp.';
+    if (!button || !result) return;
+
+    const data = new FormData(briefForm);
+    const email = String(data.get('email') || '').trim();
+    const details = String(data.get('details') || '').trim();
+    data.set('_replyto', email);
+
+    button.disabled = true;
+    button.setAttribute('aria-busy', 'true');
+    button.textContent = 'Sending…';
+    result.textContent = 'Sending your message...';
+
+    try {
+      const response = await fetch(briefForm.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: data
+      });
+      let payload;
+      try {
+        payload = await response.json();
+      } catch {
+        throw new Error('The form service returned an unexpected response.');
+      }
+      if (!response.ok || payload.ok !== true) {
+        throw new Error(payload.message || 'The form service could not accept the message.');
+      }
+
+      briefForm.reset();
+      result.textContent = 'Thank you. Your message has been sent. We will reply within 24 hours.';
+    } catch (error) {
+      const body = ['Work email: ' + email, '', 'Project summary', details].join('\r\n');
+      const mailto = 'mailto:sales@pcbmold.com?subject=' + encodeURIComponent('Project inquiry - ' + email) + '&body=' + encodeURIComponent(body);
+      result.textContent = 'We could not send the form automatically. Please email us directly or use WhatsApp. We will reply within 24 hours. ';
+      const fallback = document.createElement('a');
+      fallback.href = mailto;
+      fallback.textContent = 'Email us directly';
+      result.appendChild(fallback);
+    } finally {
+      button.disabled = false;
+      button.removeAttribute('aria-busy');
+      button.innerHTML = originalLabel;
     }
   });
 }
