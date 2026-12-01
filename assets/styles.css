@@ -163,7 +163,7 @@ a:hover > .arrow, .journey-card:hover .arrow { transform: translateX(3px); }
 .article-header h1 + p { font-size: 1.17rem; margin-top: 15px; max-width: 65ch; }
 .article-media { max-width: 920px; }
 .article-media img { width: 100%; max-height: 500px; object-fit: cover; }
-.product-media { max-width: 1080px; }
+.product-media { max-width: 1080px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .product-media img { height: auto; max-height: none; object-fit: contain; background: #fff; }
 .article-body { margin-top: 30px; max-width: 72ch; }
 .article-body h2 { font-size: clamp(1.32rem, 2.7vw, 1.85rem); margin-top: 27px; margin-bottom: 8px; letter-spacing: -.03em; }
@@ -455,3 +455,22 @@ input[readonly] { background: var(--paper); }
   .start-card { padding: 22px 0 0; }
   .start-card + .start-card { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 22px; }
 }
+
+
+/* Product build steps, specs and PCB figure */
+.build-steps { list-style: none; margin: 16px 0 4px; padding: 0; }
+.build-steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; padding: 16px 0; border-top: 1px solid var(--line); }
+.build-steps li:first-child { padding-top: 4px; border-top: 0; }
+.build-step-num { padding-top: 3px; color: var(--green); font: 700 .8rem/1.5 ui-monospace, monospace; letter-spacing: .06em; }
+.build-steps h3 { margin: 0 0 4px; font-size: 1.06rem; letter-spacing: -.02em; }
+.build-steps p { margin: 0; font-size: .95rem; }
+.article-body figure { margin: 22px 0; }
+.pcb-figure { max-width: 593px; }
+.pcb-figure img { width: 100%; height: auto; border-radius: 8px; }
+.pcb-figure figcaption { padding-top: 8px; font-size: .8rem; color: var(--muted); }
+.spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin: 16px 0 4px; }
+.spec-list > div { padding: 12px 0; border-top: 1px solid var(--line); }
+.spec-list dt { color: var(--green); font-size: .75rem; font-weight: 760; letter-spacing: .1em; text-transform: uppercase; }
+.spec-list dd { margin: 5px 0 0; color: var(--ink); font-size: .96rem; }
+.product-note { margin: 24px 0 0; padding: 16px 18px; border-left: 3px solid var(--green); background: var(--soft); border-radius: 0 8px 8px 0; font-size: .95rem; }
+@media (max-width: 720px) { .spec-list { grid-template-columns: 1fr; gap: 0; } .build-steps li { grid-template-columns: 32px minmax(0, 1fr); } }

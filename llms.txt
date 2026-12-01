@@ -30,6 +30,7 @@
 ## Project examples
 
 - [Compact IoT controller](https://www.pcbmold.com/compact-iot-controller.html): controller assembly showing PCB and housing integration.
+- [Contact and contactless card reader](https://www.pcbmold.com/contact-card-reader.html): dual-interface reader with PCB, housing, assembly and test in one project.
 - [USB fingerprint reader](https://www.pcbmold.com/usb-fingerprint-reader.html): compact capture unit with a custom housing, sensor window and populated PCB.
 
 ## Contact

@@ -97,9 +97,13 @@ One engineering path. The board and housing are developed in parallel, then brou
 
 Tell us what you already have and where the project is stuck. We will reply with the next practical step.
 
-### Featured product & news
+### Featured products & news
 
 Recent work and notes from our PCB, enclosure and assembly projects.
+
+#### Contact & Contactless Card Reader
+
+A dual-interface reader with display, contact slot and contactless area, built as one complete unit.
 
 #### USB Fingerprint Reader
 
@@ -628,6 +632,10 @@ Source: https://www.pcbmold.com/project-cases.html
 
 Electronics projects that combine a custom board, a housing and an assembly step. Each case shows the parts that had to be planned together, from mounting and connector access to the final build.
 
+### Contact & Contactless Card Reader
+
+A dual-interface reader with display, contact slot and contactless area, built with a custom housing and assembly.
+
 ### Compact IoT Controller
 
 A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
@@ -668,6 +676,82 @@ Build a fit sample using the intended connectors and mounting hardware. Check li
 A quotation for a project like this can cover board fabrication and assembly, prototype housings, tooling, final assembly and the agreed test procedure.
 
 ### Planning a connected controller?
+
+## Contact and Contactless Card Reader
+Source: https://www.pcbmold.com/contact-card-reader.html
+
+A reader that takes both contact IC cards and contactless cards, built as one complete unit rather than a board looking for a housing.
+
+_Contact and contactless card reader with display, card slot, contactless area and USB-C port._
+
+### Product overview
+
+This reader puts two card interfaces in one enclosure: a contact slot for an inserted IC card and a contactless area for a tapped card. The front carries the display and the reader markings; the base brings out a USB-C port and a speaker opening. The two housing halves close with four screws, so the unit can be opened for service.
+
+The important part is not the individual pieces, but the way they were planned. The board, the housing and the assembly were reviewed together, so the display window, card slot and connector openings were settled before tooling. One supplier covers the PCB, the enclosure and the finished assembly.
+
+### Two card interfaces, one unit
+
+- Contact: the card is inserted into the slot at the top of the housing, where the contacts read the chip.
+- Contactless: the card is presented to the marked area below the display, with no insertion and no wear on a connector.
+- Display: the front window carries the prompt or status the user needs during a read.
+- Host connection: USB-C at the base, next to the speaker opening, for power and data.
+
+### One project, four stages
+
+The unit moves through the same four stages as any custom device. Keeping them in one project is what makes the interfaces line up instead of being discovered at the end.
+
+1. 01Design and PCBSchematic, board layout and fabrication files, with the display, reader and connector positions fixed on the board.
+
+#### Design and PCB
+
+Schematic, board layout and fabrication files, with the display, reader and connector positions fixed on the board.
+
+1. 02EnclosureA two-part housing designed around the board: display window, contact slot, contactless area, USB-C and speaker openings. Prototype and fit check before tooling.
+
+#### Enclosure
+
+A two-part housing designed around the board: display window, contact slot, contactless area, USB-C and speaker openings. Prototype and fit check before tooling.
+
+1. 03AssemblySMT assembly, display and reader integration, fasteners and the final box build, following an agreed assembly sequence.
+
+#### Assembly
+
+SMT assembly, display and reader integration, fasteners and the final box build, following an agreed assembly sequence.
+
+1. 04Test and deliveryCard read checks, display and interface checks, final inspection and packing for the next step.
+
+#### Test and delivery
+
+Card read checks, display and interface checks, final inspection and packing for the next step.
+
+_PCB layout from the design stage: controller, card interface and connector placement._
+
+### Specifications
+
+### Where it fits
+
+Typical uses for a dual-interface reader include:
+
+- Access control and visitor management desks
+- Self-service kiosks and terminals that identify a card holder
+- Membership, credential and ID reading stations
+- Desktop enrolment or verification points
+
+### What can be customised
+
+- Housing colour, texture and logo
+- Display window, card slot and connector openings sized to the board
+- Host interface and cable or connector choice
+- Reader behaviour and firmware scope, agreed with the electronics team
+- Packaging, labels and unit marking
+If the board already exists, the housing is designed around it. The enclosure checklist for an existing PCB covers the measurements and clearances that matter first.
+
+One team from PCB to finished unit: the board, housing and assembly are reviewed together, so the card slot, display window and connector openings are settled before tooling.
+
+### Need a reader built as a complete unit?
+
+### Related capabilities
 
 ## USB Fingerprint Reader
 Source: https://www.pcbmold.com/usb-fingerprint-reader.html
