@@ -41,21 +41,51 @@ Design an enclosure around your PCB, then select 3D printing, CNC machining or i
 
 Integrate the board, housing, wiring and controls into one assembly with a test plan agreed for your project.
 
-### OEM / ODM support
+How we work
 
-Bring us your approved design or your new product requirements. We support manufacturing to your files and full development through production.
+### OEM / ODM support, from files or from an idea.
 
-#### OEM manufacturing
+Some projects arrive as a released PCB and housing. Others start as a product idea. Both get the same review: what has to fit, what has to be tested, and what has to be settled before tooling. The board, housing and assembly are reviewed together, so a decision in one does not get undone in the other.
 
-Share approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.
+OEM manufacturing
 
-#### ODM development
+#### You own the design
 
-Start from a new product requirement. We scope the electronics, housing, prototype and production path before tooling.
+Send approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.
 
-#### Prototype to production
+A good fit when the design is released and the next decision is production.
 
-Move from an engineering sample to a pilot build and production with the same board and housing design.
+ODM development
+
+#### You bring the product idea
+
+Start from a new requirement. We scope the electronics, housing, prototype and production path before tooling.
+
+A good fit when the product still needs engineering decisions before files exist.
+
+#### How a project moves
+
+The board and housing are developed in parallel, then checked together before either goes to production.
+
+1. 01 Design Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.
+
+##### Design
+
+Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.
+
+1. 02 Validate Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
+
+##### Validate
+
+Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
+
+1. 03 Produce Pilot build, agreed tests, then production units packed and ready for the next step.
+
+##### Produce
+
+Pilot build, agreed tests, then production units packed and ready for the next step.
+
+**Q: See the full 12-step process +**
 
 #### From plan to finished unit
 
@@ -64,6 +94,8 @@ One engineering path. The board and housing are developed in parallel, then brou
 ##### PCB track
 
 ##### Enclosure track
+
+Tell us what you already have and where the project is stuck. We will reply with the next practical step.
 
 ### Featured product & news
 

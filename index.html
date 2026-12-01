@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
     <link rel="preload" as="image" href="assets/images/exploded-controller-1200.webp" imagesrcset="assets/images/exploded-controller-480.webp 480w, assets/images/exploded-controller-800.webp 800w, assets/images/exploded-controller-1200.webp 1200w" imagesizes="(max-width: 720px) calc(100vw - 44px), (max-width: 1100px) 50vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="assets/styles.css?v=20261201c">
+<link rel="stylesheet" href="assets/styles.css?v=20261201d">
   <script src="assets/site.js?v=20261201e" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
@@ -132,20 +132,26 @@
     <h2 id="start-heading">Where are you starting?</h2>
     <p>Get an engineering review from the information you already have.</p>
   </div>
-  <div class="journey-grid">
-          <a class="journey-card" href="request-a-quote.html?mode=enclosure&amp;service=enclosure">
-        <div class="journey-top"><span class="journey-mark mark-enclosure" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-        <h3>Fit an enclosure to my PCB</h3><p>Share your board model, dimensions or a photo. We'll start with fit, mounting and access.</p>
-      </a>
-          <a class="journey-card" href="request-a-quote.html?mode=files&amp;service=pcb">
-        <div class="journey-top"><span class="journey-mark mark-files" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-        <h3>Build from my files</h3><p>Send your PCB and housing files for a quote covering the parts, assembly and testing you need.</p>
-      </a>
-          <a class="journey-card" href="request-a-quote.html?mode=new&amp;service=full">
-        <div class="journey-top"><span class="journey-mark mark-new" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-        <h3>Plan a product from scratch</h3><p>Describe how the device should work and where it will be used to scope the design and prototype.</p>
-      </a>
-      </div>
+  <div class="start-grid">
+    <a class="start-card" href="request-a-quote.html?mode=enclosure&amp;service=enclosure">
+      <span class="start-num">01</span>
+      <h3>Fit an enclosure to my PCB</h3>
+      <p>Share your board model, dimensions or a photo. We'll start with fit, mounting and access.</p>
+      <span class="start-action">Start here <span class="arrow" aria-hidden="true">→</span></span>
+    </a>
+    <a class="start-card" href="request-a-quote.html?mode=files&amp;service=pcb">
+      <span class="start-num">02</span>
+      <h3>Build from my files</h3>
+      <p>Send your PCB and housing files for a quote covering the parts, assembly and testing you need.</p>
+      <span class="start-action">Start here <span class="arrow" aria-hidden="true">→</span></span>
+    </a>
+    <a class="start-card" href="request-a-quote.html?mode=new&amp;service=full">
+      <span class="start-num">03</span>
+      <h3>Plan a product from scratch</h3>
+      <p>Describe how the device should work and where it will be used to scope the design and prototype.</p>
+      <span class="start-action">Start here <span class="arrow" aria-hidden="true">→</span></span>
+    </a>
+  </div>
 </section>
 
 <section id="capabilities" class="capability-band section">
@@ -174,56 +180,100 @@
   </div>
 </section>
 
-<section id="oem-odm" class="container section" aria-labelledby="oem-odm-heading">
-  <div class="section-heading">
-    <h2 id="oem-odm-heading">OEM / ODM support</h2>
-    <p>Bring us your approved design or your new product requirements. We support manufacturing to your files and full development through production.</p>
-  </div>
-  <div class="journey-grid">
-    <a class="journey-card" href="request-a-quote.html">
-      <div class="journey-top"><span class="journey-mark mark-files" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-      <h3>OEM manufacturing</h3><p>Share approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.</p>
-    </a>
-    <a class="journey-card" href="request-a-quote.html">
-      <div class="journey-top"><span class="journey-mark mark-new" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-      <h3>ODM development</h3><p>Start from a new product requirement. We scope the electronics, housing, prototype and production path before tooling.</p>
-    </a>
-    <a class="journey-card" href="request-a-quote.html">
-      <div class="journey-top"><span class="journey-mark mark-enclosure" aria-hidden="true"></span><span class="arrow" aria-hidden="true">→</span></div>
-      <h3>Prototype to production</h3><p>Move from an engineering sample to a pilot build and production with the same board and housing design.</p>
-    </a>
-  </div>
+<section id="oem-odm" class="oem-section" aria-labelledby="oem-odm-heading">
+  <div class="container">
+    <header class="oem-head">
+      <div>
+        <p class="eyebrow">How we work</p>
+        <h2 id="oem-odm-heading">OEM / ODM support, from files or from an idea.</h2>
+      </div>
+      <p class="oem-lede">Some projects arrive as a released PCB and housing. Others start as a product idea. Both get the same review: what has to fit, what has to be tested, and what has to be settled before tooling. The board, housing and assembly are reviewed together, so a decision in one does not get undone in the other.</p>
+    </header>
 
-  <div class="flow-map">
-    <div class="flow-map-head">
-      <h3>From plan to finished unit</h3>
-      <p>One engineering path. The board and housing are developed in parallel, then brought together for assembly and final checks.</p>
+    <div class="oem-modes">
+      <article class="oem-mode">
+        <p class="oem-mode-label">OEM manufacturing</p>
+        <h3>You own the design</h3>
+        <p>Send approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.</p>
+        <p class="oem-mode-note">A good fit when the design is released and the next decision is production.</p>
+      </article>
+      <article class="oem-mode">
+        <p class="oem-mode-label">ODM development</p>
+        <h3>You bring the product idea</h3>
+        <p>Start from a new requirement. We scope the electronics, housing, prototype and production path before tooling.</p>
+        <p class="oem-mode-note">A good fit when the product still needs engineering decisions before files exist.</p>
+      </article>
     </div>
-    <div class="flow-row">
-      <div class="flow-node"><span>01</span><strong>Requirements</strong><small>Function, interfaces, size, volume</small></div>
-      <div class="flow-node"><span>02</span><strong>Schematic</strong><small>Circuit direction and key parts</small></div>
-      <div class="flow-node"><span>03</span><strong>PCB layout</strong><small>Routing, mounting and connectors</small></div>
-    </div>
-    <div class="flow-junction" aria-hidden="true"><span></span><em>PCB and enclosure tracks in parallel</em><span></span></div>
-    <div class="flow-branches">
-      <div class="flow-branch">
-        <h4>PCB track</h4>
-        <div class="flow-node"><span>04</span><strong>PCB fabrication</strong><small>Board outline, stack-up and fabrication files</small></div>
-        <div class="flow-node"><span>05</span><strong>Component sourcing</strong><small>BOM check, availability and assembly plan</small></div>
-        <div class="flow-node"><span>06</span><strong>SMT assembly</strong><small>Placement, soldering and board checks</small></div>
+
+    <div class="oem-path">
+      <div class="oem-path-head">
+        <h3>How a project moves</h3>
+        <p>The board and housing are developed in parallel, then checked together before either goes to production.</p>
       </div>
-      <div class="flow-branch">
-        <h4>Enclosure track</h4>
-        <div class="flow-node"><span>07</span><strong>Enclosure design</strong><small>Fit, wall thickness and access openings</small></div>
-        <div class="flow-node"><span>08</span><strong>Sample fit check</strong><small>Standoffs, fasteners and connector clearance</small></div>
-        <div class="flow-node"><span>09</span><strong>Tooling and housing build</strong><small>Production-ready housing process</small></div>
-      </div>
+      <ol class="oem-steps">
+        <li>
+          <span class="oem-step-num">01</span>
+          <div>
+            <h4>Design</h4>
+            <p>Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oem-step-num">02</span>
+          <div>
+            <h4>Validate</h4>
+            <p>Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.</p>
+          </div>
+        </li>
+        <li>
+          <span class="oem-step-num">03</span>
+          <div>
+            <h4>Produce</h4>
+            <p>Pilot build, agreed tests, then production units packed and ready for the next step.</p>
+          </div>
+        </li>
+      </ol>
     </div>
-    <div class="flow-junction" aria-hidden="true"><span></span><em>Tracks converge at assembly</em><span></span></div>
-    <div class="flow-row">
-      <div class="flow-node"><span>10</span><strong>Box build</strong><small>Board, housing, wiring and labeling together</small></div>
-      <div class="flow-node"><span>11</span><strong>Test and verification</strong><small>Agreed checks on the finished unit</small></div>
-      <div class="flow-node"><span>12</span><strong>Finished unit delivery</strong><small>Packed and ready for the next step</small></div>
+
+    <details class="oem-detail">
+      <summary>See the full 12-step process <span class="oem-detail-mark" aria-hidden="true">+</span></summary>
+      <div class="flow-map">
+        <div class="flow-map-head">
+          <h3>From plan to finished unit</h3>
+          <p>One engineering path. The board and housing are developed in parallel, then brought together for assembly and final checks.</p>
+        </div>
+        <div class="flow-row">
+          <div class="flow-node"><span>01</span><strong>Requirements</strong><small>Function, interfaces, size, volume</small></div>
+          <div class="flow-node"><span>02</span><strong>Schematic</strong><small>Circuit direction and key parts</small></div>
+          <div class="flow-node"><span>03</span><strong>PCB layout</strong><small>Routing, mounting and connectors</small></div>
+        </div>
+        <div class="flow-junction" aria-hidden="true"><span></span><em>PCB and enclosure tracks in parallel</em><span></span></div>
+        <div class="flow-branches">
+          <div class="flow-branch">
+            <h4>PCB track</h4>
+            <div class="flow-node"><span>04</span><strong>PCB fabrication</strong><small>Board outline, stack-up and fabrication files</small></div>
+            <div class="flow-node"><span>05</span><strong>Component sourcing</strong><small>BOM check, availability and assembly plan</small></div>
+            <div class="flow-node"><span>06</span><strong>SMT assembly</strong><small>Placement, soldering and board checks</small></div>
+          </div>
+          <div class="flow-branch">
+            <h4>Enclosure track</h4>
+            <div class="flow-node"><span>07</span><strong>Enclosure design</strong><small>Fit, wall thickness and access openings</small></div>
+            <div class="flow-node"><span>08</span><strong>Sample fit check</strong><small>Standoffs, fasteners and connector clearance</small></div>
+            <div class="flow-node"><span>09</span><strong>Tooling and housing build</strong><small>Production-ready housing process</small></div>
+          </div>
+        </div>
+        <div class="flow-junction" aria-hidden="true"><span></span><em>Tracks converge at assembly</em><span></span></div>
+        <div class="flow-row">
+          <div class="flow-node"><span>10</span><strong>Box build</strong><small>Board, housing, wiring and labeling together</small></div>
+          <div class="flow-node"><span>11</span><strong>Test and verification</strong><small>Agreed checks on the finished unit</small></div>
+          <div class="flow-node"><span>12</span><strong>Finished unit delivery</strong><small>Packed and ready for the next step</small></div>
+        </div>
+      </div>
+    </details>
+
+    <div class="oem-cta">
+      <p>Tell us what you already have and where the project is stuck. We will reply with the next practical step.</p>
+      <a class="button" href="request-a-quote.html">Talk through your project <span class="arrow" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
