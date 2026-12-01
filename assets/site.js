@@ -84,7 +84,7 @@ if (briefForm) {
       } catch {
         throw new Error('The form service returned an unexpected response.');
       }
-      if (!response.ok || payload.ok !== true) {
+      if (!response.ok || (payload.ok !== true && payload.success !== 'true' && payload.success !== true)) {
         throw new Error(payload.message || 'The form service could not accept the message.');
       }
 
