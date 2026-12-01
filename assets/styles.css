@@ -123,7 +123,7 @@ a:hover > .arrow, .journey-card:hover .arrow { transform: translateX(3px); }
 .faq-list details:first-child { border-top: 1px solid var(--line); }
 .faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-weight: 690; cursor: pointer; list-style: none; }
 .faq-list summary::-webkit-details-marker { display: none; }
-.faq-list summary::after { content: +; flex: none; color: var(--green); font-size: 1.25rem; font-weight: 500; line-height: 1; transition: transform .2s; }
+.faq-list summary::after { content: "+"; flex: none; color: var(--green); font-size: 1.25rem; font-weight: 500; line-height: 1; transition: transform .2s; }
 .faq-list details[open] summary::after { transform: rotate(45deg); }
 .faq-list details p { padding: 9px 0 0 16px; }
 .site-footer { margin-top: 96px; padding: 41px 0 19px; border-top: 1px solid var(--line); background: #edf2ed; }
