@@ -4,19 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to Design a Custom Enclosure for an Existing PCB | PCBMold</title>
-  <meta name="description" content="A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.">        
-    
-    
-    
-    
-    
-    
-      <meta name="theme-color" content="#f7f9f6">
+  <meta name="description" content="A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check.">
+  <meta name="theme-color" content="#f7f9f6">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/site.js?v=20261130d" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261201c">
+  <script src="assets/site.js?v=20261201c" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
   <link rel="canonical" href="https://www.pcbmold.com/design-enclosure-for-existing-pcb.html">
@@ -32,7 +27,7 @@
       "url": "https://www.pcbmold.com/",
       "telephone": "+86-139-2749-8231",
       "email": "sales@pcbmold.com",
-      "logo": "https://www.pcbmold.com/assets/favicon.png",
+      "logo": "https://www.pcbmold.com/assets/images/logo-512.png",
       "sameAs": [ "https://wa.me/8613927498231" ],
       "contactPoint": { "@type": "ContactPoint", "telephone": "+86-139-2749-8231", "email": "sales@pcbmold.com", "contactType": "sales", "availableLanguage": [ "en", "zh" ] },
       "address": {
@@ -55,50 +50,227 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://www.pcbmold.com/design-enclosure-for-existing-pcb.html#breadcrumb","itemListElement":[    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pcbmold.com/" },    { "@type": "ListItem", "position": 2, "name": "Engineering Guides", "item": "https://www.pcbmold.com/engineering-guides.html" },    { "@type": "ListItem", "position": 3, "name": "How to Design a Custom Enclosure for an Existing PCB", "item": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html" }]}
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html#article",
+ "headline": "Enclosure for an Existing PCB",
+ "description": "A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check.",
+ "datePublished": "2026-12-01",
+ "dateModified": "2026-12-01",
+ "image": "https://www.pcbmold.com/assets/images/custom-enclosure.webp",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Organization",
+  "name": "PCBMold",
+  "url": "https://www.pcbmold.com/"
+ },
+ "publisher": {
+  "@id": "https://www.pcbmold.com/#organization"
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html"
+ }
+}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","@id":"https://www.pcbmold.com/design-enclosure-for-existing-pcb.html#article","headline":"How to Design a Custom Enclosure for an Existing PCB","image":"https://www.pcbmold.com/assets/images/custom-enclosure.webp","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@id":"https://www.pcbmold.com/#organization"},"publisher":{"@id":"https://www.pcbmold.com/#organization"},"mainEntityOfPage":"https://www.pcbmold.com/design-enclosure-for-existing-pcb.html","inLanguage":"en"}
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://www.pcbmold.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Engineering Guides",
+   "item": "https://www.pcbmold.com/engineering-guides.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Enclosure for an Existing PCB",
+   "item": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/design-enclosure-for-existing-pcb.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can you design an enclosure from photos instead of a CAD model?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Clear photos with overall dimensions, mounting-hole positions and connector locations are enough to start a review. A STEP model of the populated board reduces assumptions and shortens the fit check."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much clearance should a connector opening have?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The opening has to clear the mating plug shell and the cable bend, not only the onboard connector. Check the plug datasheet, then confirm the opening and the cable path on a physical sample."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When should an enclosure go to injection molding?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Move to tooling once the fit, wall thickness, material and finish are settled and the expected volume can justify the tool. Before that, 3D printing or CNC machining is a faster way to test the design."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What files are needed for an enclosure quote?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Send the populated PCB model or measured drawings, the housing model if one exists, connector and component heights, material and finish preferences, and the prototype and production quantities you are planning."
+   }
+  }
+ ]
+}
 </script>
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="article">
   <meta property="og:site_name" content="PCBMold">
   <meta property="og:title" content="How to Design a Custom Enclosure for an Existing PCB | PCBMold">
-  <meta property="og:description" content="A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.">
+  <meta property="og:description" content="A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check.">
   <meta property="og:url" content="https://www.pcbmold.com/design-enclosure-for-existing-pcb.html">
   <meta property="og:image" content="https://www.pcbmold.com/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Enclosure for an Existing PCB - PCBMold">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to Design a Custom Enclosure for an Existing PCB | PCBMold">
-  <meta name="twitter:description" content="A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.">
+  <meta name="twitter:description" content="A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check.">
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/og-image.png">
-</head>
-<body class="public-page">
+  <meta name="twitter:image:alt" content="Enclosure for an Existing PCB - PCBMold">
+</head><body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
       <header class="site-header"><div class="container header-inner">
       <a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a>      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="index.html#capabilities"  aria-current="location">Capabilities</a>
+        <a href="index.html#capabilities" >Capabilities</a>
                   <a href="project-cases.html" >Project Cases</a>
         <a href="index.html#oem-odm" >OEM / ODM</a>
         <a href="news.html" >News</a>
-                  <a href="engineering-guides.html">Engineering Guides</a>
+                  <a href="engineering-guides.html" >Engineering Guides</a>
                 <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>      </nav>
     </div></header>
     <main id="main" tabindex="-1"><article class="container article-page">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="engineering-guides.html">Engineering Guides</a><span aria-hidden="true">/</span><span aria-current="page">How to Design a Custom Enclosure for an Existing PCB</span></nav>  <header class="article-header">
-        <h1>How to Design a Custom Enclosure for an Existing PCB</h1><p>A practical handoff checklist for board dimensions, connector clearance and the first enclosure fit check.</p>
-  <p class="article-meta">Last updated: November 30, 2026 · PCBMold</p></header>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="engineering-guides.html">Engineering Guides</a><span aria-hidden="true">/</span><span aria-current="page">Enclosure for an Existing PCB</span></nav>
+  <header class="article-header">
+    <h1>How to Design a Custom Enclosure for an Existing PCB</h1>
+    <p>A practical checklist for capturing board geometry, clearing connectors and running the first enclosure fit check.</p>
+    <p class="article-meta">Last updated: December 1, 2026 &middot; PCBMold</p>
+  </header>
   <figure class="article-media">
-    <img src="assets/images/custom-enclosure.webp" alt="Custom enclosure designed around an existing PCB showing fit and connector access" width="1400" height="933" fetchpriority="high">      </figure>
-  <div class="article-body"><p>Start with the populated PCB that will actually go into the product. The bare-board outline is useful, and a model with connectors and major components gives the enclosure team much more information.</p><h2>Capture the board geometry</h2><ul><li>Record the external outline, thickness and mounting-hole locations.</li><li>Show the height and position of components on both sides of the board.</li><li>Share a STEP file if available. Add marked photographs and a dimensioned drawing when geometry is missing from the model.</li></ul><h2>Design around parts that move or connect</h2><p>Check the plug as well as the onboard connector. The mating plug needs clearance for its shell and cable bend. Push buttons need room to travel. Position the LED and light pipe together so that the light reaches the intended window. Flag any antenna, ventilation or heat-transfer requirements that affect the housing.</p><h2>Choose a prototype process</h2><p>Select 3D printing or CNC machining when the goal is to check fit before investing in tooling. Use a material and process suited to the questions the prototype needs to answer. If the housing will be injection molded, review the intended wall thickness, draft and tool access with the molding team.</p><h2>Run the fit check</h2><p>Mount the board with the intended hardware. Close the housing, mate the connectors and test whether the board can be removed in the intended service sequence. Record the board and enclosure revisions together so changes are easy to track.</p><h2>What to send for a quote</h2><p>Include your PCB model or measured photos, enclosure requirements, connector details, prototype quantity and expected production quantity. Indicate which dimensions or interfaces you can change.</p></div>
+    <img src="assets/images/custom-enclosure-800.webp" srcset="assets/images/custom-enclosure-480.webp 480w, assets/images/custom-enclosure-800.webp 800w, assets/images/custom-enclosure-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 920px" alt="Custom enclosure designed around an existing PCB showing fit and connector access" width="1400" height="933" fetchpriority="high">
+  </figure>
+  <div class="article-body">
+    <p>Designing a housing around a board you already have is mostly a measurement and clearance exercise. The board is fixed, so the enclosure has to absorb every tolerance, connector and component that sits on it. The earlier those details are captured, the fewer revisions the housing needs.</p>
+    <p>This guide follows the order that keeps a retro-fit project moving: capture the real board, map everything that crosses the housing wall, plan mounting and service access, then check the fit on a physical part before committing to tooling.</p>
+
+    <h2>1. Start from the populated board, not the bare outline</h2>
+    <p>The bare-board outline tells you where the PCB ends. It does not tell you where the product ends. A board with a USB connector, a barrel jack and a tall electrolytic capacitor needs a housing shaped around those parts, and the clearances are different on the top and bottom sides.</p>
+    <ul>
+      <li>Record the outline, board thickness and the position of every mounting hole, including hole diameter and whether it is plated.</li>
+      <li>Note component height and position on both sides. The tallest part on the bottom side often sets the internal floor height.</li>
+      <li>Keep the copper and keep-out zones in mind: metal standoffs, screws and shielding can sit closer to the board than the housing wall allows.</li>
+      <li>Prefer a STEP model of the populated assembly. When that is not available, use marked photographs plus a dimensioned drawing and state the measurement tolerance.</li>
+    </ul>
+    <p>A useful habit is to dimension from two reference edges rather than from hole to hole. It keeps the drawing readable and makes the housing model easier to rebuild if one dimension changes.</p>
+
+    <h2>2. Map every opening, button and cable path</h2>
+    <p>Most first-article problems come from the interface between the board and the outside world, not from the board pocket itself. Work through each interface on the actual assembly:</p>
+    <ul>
+      <li><strong>Connectors:</strong> check the mating plug, not only the onboard header. The plug shell, the overmold and the cable bend all need room. Angled cables need more space than straight ones.</li>
+      <li><strong>Buttons and switches:</strong> allow for full travel and for the cap or actuator that the user actually presses. A button that fits at rest can bind at the end of its stroke.</li>
+      <li><strong>LEDs and light pipes:</strong> align the light pipe with the LED and the window in the same operation. Small offset errors are very visible in a dark housing.</li>
+      <li><strong>Antennas:</strong> keep the antenna area clear of metal, batteries and thick walls. If the radio needs a specific keep-out, put it in the housing notes.</li>
+      <li><strong>Ventilation and thermal paths:</strong> decide where air enters and leaves, or where a thermal pad bridges a hot part to the housing. Vents also change the IP rating discussion.</li>
+      <li><strong>Service access:</strong> define how the unit is opened for repair or rework before choosing screws, snap fits or ultrasonic welding.</li>
+    </ul>
+
+    <h2>3. Plan mounting and assembly sequence</h2>
+    <p>Mounting hardware sets the wall thickness, the standoff height and the assembly order. Decide early whether the board is held by screws into bosses, by clips, or by a carrier that drops into the housing.</p>
+    <ul>
+      <li>Give each screw boss enough material around the insert. A boss that is too thin will split when the screw is tightened or when the insert is installed.</li>
+      <li>Keep the board removal path clear. If the board has to slide out past a connector, the housing needs a corresponding relief.</li>
+      <li>Plan gaskets and seals with the closure method. A gasket needs a continuous, flat sealing land and a controlled compression, which is easier with screws than with snap fits.</li>
+      <li>Write the assembly sequence down. It exposes steps that are impossible in the intended order, such as a screw that cannot be reached after the board is installed.</li>
+    </ul>
+
+    <h2>4. Set the environment and material requirements</h2>
+    <p>The use environment narrows the material and the process. Indoor desktop products, outdoor equipment, medical carts and vehicle-mounted devices put different demands on the housing.</p>
+    <ul>
+      <li>Temperature range, UV exposure and chemical contact (cleaners, oils, sunscreen) affect the polymer choice.</li>
+      <li>Flammability requirements may call for a specific material grade. Confirm the requirement before the design is frozen.</li>
+      <li>Impact and drop requirements change wall thickness, ribbing and the choice between a rigid shell and a softer overmold.</li>
+      <li>If the product needs an ingress rating, design the seal, the joint and the cable entry together. The rating is a property of the whole assembly, not of the housing alone.</li>
+    </ul>
+
+    <h2>5. Choose a prototype process that answers your question</h2>
+    <p>Prototypes are cheaper when each one has a clear purpose. A fit-check part does not need the final surface finish; a customer-facing sample usually does.</p>
+    <ul>
+      <li><strong>3D printing</strong> is fast for fit and ergonomics. It is a good way to test a board pocket, a connector opening and a button position before paying for tooling.</li>
+      <li><strong>CNC machining</strong> gives tighter tolerances and a more production-like surface. It suits functional pilots and low-volume bridge builds.</li>
+      <li><strong>Injection molding</strong> makes sense once the design is stable and the volume can carry the tool. Design the part with draft, uniform walls and gate locations in mind from the start.</li>
+    </ul>
+    <p>If the housing will eventually be molded, review the prototype against molding rules even if it is printed. Wall thickness, draft and rib design are easier to fix on a printed part than on a steel tool. Our guide to <a href="enclosure-manufacturing-process.html">choosing between 3D printing, CNC machining and injection molding</a> covers the trade-offs in more detail.</p>
+
+    <h2>6. Run a structured fit check</h2>
+    <p>The first physical part should be checked against a written list, not by eye. Record the result for each item so the next revision has a clear task list.</p>
+    <ul>
+      <li>Mount the board with the intended screws and standoffs, not with tape or clamps.</li>
+      <li>Close the housing fully and confirm there is no gap at the parting line and no interference around the board edge.</li>
+      <li>Mate every connector, then route the cables as they will be routed in the product.</li>
+      <li>Operate every button, switch and moving part through its full travel.</li>
+      <li>Check that the board can be removed and replaced in the intended service sequence.</li>
+      <li>Record the board revision, the housing revision and the date together. Mixed revisions are a common source of confusing fit results.</li>
+    </ul>
+
+    <h2>7. Send a file package that can be quoted</h2>
+    <p>A quote is only as good as the information behind it. For an enclosure retro-fit, the useful package is small but specific:</p>
+    <ul>
+      <li>Populated PCB model (STEP) or measured drawings and marked photos.</li>
+      <li>Housing model if one exists, plus any industrial design surface data.</li>
+      <li>Connector, component and cable clearance requirements.</li>
+      <li>Material, finish and colour preferences, or the environment the part must survive.</li>
+      <li>Prototype quantity and the production volume you are planning.</li>
+      <li>Which dimensions or interfaces are fixed and which can change.</li>
+    </ul>
+
+    <h2>Common mistakes to avoid</h2>
+    <ul>
+      <li>Designing from the bare board and discovering the connector height after the tool is cut.</li>
+      <li>Leaving no clearance for the mating plug or the cable bend.</li>
+      <li>Using wall thicknesses that work in 3D printing but not in injection molding.</li>
+      <li>Skipping the physical fit check because the CAD assembly looks correct.</li>
+      <li>Changing the board and the housing without recording which revision was tested.</li>
+    </ul>
+    <p>None of these are unusual. They are the normal reasons a first article needs a second revision, and a short checklist before the design review prevents most of them.</p>
+  </div>
   <aside class="article-cta">
-    <h2>Need help fitting a new housing?</h2>
-    <div class="actions"><a class="button " href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a><a class="text-link" href="custom-electronics-enclosures.html">See enclosure services <span class="arrow" aria-hidden="true">→</span></a></div>
+    <h2>Need a housing built around your board?</h2>
+    <p>Send the board model or measured photos and we will review fit, mounting and connector access before a prototype is made.</p>
+    <div class="actions"><a class="button" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="custom-electronics-enclosures.html">See enclosure services <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
   </aside>
 </article>
-</main>
+<section class="container section faq-section"><div><h2>Frequently asked questions</h2><p>Short answers for the decisions that come up before a quote.</p></div><div class="faq-list"><details><summary>Can you design an enclosure from photos instead of a CAD model?</summary><p>Yes. Clear photos with overall dimensions, mounting-hole positions and connector locations are enough to start a review. A STEP model of the populated board reduces assumptions and shortens the fit check.</p></details><details><summary>How much clearance should a connector opening have?</summary><p>The opening has to clear the mating plug shell and the cable bend, not only the onboard connector. Check the plug datasheet, then confirm the opening and the cable path on a physical sample.</p></details><details><summary>When should an enclosure go to injection molding?</summary><p>Move to tooling once the fit, wall thickness, material and finish are settled and the expected volume can justify the tool. Before that, 3D printing or CNC machining is a faster way to test the design.</p></details><details><summary>What files are needed for an enclosure quote?</summary><p>Send the populated PCB model or measured drawings, the housing model if one exists, connector and component heights, material and finish preferences, and the prototype and production quantities you are planning.</p></details></div></section>
+<section class="container section related-links"><h2>Related engineering guides</h2><div><a class="text-link" href="enclosure-manufacturing-process.html">3D printing, CNC or injection molding <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="pcb-assembly-files.html">PCB assembly files checklist <span class="arrow" aria-hidden="true">&rarr;</span></a></div></section></main>
       <footer class="site-footer"><div class="container">
       <div class="footer-grid">
         <div><a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a><p>Custom circuit boards, enclosures and finished electronics assemblies.</p><p class="footer-contact">Shenzhen Xinjiahong Technology Co., Ltd.<br>深圳市歆佳鸿科技有限公司<br>No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China<br>深圳市龙岗区坂田街道坂田社区天安路38号<br><a href="tel:+8613927498231">+86 139 2749 8231</a><br><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>

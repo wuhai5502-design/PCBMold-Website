@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Request a Quote | PCBMold</title>
-  <meta name="description" content="Tell PCBMold your email and a short project summary. We will reply with the next steps for your PCB, enclosure or assembly project.">
+  <title>Request a Quote: PCB, Enclosure &amp; Assembly | PCBMold</title>
+  <meta name="description" content="Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development.">
   <meta name="theme-color" content="#f7f9f6">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/site.js?v=20261130d" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261201c">
+  <script src="assets/site.js?v=20261201c" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
   <link rel="canonical" href="https://www.pcbmold.com/request-a-quote.html">
@@ -26,7 +27,7 @@
       "url": "https://www.pcbmold.com/",
       "telephone": "+86-139-2749-8231",
       "email": "sales@pcbmold.com",
-      "logo": "https://www.pcbmold.com/assets/favicon.png",
+      "logo": "https://www.pcbmold.com/assets/images/logo-512.png",
       "sameAs": [ "https://wa.me/8613927498231" ],
       "contactPoint": { "@type": "ContactPoint", "telephone": "+86-139-2749-8231", "email": "sales@pcbmold.com", "contactType": "sales", "availableLanguage": [ "en", "zh" ] },
       "address": {
@@ -51,19 +52,62 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://www.pcbmold.com/request-a-quote.html#breadcrumb","itemListElement":[    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pcbmold.com/" },    { "@type": "ListItem", "position": 2, "name": "Request a Quote", "item": "https://www.pcbmold.com/request-a-quote.html" }]}
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/request-a-quote.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What happens after I send the form?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your message is reviewed against the scope you describe. We reply within 24 hours with the next steps, which may include a request for drawings, a clarification of quantities or a quote."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I share files under an NDA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Select the NDA option or mention it in the summary. We can put the agreement in place before files are exchanged, and the form can be sent without an attachment."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I do not have drawings yet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Describe the product, the function and the environment in the summary. A review can start from photos, dimensions and a description of the interfaces before a full drawing package exists."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is the quote structured?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The quote separates the parts that apply to your project, such as design, prototypes, tooling, assembly and production unit pricing. The material, process and quantity affect each line."
+   }
+  }
+ ]
+}
+</script>
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PCBMold">
-  <meta property="og:title" content="Request a Quote | PCBMold">
-  <meta property="og:description" content="Tell PCBMold your email and a short project summary. We will reply with the next steps for your PCB, enclosure or assembly project.">
+  <meta property="og:title" content="Request a Quote: PCB, Enclosure &amp; Assembly | PCBMold">
+  <meta property="og:description" content="Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development.">
   <meta property="og:url" content="https://www.pcbmold.com/request-a-quote.html">
   <meta property="og:image" content="https://www.pcbmold.com/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Request a PCB, enclosure and assembly quote from PCBMold">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Request a Quote | PCBMold">
-  <meta name="twitter:description" content="Tell PCBMold your email and a short project summary. We will reply with the next steps for your PCB, enclosure or assembly project.">
+  <meta name="twitter:title" content="Request a Quote: PCB, Enclosure &amp; Assembly | PCBMold">
+  <meta name="twitter:description" content="Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development.">
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Request a PCB, enclosure and assembly quote from PCBMold">
 </head>
 <body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -78,10 +122,11 @@
       <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>
     </nav>
   </div></header>
-  <main id="main" tabindex="-1"><section class="container page-intro quote-intro">
+  <main id="main" tabindex="-1">
+<section class="container page-intro quote-intro">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Request a Quote</span></nav>
     <h1>Request a Quote</h1>
-    <p>Send your email and a short project summary. We will reply with the next steps.</p>
+    <p>Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.</p>
   </section>
   <section class="container quote-grid">
     <form class="quote-form" action="https://shipmyform.com/f/frm_NL0RDtqRpV0jFS74SNQg" method="POST" autocomplete="on" data-project-brief>
@@ -91,24 +136,54 @@
       <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
       <fieldset><legend>Your project</legend>
         <div class="form-grid">
+          <label class="span-all">Project type <span class="optional">(optional)</span>
+            <select name="project_type" id="project-type">
+              <option value="">Select the closest match</option>
+              <option value="pcb">PCB fabrication and assembly</option>
+              <option value="enclosure">Enclosure design or molding</option>
+              <option value="boxbuild">Box build assembly</option>
+              <option value="full">Full product: PCB, enclosure and assembly</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </label>
           <label class="span-all">Work email <span class="required" aria-label="required">*</span>
             <input name="email" type="email" maxlength="160" autocomplete="email" placeholder="you@company.com" required>
           </label>
           <label class="span-all">Project summary <span class="required" aria-label="required">*</span>
-            <textarea name="details" rows="7" required placeholder="A few sentences are enough: product type, PCB or enclosure needs, quantity and target date."></textarea>
+            <textarea name="details" id="project-details" rows="7" required aria-describedby="details-hint" placeholder="A few sentences are enough: product type, PCB or enclosure needs, quantity and target date."></textarea>
           </label>
+          <p class="field-note span-all" id="details-hint">Include the product, the parts you need, the quantity and the date you are working towards. Files can follow after we reply.</p>
+          <label class="checkbox span-all"><input type="checkbox" name="nda" value="yes"> NDA required before files are shared</label>
         </div>
       </fieldset>
       <div class="form-actions">
-        <button type="submit" class="button" data-send-brief>Send Project Inquiry <span class="arrow" aria-hidden="true">→</span></button>
+        <button type="submit" class="button" data-send-brief>Send Project Inquiry <span class="arrow" aria-hidden="true">&rarr;</span></button>
         <a href="privacy.html">Privacy &amp; file handling</a>
       </div>
       <p class="field-note" aria-live="polite" data-form-result>We will reply within 24 hours after receiving your inquiry.</p>
     </form>
     <aside class="quote-aside">
-      <div class="aside-card"><h2>What happens next</h2><p>Send a short description of what you need. We will reply within 24 hours after receiving your email.</p><p>Prefer chat? Use the WhatsApp button at the bottom right.</p><p><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+      <div class="aside-card"><h2>What happens next</h2>
+        <ol class="step-list">
+          <li>We read the summary and check the scope against the services you need.</li>
+          <li>We reply within 24 hours, with questions or a request for drawings if something is missing.</li>
+          <li>The quote sets out the applicable parts: design, prototypes, tooling, assembly and production units.</li>
+        </ol>
+      </div>
+      <div class="aside-card"><h2>What to include</h2>
+        <ul class="check-list compact">
+          <li>Product type and how it will be used</li>
+          <li>PCB, enclosure or assembly scope</li>
+          <li>Prototype and production quantity</li>
+          <li>Target date and any fixed interfaces</li>
+        </ul>
+      </div>
+      <div class="aside-card"><h2>Prefer email or chat?</h2>
+        <p>Email <a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a> or use the WhatsApp button at the bottom right. Both reach the same project team.</p>
+      </div>
     </aside>
   </section>
+  <section class="container section faq-section"><div><h2>Quote questions</h2><p>What to expect when you send a project inquiry.</p></div><div class="faq-list"><details><summary>What happens after I send the form?</summary><p>Your message is reviewed against the scope you describe. We reply within 24 hours with the next steps, which may include a request for drawings, a clarification of quantities or a quote.</p></details><details><summary>Can I share files under an NDA?</summary><p>Yes. Select the NDA option or mention it in the summary. We can put the agreement in place before files are exchanged, and the form can be sent without an attachment.</p></details><details><summary>What if I do not have drawings yet?</summary><p>Describe the product, the function and the environment in the summary. A review can start from photos, dimensions and a description of the interfaces before a full drawing package exists.</p></details><details><summary>How is the quote structured?</summary><p>The quote separates the parts that apply to your project, such as design, prototypes, tooling, assembly and production unit pricing. The material, process and quantity affect each line.</p></details></div></section>
 </main>
 <footer class="site-footer"><div class="container">
   <div class="footer-grid">

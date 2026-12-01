@@ -1,7 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production.
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 
 ## Main pages
 
@@ -20,8 +20,17 @@
 - [PCB fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): bare boards, component sourcing and SMT assembly.
 - [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html): enclosure design and manufacturing for PCBs.
 - [Box build assembly](https://www.pcbmold.com/box-build-assembly.html): board, housing, wiring and controls integrated into one assembly.
-- [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): fit, mounting and connector planning.
-- [Compact IoT controller](https://www.pcbmold.com/compact-iot-controller.html): controller assembly example showing PCB and housing integration.
+
+## Engineering guides
+
+- [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): board geometry, connector clearance, mounting, materials and the first fit check.
+- [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html): matching an enclosure process to the project stage, volume and tolerance.
+- [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html): Gerber, BOM and pick-and-place checklist, revision control and common file mistakes.
+
+## Project examples
+
+- [Compact IoT controller](https://www.pcbmold.com/compact-iot-controller.html): controller assembly showing PCB and housing integration.
+- [USB fingerprint reader](https://www.pcbmold.com/usb-fingerprint-reader.html): compact capture unit with a custom housing, sensor window and populated PCB.
 
 ## Contact
 
@@ -35,4 +44,3 @@
 - Full text version: https://www.pcbmold.com/llms-full.txt
 - XML sitemap: https://www.pcbmold.com/sitemap.xml
 - RSS updates: https://www.pcbmold.com/feed.xml
-

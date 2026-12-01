@@ -13,10 +13,12 @@
     
       <meta name="theme-color" content="#f7f9f6">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/site.js?v=20261130d" defer></script>
+    <link rel="preload" as="image" href="assets/images/pcb-assembly-1200.webp" imagesrcset="assets/images/pcb-assembly-480.webp 480w, assets/images/pcb-assembly-800.webp 800w, assets/images/pcb-assembly-1200.webp 1200w" imagesizes="(max-width: 720px) calc(100vw - 44px), (max-width: 1100px) 46vw, 600px" fetchpriority="high">
+<link rel="stylesheet" href="assets/styles.css?v=20261201c">
+  <script src="assets/site.js?v=20261201c" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
   <link rel="canonical" href="https://www.pcbmold.com/pcb-assembly.html">
@@ -32,7 +34,7 @@
       "url": "https://www.pcbmold.com/",
       "telephone": "+86-139-2749-8231",
       "email": "sales@pcbmold.com",
-      "logo": "https://www.pcbmold.com/assets/favicon.png",
+      "logo": "https://www.pcbmold.com/assets/images/logo-512.png",
       "sameAs": [ "https://wa.me/8613927498231" ],
       "contactPoint": { "@type": "ContactPoint", "telephone": "+86-139-2749-8231", "email": "sales@pcbmold.com", "contactType": "sales", "availableLanguage": [ "en", "zh" ] },
       "address": {
@@ -63,16 +65,18 @@
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PCBMold">
-  <meta property="og:title" content="Custom PCB Fabrication & Assembly | PCBMold">
+  <meta property="og:title" content="Custom PCB Fabrication &amp; Assembly | PCBMold">
   <meta property="og:description" content="Request PCB fabrication, component sourcing and PCB assembly with enclosure fit reviewed as part of your project.">
   <meta property="og:url" content="https://www.pcbmold.com/pcb-assembly.html">
   <meta property="og:image" content="https://www.pcbmold.com/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Populated PCB assembly with connectors and gold test pads">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Custom PCB Fabrication & Assembly | PCBMold">
+  <meta name="twitter:title" content="Custom PCB Fabrication &amp; Assembly | PCBMold">
   <meta name="twitter:description" content="Request PCB fabrication, component sourcing and PCB assembly with enclosure fit reviewed as part of your project.">
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Populated PCB assembly with connectors and gold test pads">
 </head>
 <body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -90,7 +94,7 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">PCB &amp; PCBA</span></nav>  <div class="split-intro">
     <div><h1>PCB Fabrication &amp; Assembly</h1><p>Build a bare board or a populated assembly, and review the board outline, connectors and mounting points before the enclosure goes into production.</p><a class="button " href="request-a-quote.html?service=pcb">Request a Quote <span class="arrow" aria-hidden="true">→</span></a></div>
     <figure class="service-image">
-      <img src="assets/images/pcb-assembly.webp" alt="Close-up of a populated green circuit board with connectors and gold test pads" width="1400" height="933" fetchpriority="high">
+      <img src="assets/images/pcb-assembly-800.webp" srcset="assets/images/pcb-assembly-480.webp 480w, assets/images/pcb-assembly-800.webp 800w, assets/images/pcb-assembly-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 44px), (max-width: 1100px) 46vw, 600px" alt="Close-up of a populated green circuit board with connectors and gold test pads" width="1400" height="933" fetchpriority="high">
     </figure>
   </div>
 </section>
@@ -104,7 +108,7 @@
   <ul class="check-list"><li>Gerber and drill files</li><li>BOM with manufacturer part numbers</li><li>Pick-and-place or centroid file</li><li>Board STEP model and assembly drawings, if available</li></ul>
 </section>
 <section class="container section related-links"><p>Planning inputs: board files, bill of materials, component preferences, connector locations, assembly quantity and test requirements.</p><h2>Next steps in the build</h2>
-  <div>          <a class="text-link" href="custom-electronics-enclosures.html">Custom Electronics Enclosures <span class="arrow" aria-hidden="true">→</span></a>      <a class="text-link" href="box-build-assembly.html">Box Build Assembly <span class="arrow" aria-hidden="true">→</span></a>  </div>
+  <div>          <a class="text-link" href="pcb-assembly-files.html">PCB assembly files checklist <span class="arrow" aria-hidden="true">&rarr;</span></a>      <a class="text-link" href="custom-electronics-enclosures.html">Custom Electronics Enclosures <span class="arrow" aria-hidden="true">→</span></a>      <a class="text-link" href="box-build-assembly.html">Box Build Assembly <span class="arrow" aria-hidden="true">→</span></a>  </div>
 </section>
 </main>
       <footer class="site-footer"><div class="container">

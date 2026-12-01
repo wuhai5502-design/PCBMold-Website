@@ -33,6 +33,31 @@ if (briefForm) {
   const result = briefForm.querySelector('[data-form-result]');
   const originalLabel = button ? button.innerHTML : '';
 
+  const typeField = briefForm.querySelector('[name="project_type"]');
+  const subjectField = briefForm.querySelector('[name="_subject"]');
+  const modeMap = {
+    enclosure: 'enclosure',
+    pcb: 'pcb',
+    files: 'pcb',
+    assembly: 'boxbuild',
+    boxbuild: 'boxbuild',
+    new: 'full',
+    full: 'full'
+  };
+  const params = new URLSearchParams(location.search);
+  const requestedType = modeMap[params.get('mode')] || modeMap[params.get('service')];
+  const typeLabel = () => typeField && typeField.selectedIndex > 0 ? typeField.options[typeField.selectedIndex].text : '';
+
+  if (typeField && requestedType) {
+    typeField.value = requestedType;
+    if (subjectField) subjectField.value = 'New project inquiry: ' + typeLabel();
+  }
+  if (typeField && subjectField) {
+    typeField.addEventListener('change', () => {
+      subjectField.value = typeLabel() ? 'New project inquiry: ' + typeLabel() : 'New project inquiry from PCBMold website';
+    });
+  }
+
   briefForm.addEventListener('submit', async event => {
     event.preventDefault();
     if (!button || !result) return;
@@ -66,7 +91,8 @@ if (briefForm) {
       briefForm.reset();
       result.textContent = 'Thank you. Your message has been sent. We will reply within 24 hours.';
     } catch (error) {
-      const body = ['Work email: ' + email, '', 'Project summary', details].join('\r\n');
+      const typeText = typeLabel();
+      const body = ['Work email: ' + email, typeText ? 'Project type: ' + typeText : '', '', 'Project summary', details].join('\r\n');
       const mailto = 'mailto:sales@pcbmold.com?subject=' + encodeURIComponent('Project inquiry - ' + email) + '&body=' + encodeURIComponent(body);
       result.textContent = 'We could not send the form automatically. Please email us directly or use WhatsApp. We will reply within 24 hours. ';
       const fallback = document.createElement('a');

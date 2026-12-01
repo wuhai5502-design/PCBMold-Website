@@ -6,7 +6,34 @@
     <link>https://www.pcbmold.com/</link>
     <description>Custom PCBs, enclosures, box build assembly and OEM / ODM manufacturing from PCBMold.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How to Design a Custom Enclosure for an Existing PCB</title>
+      <link>https://www.pcbmold.com/design-enclosure-for-existing-pcb.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/design-enclosure-for-existing-pcb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>A practical checklist for capturing board geometry, clearing connectors and running the first enclosure fit check.</description>
+      <content:encoded><![CDATA[<p>A practical checklist for capturing board geometry, clearing connectors and running the first enclosure fit check.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Choosing an Enclosure Process: 3D Printing, CNC or Injection Molding</title>
+      <link>https://www.pcbmold.com/enclosure-manufacturing-process.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/enclosure-manufacturing-process.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>How to match an enclosure process to the project stage, volume and tolerance, and design the housing for the move to production.</description>
+      <content:encoded><![CDATA[<p>How to match an enclosure process to the project stage, volume and tolerance, and design the housing for the move to production.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PCB Assembly Files: A Checklist Before You Request a Quote</title>
+      <link>https://www.pcbmold.com/pcb-assembly-files.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/pcb-assembly-files.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>The Gerber, BOM and pick-and-place data an assembly quote depends on, plus the revision mistakes that cause requotes.</description>
+      <content:encoded><![CDATA[<p>The Gerber, BOM and pick-and-place data an assembly quote depends on, plus the revision mistakes that cause requotes.</p>]]></content:encoded>
+    </item>
     <item>
       <title>USB Fingerprint Reader</title>
       <link>https://www.pcbmold.com/usb-fingerprint-reader.html</link>
