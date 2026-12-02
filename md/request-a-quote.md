@@ -9,6 +9,13 @@ updated: 2026-12-02
 
 Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.
 
+## Typical timing
+
+- **Custom design to prototype:** about 15 days
+- **Mold start to shipment:** about 30 days
+
+Typical for a standard project; tooling, testing and quantity can change the schedule.
+
 ## What happens next
 
 1. We read the summary and check the scope against the services you need.
@@ -45,3 +52,7 @@ Describe the product, the function and the environment in the summary. A review 
 ### How is the quote structured?
 
 The quote separates the parts that apply to your project, such as design, prototypes, tooling, assembly and production unit pricing. The material, process and quantity affect each line.
+
+### What is the typical lead time?
+
+A standard project typically runs about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling complexity, testing and quantity can change the schedule; the quote confirms the dates for your project.

@@ -19,6 +19,8 @@ Box build brings the board, housing, wiring and controls together. The assembly 
 
 Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
 
+**Typical timing:** mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
+
 ## Review points
 
 ### Electromechanical integration

@@ -19,6 +19,8 @@ The enclosure is designed around the populated PCB, not the bare outline. Mounti
 
 The same review decides the process: 3D printing or CNC for a fit check and low volume, injection molding when the design is stable and the volume can carry a tool.
 
+**Typical timing:** about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
+
 ## Review points
 
 ### Design around your board

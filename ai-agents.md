@@ -47,6 +47,12 @@ A useful first inquiry includes: product type, function and environment, PCB or 
 - Enclosure: populated PCB model or measured photos, housing model if available, connector and component clearances, material and finish preferences, quantities.
 - Assembly: assembly drawing, test requirements, programming or firmware notes, packing and labeling requirements.
 
+## Typical lead times
+
+- Custom design to prototype sample: about 15 days.
+- Mold start to shipment: about 30 days.
+- These are typical for a standard project; tooling complexity, testing and quantity can change the schedule. Confirm the dates in the quote.
+
 ## Constraints
 
 - No public price list; quotes are project-specific.

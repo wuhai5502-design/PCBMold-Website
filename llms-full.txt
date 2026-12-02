@@ -85,6 +85,8 @@ Prototype the housing, fit it to the real board, and settle material, finish and
 
 Pilot build, agreed tests, then production units packed and ready for the next step.
 
+Typical for a standard project. Tooling complexity, testing and quantity can change the schedule; confirm the dates in the quote.
+
 **Q: See the full 12-step process +**
 
 #### From plan to finished unit
@@ -177,6 +179,8 @@ Build a bare board or a populated assembly, and review the board outline, connec
 PCBMold builds bare boards and populated assemblies for prototypes, pilot builds and production. The board is reviewed against the connectors, mounting points and housing it has to fit, so fabrication and assembly decisions support the enclosure instead of arriving after it.
 
 Send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting, and flag anything that would change the build.
+
+Typical timing: about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
 
 ### Review points
 
@@ -283,6 +287,8 @@ The enclosure is designed around the populated PCB, not the bare outline. Mounti
 
 The same review decides the process: 3D printing or CNC for a fit check and low volume, injection molding when the design is stable and the volume can carry a tool.
 
+Typical timing: about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
+
 ### Review points
 
 #### Design around your board
@@ -387,6 +393,8 @@ Bring the board, enclosure, connectors and cables together with a defined assemb
 Box build brings the board, housing, wiring and controls together. The assembly sequence, fasteners, cable routing, labels and test plan are defined before the pilot, so the finished unit can be built the same way again.
 
 Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
+
+Typical timing: mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
 
 ### Review points
 
@@ -1551,6 +1559,10 @@ Engineer reviewNDA on requestReply within 24 hours
 
 We will reply within 24 hours after receiving your inquiry.
 
+### Typical timing
+
+Typical for a standard project; tooling, testing and quantity can change the schedule.
+
 ### What happens next
 
 1. We read the summary and check the scope against the services you need.
@@ -1591,6 +1603,11 @@ A: The quote separates the parts that apply to your project, such as design, pro
 
 **Q: How is the quote structured?**
 The quote separates the parts that apply to your project, such as design, prototypes, tooling, assembly and production unit pricing. The material, process and quantity affect each line.
+
+A: A standard project typically runs about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling complexity, testing and quantity can change the schedule; the quote confirms the dates for your project.
+
+**Q: What is the typical lead time?**
+A standard project typically runs about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling complexity, testing and quantity can change the schedule; the quote confirms the dates for your project.
 
 ## About PCBMold
 Source: https://www.pcbmold.com/about.html

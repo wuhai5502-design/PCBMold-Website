@@ -97,6 +97,16 @@ The board and housing are developed in parallel, then checked together before ei
 2. 02 Validate Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
 3. 03 Produce Pilot build, agreed tests, then production units packed and ready for the next step.
 
+15 days
+
+Custom design to prototype sample
+
+30 days
+
+Mold start to shipment
+
+Typical for a standard project. Tooling complexity, testing and quantity can change the schedule; confirm the dates in the quote.
+
 ### See the full 12-step process +
 
 Tell us what you already have and where the project is stuck. We will reply with the next practical step.

@@ -60,6 +60,12 @@ Three parts that follow one board from fabrication to assembly and the tool.
 - [Sitemap](https://www.pcbmold.com/sitemap.xml)
 - [RSS feed](https://www.pcbmold.com/feed.xml)
 
+## Typical lead times
+
+- Custom design to prototype sample: about 15 days.
+- Mold start to shipment: about 30 days.
+- Typical for a standard project; tooling complexity, testing and quantity can change the schedule. Confirm in the quote.
+
 ## Notes for agents
 
 - No prices are published. Quotes are project-specific and depend on files, quantity, material, tooling and test scope.

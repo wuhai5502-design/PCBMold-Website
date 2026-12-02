@@ -19,6 +19,8 @@ PCBMold builds bare boards and populated assemblies for prototypes, pilot builds
 
 Send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting, and flag anything that would change the build.
 
+**Typical timing:** about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
+
 ## Review points
 
 ### PCB fabrication
