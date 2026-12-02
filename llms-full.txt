@@ -109,9 +109,9 @@ A dual-interface reader with display, contact slot and contactless area, built a
 
 A compact USB capture unit with a custom housing, sensor window and populated PCB.
 
-#### From Idea to Finished Unit
+#### New Manufacturing Series: PCB, PCBA and Tooling
 
-How schematic, PCB, enclosure, assembly and delivery fit into one OEM / ODM path.
+Three guides follow one board from fabrication to assembly and the tooling decision.
 
 ### From files to the finished build
 
@@ -194,6 +194,12 @@ Share the connectors, switches and tall components that affect how the board sea
 - BOM with manufacturer part numbers
 - Pick-and-place or centroid file
 - Board STEP model and assembly drawings, if available
+Read next
+
+### What happens before and after this service
+
+Fabrication and assembly are two steps in the same build. These guides go deeper into each.
+
 Planning inputs: board files, bill of materials, component preferences, connector locations, assembly quantity and test requirements.
 
 ### Next steps in the build
@@ -225,6 +231,12 @@ For enclosure-only work, start with a board model or measured photos. Indicate t
 - PCB photos with overall dimensions if a model is unavailable
 - Requirements for finish, material and mounting
 - Prototype and estimated production quantities
+Read next
+
+### How the housing moves from design to tooling
+
+Two reads: the tooling decisions behind a mold, and how to choose the process for the stage you are at.
+
 Planning inputs: PCB outline, component heights, mounting points, connector openings, material preference, quantity and assembly sequence.
 
 ### Related manufacturing steps
@@ -256,6 +268,12 @@ Specify which parts you supply and which parts belong in the quote so the projec
 - Assembly drawing and wiring diagram
 - Firmware and test instructions if required
 - Packing, labeling and acceptance requirements
+Read next
+
+### The board and the housing behind the build
+
+Assembly brings two tracks together. These guides cover the board build and the housing tooling on either side.
+
 Planning inputs: board and housing files, wiring or connector needs, labeling requirements, quantity and agreed functional checks.
 
 ### Connected services
@@ -1097,7 +1115,7 @@ One team from PCB to finished unit: the board, housing and assembly are reviewed
 
 ### Need a reader built as a complete unit?
 
-### Related capabilities
+### Related capabilities and news
 
 ## USB Fingerprint Reader
 Source: https://www.pcbmold.com/usb-fingerprint-reader.html
@@ -1134,6 +1152,14 @@ Source: https://www.pcbmold.com/news.html
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
+### A Dual-Interface Card Reader, From PCB to Finished Unit
+
+Contact and contactless reading in one housing, built as one project from board to test.
+
+### New Manufacturing Series: PCB, PCBA and Tooling
+
+Three guides follow one board from fabrication to assembly and into the tooling decision.
+
 ### From Idea to Finished Unit: PCBMold Delivers Full-Process OEM and ODM Manufacturing
 
 How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow.
@@ -1145,6 +1171,84 @@ The engineering guides cover the technical decisions behind these projects: encl
 - Fitting a housing to an existing board
 - Choosing a prototype or production process
 - Preparing fabrication and assembly files
+
+## A Dual-Interface Card Reader, From PCB to Finished Unit
+Source: https://www.pcbmold.com/news-dual-interface-reader.html
+
+News
+
+A contact slot, a contactless area and a display in one housing: the new reader project shows what a one-stop build looks like from the board up.
+
+_Contact and contactless reading in one housing, built as a finished unit._
+
+The newest project on our site is a small example of the full path: one board, one housing and one finished unit. The reader takes contact IC cards through the slot at the top and contactless cards at the marked area below the display. The front carries the screen; the base brings out a USB-C port and a speaker opening.
+
+It is not a board looking for a housing. The board, the enclosure and the assembly sequence were reviewed together, so the display window, card slot and connector openings were settled before tooling.
+
+### Two interfaces in one housing
+
+The contact slot and the contactless area do different jobs, but they share the same front panel. That makes the layout a fit problem as much as an electronics problem: the slot has to align with the reader, the display has to sit behind its window, and the USB-C opening has to clear the connector on the board.
+
+- Contact: the card is inserted into the slot at the top of the housing.
+- Contactless: the card is presented to the marked area below the display.
+- Display: the front window carries the prompt or status during a read.
+- Host connection: USB-C at the base, next to the speaker opening.
+
+### From board to finished unit
+
+The build follows the same four stages as any custom device. Each stage is documented in the new PCB fabrication guide, the PCBA assembly guide and the tooling guide in our manufacturing series.
+
+- Design and PCB: schematic, layout and fabrication files, with the reader, display and connector positions fixed on the board.
+- Enclosure: a two-part housing designed around the board, including the display window, card slot, USB-C and speaker openings.
+- Assembly: SMT assembly, display and reader integration, fasteners and the final box build.
+- Test and delivery: card read checks, display and interface checks, final inspection and packing.
+
+### A one-stop example, not a catalogue item
+
+The reader is a good illustration of why the board and the housing should be reviewed together. A change to the connector height moves the USB-C opening; a change to the display stack moves the window; a change to the card slot moves the top wall. Handling those changes in one project is faster than passing them between suppliers.
+
+If you already have a board, the housing can be designed around it. If the product is still at the idea stage, the electronics, housing and assembly sequence can be scoped before files exist. The full reader page shows the parts, and the project cases show how the same approach applies to other products.
+
+For the manufacturing side, start with PCB fabrication and assembly, custom enclosures and box build assembly.
+
+### Have a reader or terminal to build?
+
+### Related news
+
+## New Manufacturing Series: PCB, PCBA and Tooling
+Source: https://www.pcbmold.com/news-manufacturing-series.html
+
+News
+
+Three standalone guides, one production path: fabrication, assembly and the tool behind the housing.
+
+_The series starts with the stack-up: the choice that shapes fabrication, assembly and cost._
+
+We have published a three-part series on the steps between a design and a finished unit. Each part is a standalone guide, but they are written to be read in order: the board is fabricated, the board is assembled, and the housing goes into a tool.
+
+The reason is practical. Most project delays do not come from a single difficult decision; they come from a decision in one stage that was made without the next stage in view. A stack-up that ignores assembly, a BOM that ignores a part's lifecycle, or a housing that ignores draft all surface later than they should.
+
+### Part 1: PCB fabrication
+
+PCB Fabrication: The Choices That Affect the Board covers the stack-up, laminate, copper weight, surface finish, solder mask, panelisation and the DFM checks to run before release. It is the part to read before the Gerbers go out, not after the boards arrive.
+
+### Part 2: PCBA
+
+PCBA: What Changes When the Board Becomes an Assembly looks at the other side of the handoff: turnkey or consigned parts, BOM health, stencil and reflow, placement, inspection and test coverage. It explains why a good board can still produce a difficult first build.
+
+### Part 3: Injection molding tooling
+
+Injection Molding Tooling: What to Settle Before the Steel Is Cut covers moldability, cavitation, gates, cooling, ejection, steel and the T1 first article. It is written for the review that happens before the tool is cut, when changes are still inexpensive.
+
+### How to use the series
+
+Each part is about 1,100 words and includes four FAQs. You can start with the stage you are in, or read all three before a new project. The series index is on the engineering guides page, and the same guides are linked from the PCB and PCBA service page and the enclosure service page.
+
+If you want to see the ideas applied to a product, the dual-interface card reader follows the same path from board to housing to assembly. The build note walks through that example.
+
+### Planning a board and a housing?
+
+### Related news
 
 ## From Idea to Finished Unit
 Source: https://www.pcbmold.com/news-full-process-solution.html

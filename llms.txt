@@ -7,6 +7,8 @@
 
 - [Home](https://www.pcbmold.com/)
 - [News](https://www.pcbmold.com/news.html)
+- [A dual-interface card reader, from PCB to finished unit](https://www.pcbmold.com/news-dual-interface-reader.html): contact and contactless reading in one housing.
+- [New manufacturing series: PCB, PCBA and tooling](https://www.pcbmold.com/news-manufacturing-series.html): three guides on fabrication, assembly and tooling.
 - [From Idea to Finished Unit](https://www.pcbmold.com/news-full-process-solution.html)
 - [OEM / ODM support](https://www.pcbmold.com/#oem-odm)
 - [Project cases](https://www.pcbmold.com/project-cases.html)

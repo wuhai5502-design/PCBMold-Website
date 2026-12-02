@@ -500,3 +500,5 @@ input[readonly] { background: var(--paper); }
 @media (max-width: 720px) { .series-callout { grid-template-columns: 1fr; gap: 22px; padding: 28px 0; } }
 
 .series-callout + .related-links { margin-top: 44px; padding-top: 0; border-top: 0; }
+
+.stackup-media img { max-height: none; object-fit: contain; background: var(--paper); }
