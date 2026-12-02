@@ -2,7 +2,7 @@
 title: "Request a Quote"
 description: "Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development."
 url: https://www.pcbmold.com/request-a-quote.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Request a Quote

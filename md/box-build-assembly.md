@@ -2,7 +2,7 @@
 title: "Box Build Assembly"
 description: "Box build assembly that integrates the board, housing, wiring, controls and labeling into one tested unit with an agreed acceptance plan."
 url: https://www.pcbmold.com/box-build-assembly.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Box Build Assembly

@@ -2,7 +2,7 @@
 title: "PCB Fabrication & Assembly"
 description: "PCB fabrication, component sourcing and SMT assembly for prototypes, pilots and production, reviewed against the enclosure and the assembly plan."
 url: https://www.pcbmold.com/pcb-assembly.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # PCB Fabrication & Assembly

@@ -2,7 +2,7 @@
 title: "Project Cases"
 description: "Three electronics project cases showing how a PCB, housing, connectors and assembly sequence are planned together."
 url: https://www.pcbmold.com/project-cases.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Project Cases

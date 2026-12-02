@@ -2,7 +2,7 @@
 title: "News"
 description: "Read PCBMold news on OEM and ODM electronics manufacturing, from schematic and PCB to enclosure, assembly and delivery."
 url: https://www.pcbmold.com/news.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # News

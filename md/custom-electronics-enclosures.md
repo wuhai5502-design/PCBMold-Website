@@ -2,7 +2,7 @@
 title: "Custom Electronics Enclosures"
 description: "Custom enclosure design and manufacturing around your PCB: fit review, 3D printing, CNC machining and injection molding tooling."
 url: https://www.pcbmold.com/custom-electronics-enclosures.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Custom Electronics Enclosures

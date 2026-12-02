@@ -2,7 +2,7 @@
 title: "How to Design a Custom Enclosure for an Existing PCB"
 description: "A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check."
 url: https://www.pcbmold.com/design-enclosure-for-existing-pcb.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # How to Design a Custom Enclosure for an Existing PCB

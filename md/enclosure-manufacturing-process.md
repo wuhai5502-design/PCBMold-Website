@@ -2,7 +2,7 @@
 title: "3D Printing, CNC Machining or Injection Molding: Choosing an Enclosure Process"
 description: "Compare 3D printing, CNC machining and injection molding for custom electronics enclosures: when each process fits, design rules, tooling and cost drivers."
 url: https://www.pcbmold.com/enclosure-manufacturing-process.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 3D Printing, CNC Machining or Injection Molding: Choosing an Enclosure Process

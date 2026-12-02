@@ -2,7 +2,7 @@
 title: "Custom PCBs, Enclosures & Assembly."
 description: "PCBMold provides OEM and ODM manufacturing for custom PCBs, enclosures and box build assemblies, from prototype to production."
 url: https://www.pcbmold.com/
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Custom PCBs, Enclosures & Assembly.

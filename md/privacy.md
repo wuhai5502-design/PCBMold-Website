@@ -2,7 +2,7 @@
 title: "Privacy & File Handling"
 description: "Learn how PCBMold handles project details and files you share after using the quote form."
 url: https://www.pcbmold.com/privacy.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Privacy & File Handling

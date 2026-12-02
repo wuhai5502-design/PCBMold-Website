@@ -2,7 +2,7 @@
 title: "PCB Assembly Files: A Checklist Before You Request a Quote"
 description: "A checklist for PCB assembly files: Gerber and drill data, BOM details, pick-and-place data, assembly drawings, revision control and common mistakes."
 url: https://www.pcbmold.com/pcb-assembly-files.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # PCB Assembly Files: A Checklist Before You Request a Quote

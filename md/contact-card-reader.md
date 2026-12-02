@@ -2,7 +2,7 @@
 title: "Contact and Contactless Card Reader"
 description: "A dual-interface card reader built as one project: PCB design, custom enclosure, assembly and test for access control, kiosk and identification devices."
 url: https://www.pcbmold.com/contact-card-reader.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Contact and Contactless Card Reader

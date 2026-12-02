@@ -2,7 +2,7 @@
 title: "USB Fingerprint Reader"
 description: "USB fingerprint reader with a custom compact housing, sensor window and PCB assembly, developed from board layout to finished unit."
 url: https://www.pcbmold.com/usb-fingerprint-reader.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # USB Fingerprint Reader

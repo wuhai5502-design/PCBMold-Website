@@ -2,7 +2,7 @@
 title: "Compact IoT Controller"
 description: "A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together."
 url: https://www.pcbmold.com/compact-iot-controller.html
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Compact IoT Controller
