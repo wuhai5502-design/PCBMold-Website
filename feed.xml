@@ -37,7 +37,7 @@
     <item>
       <title>Contact and Contactless Card Reader</title>
       <link>https://www.pcbmold.com/contact-card-reader.html</link>
-      <guid isPermaLink=true>https://www.pcbmold.com/contact-card-reader.html</guid>
+      <guid isPermaLink="true">https://www.pcbmold.com/contact-card-reader.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>PCBMold</dc:creator>
       <description>A dual-interface card reader with display, contact slot and contactless area, built as one complete unit.</description>
