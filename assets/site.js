@@ -36,6 +36,52 @@ if (briefForm) {
   const emailField = briefForm.querySelector('[name="email"]');
   const replyField = briefForm.querySelector('[name="_replyto"]');
   const button = briefForm.querySelector('[data-send-brief]');
+  const successPanel = document.querySelector('[data-form-success]');
+  const sendAnother = document.querySelector('[data-send-another]');
+  const resultNote = briefForm.querySelector('[data-form-result]');
+  const originalButton = button ? button.innerHTML : '';
+  let submitted = false;
+  let submitTimer = null;
+  const frame = document.createElement('iframe');
+  frame.name = 'quote-submit-frame';
+  frame.title = 'Quote form submission';
+  frame.hidden = true;
+  frame.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(frame);
+  briefForm.target = frame.name;
+
+  const showSuccess = () => {
+    if (!successPanel || !successPanel.hidden) return;
+    if (submitTimer) clearTimeout(submitTimer);
+    briefForm.hidden = true;
+    successPanel.hidden = false;
+    successPanel.focus({ preventScroll: true });
+    successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    window.dataLayer.push({ event: 'quote_success' });
+  };
+
+  frame.addEventListener('load', () => {
+    if (submitted) showSuccess();
+  });
+
+  if (sendAnother) {
+    sendAnother.addEventListener('click', () => {
+      if (!successPanel) return;
+      successPanel.hidden = true;
+      briefForm.hidden = false;
+      briefForm.reset();
+      submitted = false;
+      if (button) {
+        button.disabled = false;
+        button.innerHTML = originalButton;
+      }
+      if (resultNote) {
+        resultNote.classList.remove('form-error');
+        resultNote.textContent = 'We will reply within 24 hours after receiving your inquiry.';
+      }
+      briefForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
   const modeMap = {
     enclosure: 'enclosure',
     pcb: 'pcb',
@@ -60,12 +106,29 @@ if (briefForm) {
   }
 
   briefForm.addEventListener('submit', () => {
+    submitted = true;
     window.dataLayer.push({ event: 'quote_submit', project_type: typeField ? typeField.value : '' });
     if (emailField && replyField) replyField.value = emailField.value.trim();
+    if (resultNote) {
+      resultNote.classList.remove('form-error');
+      resultNote.textContent = 'We will reply within 24 hours after receiving your inquiry.';
+    }
     if (button) {
       button.disabled = true;
       button.textContent = 'Sending...';
     }
+    if (submitTimer) clearTimeout(submitTimer);
+    submitTimer = setTimeout(() => {
+      if (!successPanel || !successPanel.hidden) return;
+      if (button) {
+        button.disabled = false;
+        button.innerHTML = originalButton;
+      }
+      if (resultNote) {
+        resultNote.textContent = 'We could not confirm the submission yet. Please wait a moment, or email sales@pcbmold.com.';
+        resultNote.classList.add('form-error');
+      }
+    }, 15000);
   });
 }
 

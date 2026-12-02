@@ -9,6 +9,20 @@ updated: 2026-12-02
 
 Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.
 
+✓
+
+Inquiry received
+
+## Thank you!
+
+Your inquiry has been received. We will reply within 24 hours.
+
+Your project summary is with our engineering team. If you need to add files, reply to the email from sales@pcbmold.com.
+
+[Back to home →](https://www.pcbmold.com/index.html)
+
+Send another inquiry
+
 ## Typical timing
 
 - **Custom design to prototype:** about 15 days

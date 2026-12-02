@@ -1587,6 +1587,14 @@ Engineer reviewNDA on requestReply within 24 hours
 
 We will reply within 24 hours after receiving your inquiry.
 
+Inquiry received
+
+### Thank you!
+
+Your inquiry has been received. We will reply within 24 hours.
+
+Your project summary is with our engineering team. If you need to add files, reply to the email from sales@pcbmold.com.
+
 ### Typical timing
 
 Typical for a standard project; tooling, testing and quantity can change the schedule.
