@@ -1,5 +1,7 @@
 'use strict';
 
+window.dataLayer = window.dataLayer || [];
+
 if (location.hostname === 'pcbmold.com') {
   location.replace('https://www.pcbmold.com' + location.pathname + location.search + location.hash);
 }
@@ -58,6 +60,7 @@ if (briefForm) {
   }
 
   briefForm.addEventListener('submit', () => {
+    window.dataLayer.push({ event: 'quote_submit', project_type: typeField ? typeField.value : '' });
     if (emailField && replyField) replyField.value = emailField.value.trim();
     if (button) {
       button.disabled = true;
@@ -65,3 +68,14 @@ if (briefForm) {
     }
   });
 }
+
+
+document.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  if (link.href.startsWith('https://wa.me/')) {
+    window.dataLayer.push({ event: 'whatsapp_click', page: location.pathname });
+  } else if (link.href.startsWith('mailto:')) {
+    window.dataLayer.push({ event: 'email_click', page: location.pathname });
+  }
+});

@@ -47,6 +47,9 @@ Three parts that follow one board from fabrication to assembly and the tool.
 
 ## Company
 
+- [About PCBMold](https://www.pcbmold.com/about.html): the company, the team and how a project is reviewed.
+- [Quality and inspection](https://www.pcbmold.com/quality.html): checks, revisions, records and compliance.
+- [Contact](https://www.pcbmold.com/contact.html): email, phone, WhatsApp and address.
 - [Privacy and file handling](https://www.pcbmold.com/privacy.html): how project information and files are handled.
 
 ## Machine-readable files

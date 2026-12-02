@@ -502,3 +502,18 @@ input[readonly] { background: var(--paper); }
 .series-callout + .related-links { margin-top: 44px; padding-top: 0; border-top: 0; }
 
 .stackup-media img { max-height: none; object-fit: contain; background: var(--paper); }
+
+
+/* Trust and footer links */
+.footer-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; font-size: .9rem; }
+.footer-links a { color: var(--muted); text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+.form-trust { margin-top: 14px; font-size: .82rem; color: var(--muted); }
+.form-trust span + span::before { content: " \00b7 "; }
+
+
+/* Service page material list */
+.service-specs { display: grid; grid-template-columns: .72fr 1.28fr; gap: clamp(24px, 5vw, 64px); align-items: start; }
+.service-specs .section-heading { display: block; margin-bottom: 0; }
+.service-specs .section-heading p { margin-top: 8px; max-width: 36ch; }
+@media (max-width: 900px) { .service-specs { grid-template-columns: 1fr; gap: 16px; } }

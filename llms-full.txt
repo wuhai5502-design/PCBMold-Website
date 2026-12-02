@@ -172,35 +172,103 @@ Source: https://www.pcbmold.com/pcb-assembly.html
 
 Build a bare board or a populated assembly, and review the board outline, connectors and mounting points before the enclosure goes into production.
 
-### PCB review points
+### Bare board or populated assembly
+
+PCBMold builds bare boards and populated assemblies for prototypes, pilot builds and production. The board is reviewed against the connectors, mounting points and housing it has to fit, so fabrication and assembly decisions support the enclosure instead of arriving after it.
+
+Send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting, and flag anything that would change the build.
+
+### Review points
 
 #### PCB fabrication
 
-Review board dimensions, fabrication notes, copper stackup, finish and the requirements in your production files.
+Review board dimensions, fabrication notes, copper stack-up, finish and the requirements in your production files.
 
 #### Component sourcing and assembly
 
-Review bill of materials, placement files, substitutions and whether parts are supplied by you or included in the quote.
+Review the BOM, placement files, substitutions and whether parts are supplied by you or included in the quote.
 
 #### Prototype and pilot builds
 
 Confirm the manufacturing revision, assembly fit and test scope before planning the production build.
 
+### How a project runs
+
+Four stages, reviewed as one build.
+
+1. 01File and DFM reviewCheck the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+
+#### File and DFM review
+
+Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+
+1. 02Fabrication and sourcingRelease the approved board and review part availability, alternates and the assembly plan.
+
+#### Fabrication and sourcing
+
+Release the approved board and review part availability, alternates and the assembly plan.
+
+1. 03AssemblyStencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
+
+#### Assembly
+
+Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
+
+1. 04Inspection and testAOI and X-ray where needed, then functional test to the agreed procedure and packing.
+
+#### Inspection and test
+
+AOI and X-ray where needed, then functional test to the agreed procedure and packing.
+
+### Process and materials
+
+Confirmed against the files and the product stage before quoting.
+
+- Rigid PCBs from single-sided to multilayer, reviewed against the files
+- FR-4 and higher-Tg laminates; ENIG, HASL or OSP finish as specified
+- SMT and through-hole assembly; turnkey or consigned parts
+- Board outline and panel reviewed against the enclosure and assembly
+- AOI, X-ray for hidden joints and functional test where the project requires it
+
 ### Files for a PCB quote
 
-Share the connectors, switches and tall components that affect how the board seats in the housing.
+Send the files you have; we will confirm what is missing before the quote.
 
 - Gerber and drill files
 - BOM with manufacturer part numbers
 - Pick-and-place or centroid file
 - Board STEP model and assembly drawings, if available
+- Test requirements and acceptable alternates
+
+### Questions about this service
+
+Short answers before you send the files.
+
+A: Yes. Consigned parts are checked on arrival for part number, packaging and condition. Any substitution still needs approval, and the BOM should list the approved manufacturer part numbers.
+
+**Q: Can you assemble a board with parts I supply?**
+Yes. Consigned parts are checked on arrival for part number, packaging and condition. Any substitution still needs approval, and the BOM should list the approved manufacturer part numbers.
+
+A: Yes. The BOM, pick-and-place data and assembly drawing are checked against each other before quoting. Missing reference designators, DNP lines or approved alternates are flagged early.
+
+**Q: Do you review the BOM and placement file?**
+Yes. The BOM, pick-and-place data and assembly drawing are checked against each other before quoting. Missing reference designators, DNP lines or approved alternates are flagged early.
+
+A: Agree the test scope before the build: visual and AOI inspection, X-ray where hidden joints need it, and functional test to a written procedure. Test points and pass/fail limits are part of that review.
+
+**Q: How is testing defined?**
+Agree the test scope before the build: visual and AOI inspection, X-ray where hidden joints need it, and functional test to a written procedure. Test points and pass/fail limits are part of that review.
+
+A: Yes. The same files can be used for a prototype, a pilot build and production. The assembly process and test coverage are matched to the stage and quantity.
+
+**Q: Can you support both prototype and production quantities?**
+Yes. The same files can be used for a prototype, a pilot build and production. The assembly process and test coverage are matched to the stage and quantity.
+
 Read next
 
 ### What happens before and after this service
 
 Fabrication and assembly are two steps in the same build. These guides go deeper into each.
-
-Planning inputs: board files, bill of materials, component preferences, connector locations, assembly quantity and test requirements.
 
 ### Next steps in the build
 
@@ -209,35 +277,103 @@ Source: https://www.pcbmold.com/custom-electronics-enclosures.html
 
 Start with your PCB, housing model or physical sample. Work through connector openings, fasteners, materials and assembly access with the same project team.
 
-### Enclosure review points
+### A housing around the real board
+
+The enclosure is designed around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
+
+The same review decides the process: 3D printing or CNC for a fit check and low volume, injection molding when the design is stable and the volume can carry a tool.
+
+### Review points
 
 #### Design around your board
 
-Map the mounting holes, connector positions, component heights, cable bends and any antenna or heat-dissipation requirements.
+Map mounting holes, connector positions, component heights, cable bends and any antenna or heat-dissipation requirements.
 
 #### 3D printing and CNC machining
 
-Compare prototype processes for fit checks, appearance and early production. Match the process to the material, geometry and finish.
+Compare prototype processes for fit, appearance and early production. Match the process to the material, geometry and finish.
 
 #### Injection tooling and molding
 
 Review the tooling approach and quote pilot parts and production quantities after the housing design is stable.
 
+### How a project runs
+
+Four stages, reviewed as one build.
+
+1. 01Fit reviewCheck the board model or measured photos, connector access and the assembly sequence.
+
+#### Fit review
+
+Check the board model or measured photos, connector access and the assembly sequence.
+
+1. 02PrototypeMake a fit sample in the process that answers the current question: print, machine or a soft tool.
+
+#### Prototype
+
+Make a fit sample in the process that answers the current question: print, machine or a soft tool.
+
+1. 03Tooling reviewSettle draft, wall thickness, gates, cooling and the T1 plan before the steel is cut.
+
+#### Tooling review
+
+Settle draft, wall thickness, gates, cooling and the T1 plan before the steel is cut.
+
+1. 04Pilot and productionApprove the first article, then run pilot and production parts with the agreed finish and checks.
+
+#### Pilot and production
+
+Approve the first article, then run pilot and production parts with the agreed finish and checks.
+
+### Process and materials
+
+Confirmed against the files and the product stage before quoting.
+
+- 3D printing for fit checks and low-volume housings
+- CNC machining for tight tolerances, metal parts and bridge builds
+- Injection molding and tooling for stable designs at volume
+- ABS, PC, PC-ABS and PA options, with finish and texture agreed per project
+- Gaskets, sealing and ingress requirements reviewed with the joint design
+
 ### Details for an enclosure quote
 
-For enclosure-only work, start with a board model or measured photos. Indicate the environment and the intended cable or connector access.
+Send the files you have; we will confirm what is missing before the quote.
 
 - Assembly or PCB STEP model and 2D drawings
 - PCB photos with overall dimensions if a model is unavailable
 - Requirements for finish, material and mounting
 - Prototype and estimated production quantities
+- Environment and ingress requirements
+
+### Questions about this service
+
+Short answers before you send the files.
+
+A: Yes. Clear photos with overall dimensions, mounting-hole positions and connector locations are enough to start. A STEP model of the populated board reduces assumptions and shortens the fit check.
+
+**Q: Can you design an enclosure from photos instead of a CAD model?**
+Yes. Clear photos with overall dimensions, mounting-hole positions and connector locations are enough to start. A STEP model of the populated board reduces assumptions and shortens the fit check.
+
+A: Use 3D printing or CNC for fit checks and low volume. Move to injection molding when the design is stable and the volume can carry the tool. The process guide compares the trade-offs.
+
+**Q: Which process should I choose: 3D printing, CNC or injection molding?**
+Use 3D printing or CNC for fit checks and low volume. Move to injection molding when the design is stable and the volume can carry the tool. The process guide compares the trade-offs.
+
+A: Yes. A prototype housing is the usual way to check fit, connector access and assembly order before committing to a tool.
+
+**Q: Can you make a prototype before tooling?**
+Yes. A prototype housing is the usual way to check fit, connector access and assembly order before committing to a tool.
+
+A: Small steel-safe changes are easier than changes that add material or a new side action. The T1 report and the fit check define what changes before T2.
+
+**Q: What happens if the design changes after T1?**
+Small steel-safe changes are easier than changes that add material or a new side action. The T1 report and the fit check define what changes before T2.
+
 Read next
 
 ### How the housing moves from design to tooling
 
 Two reads: the tooling decisions behind a mold, and how to choose the process for the stage you are at.
-
-Planning inputs: PCB outline, component heights, mounting points, connector openings, material preference, quantity and assembly sequence.
 
 ### Related manufacturing steps
 
@@ -246,35 +382,102 @@ Source: https://www.pcbmold.com/box-build-assembly.html
 
 Bring the board, enclosure, connectors and cables together with a defined assembly sequence and acceptance checks for the finished unit.
 
-### Box build review points
+### One unit, not a box of parts
+
+Box build brings the board, housing, wiring and controls together. The assembly sequence, fasteners, cable routing, labels and test plan are defined before the pilot, so the finished unit can be built the same way again.
+
+Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
+
+### Review points
 
 #### Electromechanical integration
 
-Specify the board mounting, fasteners, cable routing, panel hardware, seals and labeling required by your assembly.
+Specify board mounting, fasteners, cable routing, panel hardware, seals and labeling for the assembly.
 
 #### Functional checks
 
-Agree on the test procedure, fixtures, firmware or configuration and pass criteria before work starts.
+Agree the test procedure, fixtures, firmware or configuration and pass criteria before work starts.
 
 #### Pilot to production
 
 Use the approved pilot build and documented assembly instructions to define repeatable production and packing.
 
+### How a project runs
+
+Four stages, reviewed as one build.
+
+1. 01Scope and BOMConfirm which parts are supplied by you, which are sourced, and how the unit is configured.
+
+#### Scope and BOM
+
+Confirm which parts are supplied by you, which are sourced, and how the unit is configured.
+
+1. 02Pilot buildAssemble the first units to the drawing, record the sequence and fix any access or fit issues.
+
+#### Pilot build
+
+Assemble the first units to the drawing, record the sequence and fix any access or fit issues.
+
+1. 03TestRun the agreed functional and safety checks, record the results and identify the firmware or configuration.
+
+#### Test
+
+Run the agreed functional and safety checks, record the results and identify the firmware or configuration.
+
+1. 04Production and packingRepeat the approved build, label and pack to the agreed requirement.
+
+#### Production and packing
+
+Repeat the approved build, label and pack to the agreed requirement.
+
+### Process and materials
+
+Confirmed against the files and the product stage before quoting.
+
+- Board, housing, cables, connectors, panel hardware and labels
+- Turnkey sourcing or consigned parts, with substitution approval defined
+- Firmware programming and configuration records
+- Functional test fixtures and written pass/fail limits
+- Packing, accessories and carton marking
+
 ### Details for a box build quote
 
-Specify which parts you supply and which parts belong in the quote so the project scope is clear.
+Send the files you have; we will confirm what is missing before the quote.
 
 - PCB and enclosure files, or supply details for each part
 - Assembly drawing and wiring diagram
 - Firmware and test instructions if required
 - Packing, labeling and acceptance requirements
+
+### Questions about this service
+
+Short answers before you send the files.
+
+A: Both models are possible. Turnkey builds include sourcing; consigned builds use parts you supply. The quote states which parts are included and who owns substitution approval.
+
+**Q: Can you supply all the parts, or only assemble what I send?**
+Both models are possible. Turnkey builds include sourcing; consigned builds use parts you supply. The quote states which parts are included and who owns substitution approval.
+
+A: Yes. Send the test procedure, fixtures, firmware and pass/fail limits. The scope is agreed before the pilot build so the acceptance criteria are clear.
+
+**Q: Can you test to our procedure?**
+Yes. Send the test procedure, fixtures, firmware and pass/fail limits. The scope is agreed before the pilot build so the acceptance criteria are clear.
+
+A: State the version, programming method and configuration. The unit record should identify what was programmed so production and service can trace it.
+
+**Q: How is firmware handled?**
+State the version, programming method and configuration. The unit record should identify what was programmed so production and service can trace it.
+
+A: Yes. Labeling, accessories, packing and carton marking are part of the box build scope and should be specified before the quote.
+
+**Q: Can you label and pack the finished units?**
+Yes. Labeling, accessories, packing and carton marking are part of the box build scope and should be specified before the quote.
+
 Read next
 
 ### The board and the housing behind the build
 
 Assembly brings two tracks together. These guides cover the board build and the housing tooling on either side.
-
-Planning inputs: board and housing files, wiring or connector needs, labeling requirements, quantity and agreed functional checks.
 
 ### Connected services
 
@@ -1312,6 +1515,8 @@ Send a short project summary and we will reply within 24 hours with the next ste
 
 Include the product, the parts you need, the quantity and the date you are working towards. Files can follow after we reply.
 
+Engineer reviewNDA on requestReply within 24 hours
+
 We will reply within 24 hours after receiving your inquiry.
 
 ### What happens next
@@ -1354,6 +1559,128 @@ A: The quote separates the parts that apply to your project, such as design, pro
 
 **Q: How is the quote structured?**
 The quote separates the parts that apply to your project, such as design, prototypes, tooling, assembly and production unit pricing. The material, process and quantity affect each line.
+
+## About PCBMold
+Source: https://www.pcbmold.com/about.html
+
+Company
+
+A manufacturing team for custom boards, housings and finished units, based in Shenzhen and working with product teams worldwide.
+
+### A manufacturer built around the whole product
+
+PCBMold is the manufacturing brand of Shenzhen Xinjiahong Technology Co., Ltd. We build custom PCBs, electronics enclosures and finished assemblies for OEM and ODM projects, from an early prototype through pilot builds and production.
+
+Most of our projects sit where the board and the housing meet. A connector that is fine on the board can be wrong at the housing wall; a display that fits the PCB can still miss its window. Reviewing those interfaces together is the reason the company is organised around the whole product rather than a single process.
+
+### What we do
+
+- PCB fabrication and assembly: bare boards, component sourcing and SMT or through-hole assembly.
+- Custom enclosures: housing design, 3D printing, CNC machining and injection molding tooling.
+- Box build assembly: board, housing, wiring, controls, labeling and agreed tests in one unit.
+- OEM / ODM: manufacturing to released files, or development from a new product requirement.
+
+### How we work
+
+The first step is a review, not a quote: what has to fit, what has to be tested, and what has to be settled before tooling. That review is the same whether a project arrives as a set of Gerbers or as a product idea.
+
+1. 01ReviewRead the files, the board, the housing and the assembly sequence together. Flag the decisions that would be expensive later.
+
+#### Review
+
+Read the files, the board, the housing and the assembly sequence together. Flag the decisions that would be expensive later.
+
+1. 02BuildFabricate, assemble and verify against the approved revision, with the test scope agreed before the build.
+
+#### Build
+
+Fabricate, assemble and verify against the approved revision, with the test scope agreed before the build.
+
+1. 03ReleasePilot build, first-article review and production with the same board and housing design.
+
+#### Release
+
+Pilot build, first-article review and production with the same board and housing design.
+
+### Where we are
+
+Our office and production support are in Shenzhen, China. We work in English and can arrange an NDA before files are shared. For contact details, see the contact page.
+
+If you want to see how the process applies to a real product, start with the project cases or the engineering guides.
+
+### Have a product to build?
+
+## Quality and Inspection
+Source: https://www.pcbmold.com/quality.html
+
+Company
+
+Quality starts at the file review, continues through assembly and the housing first article, and ends with an agreed check of the finished unit.
+
+### Quality starts before the build
+
+Most quality problems are decided before production. The stack-up, the BOM, the connector heights and the housing openings are reviewed before the first build, because those are the decisions that are expensive to change later.
+
+The review checks that the Gerbers, BOM and placement data agree, that the housing has room for the real components, and that the test scope matches the product. Questions are raised before the quote, not after the first article.
+
+### Checks by stage
+
+- Incoming: bare boards and components checked against the approved revision, part numbers and packaging.
+- Assembly: paste and placement checks, AOI after reflow, and X-ray where hidden joints need it.
+- Housing: fit check on the real board, dimensional and cosmetic checks, and a T1 review before tooling changes.
+- Finished unit: functional checks to the agreed procedure, labeling and packing requirements.
+
+### Revision and records
+
+A build is only repeatable if the revision is clear. File names, drawings and the assembly record should point to the same revision, and any change should be written down with the reason and the approval. Test results and first-article records are kept with the project so a later build can be compared.
+
+### Compliance and certification
+
+Tell us which standard or certification the product has to meet. We confirm what applies to the project and share the relevant documents and test reports when they apply. Material declarations for RoHS or REACH, and any customer-specific acceptance criteria, should be stated before the quote so they can be included in the build and test scope.
+
+The tooling guide and the PCBA guide explain the checks behind the T1 and assembly stages in more detail.
+
+### Need a quality plan for your build?
+
+## Contact PCBMold
+Source: https://www.pcbmold.com/contact.html
+
+Company
+
+Talk to the project team about a board, a housing or a finished assembly. Email and WhatsApp reach the same team.
+
+### Talk to the project team
+
+For a new project, email is the easiest way to send a summary and later the files. WhatsApp is useful for a quick question before the files exist. Both reach the same project team.
+
+#### Email
+
+sales@pcbmold.com
+
+Send a short project summary, quantities and target date. Files can follow after the first reply.
+
+#### Phone / WhatsApp
+
++86 139 2749 8231Chat on WhatsApp
+
+Useful for a quick scope question or to confirm the next step.
+
+#### Visit
+
+Shenzhen Xinjiahong Technology Co., Ltd.No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China
+
+Open in Google Maps
+
+### What to include
+
+- Product type and how it will be used
+- PCB, enclosure or assembly scope
+- Prototype and production quantity
+- Target date and any fixed interfaces
+- Files or photos you already have, or a note that they are still in progress
+We reply within 24 hours. If the project needs an NDA before files are shared, say so in the first message and we will arrange it. The quote form is the fastest way to send the summary.
+
+### Ready to send the project?
 
 ## Privacy and File Handling
 Source: https://www.pcbmold.com/privacy.html

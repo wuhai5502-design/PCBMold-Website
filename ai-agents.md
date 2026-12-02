@@ -24,6 +24,9 @@ The site is a marketing and engineering site. It does not sell products online a
 | Project cases | https://www.pcbmold.com/project-cases.html |
 | Engineering guides | https://www.pcbmold.com/engineering-guides.html |
 | Request a quote | https://www.pcbmold.com/request-a-quote.html |
+| About PCBMold | https://www.pcbmold.com/about.html |
+| Quality and inspection | https://www.pcbmold.com/quality.html |
+| Contact | https://www.pcbmold.com/contact.html |
 | Contact and contactless card reader | https://www.pcbmold.com/contact-card-reader.html |
 | USB fingerprint reader | https://www.pcbmold.com/usb-fingerprint-reader.html |
 

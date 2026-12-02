@@ -1,6 +1,6 @@
 ---
 title: "Box Build Assembly"
-description: "Bring your circuit board, enclosure, wiring and final build requirements together in a single manufacturing inquiry."
+description: "Box build assembly that integrates the board, housing, wiring, controls and labeling into one tested unit with an agreed acceptance plan."
 url: https://www.pcbmold.com/box-build-assembly.html
 updated: 2026-12-01
 ---
@@ -13,23 +13,48 @@ Bring the board, enclosure, connectors and cables together with a defined assemb
 
 ![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)
 
-## Box build review points
+## One unit, not a box of parts
+
+Box build brings the board, housing, wiring and controls together. The assembly sequence, fasteners, cable routing, labels and test plan are defined before the pilot, so the finished unit can be built the same way again.
+
+Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
+
+## Review points
 
 ### Electromechanical integration
 
-Specify the board mounting, fasteners, cable routing, panel hardware, seals and labeling required by your assembly.
+Specify board mounting, fasteners, cable routing, panel hardware, seals and labeling for the assembly.
 
 ### Functional checks
 
-Agree on the test procedure, fixtures, firmware or configuration and pass criteria before work starts.
+Agree the test procedure, fixtures, firmware or configuration and pass criteria before work starts.
 
 ### Pilot to production
 
 Use the approved pilot build and documented assembly instructions to define repeatable production and packing.
 
+## How a project runs
+
+Four stages, reviewed as one build.
+
+1. **Scope and BOM** — Confirm which parts are supplied by you, which are sourced, and how the unit is configured.
+2. **Pilot build** — Assemble the first units to the drawing, record the sequence and fix any access or fit issues.
+3. **Test** — Run the agreed functional and safety checks, record the results and identify the firmware or configuration.
+4. **Production and packing** — Repeat the approved build, label and pack to the agreed requirement.
+
+## Process and materials
+
+Confirmed against the files and the product stage before quoting.
+
+- Board, housing, cables, connectors, panel hardware and labels
+- Turnkey sourcing or consigned parts, with substitution approval defined
+- Firmware programming and configuration records
+- Functional test fixtures and written pass/fail limits
+- Packing, accessories and carton marking
+
 ## Details for a box build quote
 
-Specify which parts you supply and which parts belong in the quote so the project scope is clear.
+Send the files you have; we will confirm what is missing before the quote.
 
 [Send your project details →](https://www.pcbmold.com/request-a-quote.html?service=box)
 
@@ -37,6 +62,26 @@ Specify which parts you supply and which parts belong in the quote so the projec
 - Assembly drawing and wiring diagram
 - Firmware and test instructions if required
 - Packing, labeling and acceptance requirements
+
+## Questions about this service
+
+Short answers before you send the files.
+
+### Can you supply all the parts, or only assemble what I send?
+
+Both models are possible. Turnkey builds include sourcing; consigned builds use parts you supply. The quote states which parts are included and who owns substitution approval.
+
+### Can you test to our procedure?
+
+Yes. Send the test procedure, fixtures, firmware and pass/fail limits. The scope is agreed before the pilot build so the acceptance criteria are clear.
+
+### How is firmware handled?
+
+State the version, programming method and configuration. The unit record should identify what was programmed so production and service can trace it.
+
+### Can you label and pack the finished units?
+
+Yes. Labeling, accessories, packing and carton marking are part of the box build scope and should be specified before the quote.
 
 Read next
 
@@ -48,12 +93,10 @@ Assembly brings two tracks together. These guides cover the board build and the 
 
 - **Part 3** — [Injection molding tooling: before the steel is cut](https://www.pcbmold.com/injection-molding-tooling-guide.html)
 
-Planning inputs: board and housing files, wiring or connector needs, labeling requirements, quantity and agreed functional checks.
-
 ## Connected services
 
-[PCB assembly files checklist →](https://www.pcbmold.com/pcb-assembly-files.html)
+[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
-[PCB Fabrication & Assembly →](https://www.pcbmold.com/pcb-assembly.html)
+[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
-[Custom Electronics Enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
+[Project cases →](https://www.pcbmold.com/project-cases.html)
