@@ -1,7 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production.
-> Last updated: 2026-12-01
+> Last updated: 2026-12-02
 
 ## Main pages
 
@@ -25,6 +25,9 @@
 
 - [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): board geometry, connector clearance, mounting, materials and the first fit check.
 - [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html): matching an enclosure process to the project stage, volume and tolerance.
+- [PCB fabrication: stack-up, materials and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html): layer count, laminate, copper, finish and panelisation.
+- [PCBA: from bare board to tested assembly](https://www.pcbmold.com/pcba-assembly-guide.html): sourcing, stencil, reflow, inspection and test.
+- [Injection molding tooling](https://www.pcbmold.com/injection-molding-tooling-guide.html): draft, gates, cooling, cavitation, steel and T1.
 - [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html): Gerber, BOM and pick-and-place checklist, revision control and common file mistakes.
 
 ## Project examples

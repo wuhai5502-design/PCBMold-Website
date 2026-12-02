@@ -474,3 +474,14 @@ input[readonly] { background: var(--paper); }
 .spec-list dd { margin: 5px 0 0; color: var(--ink); font-size: .96rem; }
 .product-note { margin: 24px 0 0; padding: 16px 18px; border-left: 3px solid var(--green); background: var(--soft); border-radius: 0 8px 8px 0; font-size: .95rem; }
 @media (max-width: 720px) { .spec-list { grid-template-columns: 1fr; gap: 0; } .build-steps li { grid-template-columns: 32px minmax(0, 1fr); } }
+
+
+/* Manufacturing series */
+.series-label { margin: 0 0 14px; color: var(--green); font-size: .76rem; font-weight: 760; letter-spacing: .14em; text-transform: uppercase; }
+.series-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 34px 0 0; }
+.series-nav a { display: block; padding: 18px 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); text-decoration: none; transition: border-color .18s, background-color .18s; }
+.series-nav a:hover { border-color: #679487; background: #f3f9f1; color: var(--ink); }
+.series-nav span { display: block; margin-bottom: 5px; color: var(--green); font-size: .72rem; font-weight: 760; letter-spacing: .12em; text-transform: uppercase; }
+.series-nav strong { display: block; font-size: 1rem; line-height: 1.35; font-weight: 700; }
+.stackup-media { background: var(--paper); }
+@media (max-width: 720px) { .series-nav { grid-template-columns: 1fr; } }

@@ -6,7 +6,34 @@
     <link>https://www.pcbmold.com/</link>
     <description>Custom PCBs, enclosures, box build assembly and OEM / ODM manufacturing from PCBMold.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PCB Fabrication: The Choices That Affect the Board</title>
+      <link>https://www.pcbmold.com/pcb-fabrication-guide.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/pcb-fabrication-guide.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>How layer count, base material, copper weight, surface finish and panelisation affect a board, and the DFM checks to run before release.</description>
+      <content:encoded><![CDATA[<p>How layer count, base material, copper weight, surface finish and panelisation affect a board, and the DFM checks to run before release.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PCBA: What Changes When the Board Becomes an Assembly</title>
+      <link>https://www.pcbmold.com/pcba-assembly-guide.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/pcba-assembly-guide.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>Sourcing model, stencil and reflow, inspection, test coverage and the details that cause rework after the first build.</description>
+      <content:encoded><![CDATA[<p>Sourcing model, stencil and reflow, inspection, test coverage and the details that cause rework after the first build.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Injection Molding Tooling: What to Settle Before the Steel Is Cut</title>
+      <link>https://www.pcbmold.com/injection-molding-tooling-guide.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/injection-molding-tooling-guide.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>Draft, gates, cooling, cavitation, steel and the T1 first article: the tooling decisions that are expensive to change later.</description>
+      <content:encoded><![CDATA[<p>Draft, gates, cooling, cavitation, steel and the T1 first article: the tooling decisions that are expensive to change later.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Contact and Contactless Card Reader</title>
       <link>https://www.pcbmold.com/contact-card-reader.html</link>

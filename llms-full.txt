@@ -265,6 +265,32 @@ Source: https://www.pcbmold.com/engineering-guides.html
 
 Practical guides for the handoff points between design, prototype and production. Each one covers a single decision that affects fit, tooling or assembly, in the order a project usually meets it.
 
+### Manufacturing series
+
+Three parts that follow one board from fabrication to assembly and into the tool.
+
+Part 1
+
+### PCB Fabrication: Stack-Up and DFM
+
+Layer count, laminate, copper, finish and panelisation, plus the DFM checks to run before release.
+
+Part 2
+
+### PCBA: From Bare Board to Tested Assembly
+
+Sourcing, stencil and reflow, inspection and test coverage: what changes when parts are added.
+
+Part 3
+
+### Injection Molding Tooling: Before Steel
+
+Draft, gates, cooling, cavitation, steel and the T1 first article, reviewed before the tool is cut.
+
+### Project handoff guides
+
+Fit, process and file guides for a specific stage of a project.
+
 ### Enclosure for an Existing PCB
 
 Capture the real board geometry, clear every connector and cable path, and run a structured fit check before committing to tooling.
@@ -285,6 +311,326 @@ If you already have a board, start with the enclosure fit check. If the housing 
 - Connector, component and cable clearances that the housing must respect
 - Material, finish and environment requirements
 - Prototype quantity and the production volume you are planning
+
+## PCB Fabrication: The Choices That Affect the Board
+Source: https://www.pcbmold.com/pcb-fabrication-guide.html
+
+Manufacturing series · Part 1 of 3
+
+A Gerber set can be fabricated more than one way. The stack-up, the laminate, the finish and the panel decide whether the board is reliable, repeatable and affordable.
+
+_An example four-layer stack-up; the final copper weight and dielectric thickness come from the fabricator._
+
+Fabrication turns a set of Gerber files into a physical board. The files define the geometry; the fabrication choices define how reliably that geometry can be built, assembled and used. Most of those choices are made in the stack-up and the fabrication notes, before the files are released.
+
+None of them is universal. A two-layer board for a low-speed controller and a four-layer board for a mixed-signal design need different answers. The useful question is what the board has to survive and how it will be assembled.
+
+### Start with the stack-up
+
+Layer count is a system decision, not only a cost decision. A two-layer board can be the right choice for a simple, low-density design. A four-layer board becomes worthwhile when you need a continuous return path, controlled impedance, or enough routing room to keep the board small.
+
+- Put a continuous ground plane under the signal layers that need a short return path.
+- Keep the stack symmetrical around the core; an unbalanced stack is more likely to warp during reflow.
+- If impedance is controlled, define the target and the reference layer, and let the fabricator calculate the trace geometry.
+- Use adjacent power and ground planes where they help, but do not rely on plane capacitance to replace decoupling.
+
+### Choose the base material for the environment
+
+Standard FR-4 covers most indoor electronics. The grade still matters: common Tg values sit around 130–170°C, and a higher-Tg laminate is worth considering when the board sees lead-free reflow, thermal cycling or a hot enclosure. For high-voltage spacing, compare CTI; for RF, compare Dk and Df rather than only the price.
+
+- Ask for the laminate datasheet and compare Tg, Td, CTE and moisture absorption.
+- Check the assembly temperature and the number of reflow passes, not only the operating temperature.
+- For outdoor or humid environments, confirm the surface finish and any conformal coating plan as well.
+
+### Match copper to current and thermal needs
+
+Copper weight affects both current capacity and etch resolution. One ounce copper is the common starting point; two ounces helps with current, thermal spreading and heavy connectors, but it also makes fine traces and small gaps harder to etch. Agree the minimum trace, space and annular ring with the fabricator before layout, not after.
+
+- Check voltage drop on long power traces, not only the current rating.
+- Use thermal reliefs where soldering a plane would otherwise pull heat away.
+- Keep copper balanced across the board to reduce warp and plating variation.
+
+### Pick a surface finish for assembly
+
+The finish protects the copper and decides how flat the pads are. Lead-free HASL is economical and robust; ENIG gives a flat surface for fine pitch and fine wire bonding; OSP is low cost but has a shorter shelf life and is sensitive to handling. The right answer depends on the pad pitch, the assembly process and how long the boards will sit before use.
+
+- For fine-pitch parts and BGAs, pad flatness usually matters more than the finish name.
+- State the finish on the fabrication drawing; do not leave it to a default.
+- If the board will be stored, agree the packaging and shelf-life expectation.
+
+### Solder mask, silkscreen and vias
+
+These are small decisions with visible consequences. Solder mask dams between fine-pitch pads can be removed if the fabricator cannot hold them; say which side of that trade-off you prefer. Silkscreen should stay off pads and out of via holes. Vias in thermal pads may need plugging or filling, and test pads should be exposed deliberately.
+
+- Decide whether vias are tented, plugged or open.
+- Keep legend text clear of pads and board edges.
+- Mark test points and polarity in a way the assembly team can read.
+
+### Panelisation and board outline
+
+Fabrication and assembly both happen on a panel, not on a single board. V-score suits straight outlines; routed tabs suit curved or irregular shapes. The panel needs fiducials, tooling holes and enough spacing for the assembly equipment. A panel drawing avoids assumptions about breakaway tabs and rail width.
+
+- Agree the panel size, rail width and breakaway method with both fabrication and assembly.
+- Add fiducials to the panel, not only to the single board.
+- Keep copper and components away from the board edge and the rout path.
+
+### Tolerances and fabrication notes
+
+A fabrication note is not a substitute for a drawing, but it prevents silent assumptions. State the finished board thickness, hole sizes, plated versus non-plated holes, warp limit, impedance requirements and any marking. If a hole is specified as a finished diameter, say so; drill sizes and finished sizes are not the same thing.
+
+### DFM checks before release
+
+- Minimum drill and aspect ratio against the fabricator's capability.
+- Minimum trace, space and annular ring, including the outer layers.
+- Solder mask dams and slivers that may lift or disappear.
+- Acid traps, isolated copper and copper too close to the board edge.
+- Silkscreen over pads, via holes in pads, and missing solder mask openings.
+
+### Common fabrication mistakes
+
+- Choosing a stack-up for cost before checking return paths and impedance.
+- Selecting a finish for appearance rather than assembly flatness.
+- Releasing Gerbers without a fabrication drawing or notes.
+- Forgetting panel fiducials and tooling holes until assembly asks for them.
+- Letting the fabrication notes contradict the Gerber data.
+
+### Releasing a board?
+
+### Questions from this part
+
+Short answers to the questions this part raises most often.
+
+A: Start with routing density, return paths, impedance and cost. Two layers suit simple, low-density boards; four layers usually make sense when you need a ground plane, controlled impedance or more routing room in a small outline.
+
+**Q: How many layers do I need?**
+Start with routing density, return paths, impedance and cost. Two layers suit simple, low-density boards; four layers usually make sense when you need a ground plane, controlled impedance or more routing room in a small outline.
+
+A: No. It helps when the board sees lead-free reflow, thermal cycling or a hot environment. For a simple indoor product, standard FR-4 is often enough; compare the datasheet rather than the label.
+
+**Q: Does a higher-Tg laminate always make sense?**
+No. It helps when the board sees lead-free reflow, thermal cycling or a hot environment. For a simple indoor product, standard FR-4 is often enough; compare the datasheet rather than the label.
+
+A: ENIG gives a flat pad for fine pitch and long storage; lead-free HASL is economical and robust for coarser pitch. Decide with the assembly process and the pad geometry, not by habit.
+
+**Q: ENIG or HASL?**
+ENIG gives a flat pad for fine pitch and long storage; lead-free HASL is economical and robust for coarser pitch. Decide with the assembly process and the pad geometry, not by habit.
+
+A: Yes, but agree the panel drawing: rail width, fiducials, tooling holes, breakaway method and array spacing. Panelisation affects both fabrication yield and assembly handling.
+
+**Q: Can the fabricator panelise the board?**
+Yes, but agree the panel drawing: rail width, fiducials, tooling holes, breakaway method and array spacing. Panelisation affects both fabrication yield and assembly handling.
+
+### Related capabilities
+
+## PCBA: What Changes When the Board Becomes an Assembly
+Source: https://www.pcbmold.com/pcba-assembly-guide.html
+
+Manufacturing series · Part 2 of 3
+
+Assembly is not only “solder the parts”. Sourcing, stencil, placement, reflow, inspection and test each add a decision that is hard to undo after the first build.
+
+_A populated board: assembly adds the parts, the solder and the test that turn fabrication into a product._
+
+A bare board becomes an assembly when components, solder and test are added. That changes the project more than the name. Sourcing, stencil design, placement, reflow, inspection and test each introduce decisions that are difficult to unwind after the first build.
+
+The board may be the same; the process around it is not. The earlier those decisions are made, the fewer surprises appear at first article.
+
+### The board is only one input
+
+An assembly quote depends on more than the Gerber set. The BOM, the placement file, the assembly drawing and the test requirements all shape the process. A missing input becomes an assumption, and an assumption becomes rework.
+
+- Bare board: fabrication data, finish, panel and fiducials.
+- BOM: manufacturer part numbers, reference designators, DNP lines and approved alternates.
+- Placement: reference, X/Y, rotation, side and units.
+- Assembly drawing: polarity, connectors, test points and any coating or masking.
+- Test: what must be measured, at what limits, and with which fixture.
+
+### Decide who buys the parts
+
+Turnkey and consigned are different risk models, not just different prices.
+
+- Turnkey: the assembly team buys the parts. Fewer purchase orders for you, but you have less control over the exact supplier and the substitution policy.
+- Consigned: you supply the parts. You keep control of the manufacturer and the lot, but you carry lead time, minimum order and quality risk; the assembly house still checks what arrives.
+- Mixed: critical or long-lead parts are consigned, passives are bought with the build. This is common when one part has a fixed approved source.
+Whichever model you choose, state who may approve a substitute and who owns the cost if a part is wrong.
+
+### Check the BOM before it reaches the line
+
+The BOM is both a purchasing document and a process document. A line that says only “100 nF capacitor” leaves the package, voltage and dielectric open. A line with a manufacturer part number that no longer matches the footprint is worse, because it looks precise.
+
+- Manufacturer and manufacturer part number for every active or critical part.
+- Reference designators, quantity per board and package.
+- DNP markings, so unpopulated parts are not quoted or fitted.
+- Approved alternates, or an explicit statement that none are allowed.
+- Lifecycle status and moisture sensitivity level for parts that sit in storage.
+- Packaging: tape and reel, tray or tube, as required by the placement equipment.
+
+### Stencil, paste and reflow
+
+The stencil is a process tool, not a copy of the pad. Aperture shape, area ratio and stencil thickness decide how much paste lands on each pad. For fine pitch, those details matter more than the printer model.
+
+- Lead-free paste needs a reflow profile matched to the board and the components, not a generic curve.
+- Nitrogen can help with oxidation on fine pitch, but it is not a substitute for a good profile.
+- For double-sided assemblies, plan the second pass before the first: heavy parts and large connectors may need adhesive or a different order.
+
+### Placement and the second side
+
+Placement is where small conventions become expensive. Rotation is the classic example: two CAD tools can disagree about zero rotation, so the same file can place a part correctly in one and incorrectly in another. State the convention, or include a drawing.
+
+- Panel fiducials and local fiducials for fine-pitch parts.
+- Polarity marks on the assembly drawing, not only in the silkscreen.
+- Thermal balance around small passives to avoid tombstoning.
+- Support for heavy parts during the second reflow.
+
+### Inspection that matches the risk
+
+Inspection finds defects; test proves function. They are not interchangeable. Solder paste inspection catches paste volume problems before reflow; AOI catches placement and solder defects after reflow; X-ray is the usual way to look under a BGA. Agree the inspection standard and the sampling plan with the assembly team.
+
+### Test coverage
+
+Test points are a layout decision. If they are not on the board, the test fixture becomes a probe exercise or the coverage drops. Decide early between in-circuit test, flying probe, functional test and programming, and write down the pass/fail limits.
+
+- In-circuit test is efficient at volume but needs a fixture and accessible test points.
+- Flying probe avoids a fixture and suits low volume or prototypes.
+- Functional test proves the product behaves, but only for the functions you define.
+- Programming and configuration need a defined interface and a record of the version.
+
+### Coating, potting and cleaning
+
+Conformal coating, potting and cleaning are process decisions with a cost and a rework penalty. Coating helps with moisture, chemicals and vibration, but it must be masked correctly and cured before test or packing. It is not a substitute for cleaning; residue under a coating can cause failures later.
+
+### Common assembly mistakes
+
+- Component rotation that does not match the footprints.
+- Missing DNP markings, so parts are fitted that should be left off.
+- Substituting a part without approval because the original was short.
+- No test points, or test limits that nobody agreed.
+- Panel and fiducials omitted until the first build.
+
+### Ready to assemble?
+
+### Questions from this part
+
+Short answers to the questions this part raises most often.
+
+A: It depends on how much control you need and how much supply risk you want to carry. Turnkey is simpler; consigned keeps the approved manufacturer in your hands. Mixed models are common when only a few parts are critical.
+
+**Q: Turnkey or consigned parts?**
+It depends on how much control you need and how much supply risk you want to carry. Turnkey is simpler; consigned keeps the approved manufacturer in your hands. Mixed models are common when only a few parts are critical.
+
+A: Yes. The parts are checked on arrival for part number, packaging and condition, and any substitution still needs approval. Consigned parts do not remove the assembly house's responsibility to report a problem.
+
+**Q: Can I supply my own components?**
+Yes. The parts are checked on arrival for part number, packaging and condition, and any substitution still needs approval. Consigned parts do not remove the assembly house's responsibility to report a problem.
+
+A: Not always. In-circuit test pays off at volume and when the board has accessible test points. For low volume, flying probe or a functional test can be the better fit.
+
+**Q: Do I need in-circuit test?**
+Not always. In-circuit test pays off at volume and when the board has accessible test points. For low volume, flying probe or a functional test can be the better fit.
+
+A: X-ray is the usual method for solder joints under the package, supported by AOI for placement and visible joints. Agree whether the check is 100% or sampled before the build starts.
+
+**Q: How are BGAs inspected?**
+X-ray is the usual method for solder joints under the package, supported by AOI for placement and visible joints. Agree whether the check is 100% or sampled before the build starts.
+
+### Related capabilities
+
+## Injection Molding Tooling: What to Settle Before the Steel Is Cut
+Source: https://www.pcbmold.com/injection-molding-tooling-guide.html
+
+Manufacturing series · Part 3 of 3
+
+A mold is a set of hardened decisions. The review before the tool is the cheapest part of the project, and the last chance to treat the housing as a design.
+
+_Molded housing halves: draft, wall thickness, gates and cooling are settled before the steel is cut._
+
+A mold is a set of hardened decisions. Once the steel is cut, changing a wall, a gate or an ejector position costs time and money. The review before the tool is the cheapest part of the project, and it is also the last chance to treat the housing as a design rather than a drawing.
+
+Tooling is not only a manufacturing purchase. It is the point where the part, the material, the cosmetic surface and the assembly sequence have to agree.
+
+### Start with moldability
+
+Most tooling problems are visible in the part before the tool exists. A wall that is too thick sinks; a wall that is too thin short-shots; an undercut without a slide cannot be ejected. Review the part against the basic rules before the tool layout is fixed.
+
+- Keep walls as uniform as the design allows, typically 1.5–3 mm depending on material and part size.
+- Add 1–2° of draft on walls in the direction of pull.
+- Use ribs for stiffness instead of thick sections, and keep rib bases thin enough to avoid sink.
+- Give internal corners a radius; sharp corners concentrate stress and are harder to fill.
+- Identify every undercut and decide between a slide, a lifter or a design change.
+
+### Cavitation and layout
+
+Cavitation is a volume and cost decision. One cavity suits large parts and low volume; two, four or eight cavities reduce the unit cost at higher volume but increase the tool size, the machine tonnage and the balancing work. A family tool can make several related parts in one cycle, but every part then shares the same material and schedule.
+
+### Gate location decides the cosmetics
+
+The gate is where the melt enters, and it leaves a mark. Put it away from the visible surface, fill from a thick section rather than a thin one, and review weld-line positions on the cosmetic faces. A hot-tip gate leaves a small vestige; an edge gate is easier to trim but usually leaves a larger mark.
+
+### Cooling and cycle time
+
+Cooling is a large share of the cycle, and it is also where warpage is controlled. Cooling channels need to follow the part, not just the tool outline. Baffles and bubblers reach deep cores; conformal cooling can follow complex geometry but adds tool cost. Agree the cooling layout and the expected cycle before the steel is cut.
+
+### Ejection and side actions
+
+Every ejector pin leaves a mark. Put them on a non-cosmetic face, balance the ejection force and allow enough travel. Undercuts need slides or lifters, and every side action adds tool cost, maintenance and a potential failure point. If a design change can remove a slide, it is usually worth taking before T1.
+
+### Steel and surface
+
+Tool steel is chosen for volume, material and surface. P20 is a common pre-hardened choice for moderate volumes; H13 suits higher volumes and abrasive materials; S136 is used where corrosion resistance and a polished surface matter. Texture, gloss and grain add cost and must be specified on the tool drawing, not chosen at T1.
+
+### Shrinkage, warp and material
+
+Every polymer shrinks as it cools, and the tool is cut slightly larger to compensate. The rate depends on the material, the wall, the gate and the cooling. Fibre-filled materials shrink less in the flow direction than across it, which can warp a long part. Agree the material grade and the shrinkage allowance with the toolmaker before the cavity is cut.
+
+### The T1 first article
+
+T1 is the first article from the tool, not a production release. Check dimensions against the drawing, fit it to the real board or mating part, inspect cosmetic surfaces, and record gate, ejector and weld-line marks. Measure warp on a flat surface after the part has cooled. T1 usually leads to a correction list; T2 confirms it.
+
+- Dimensional report on the critical features.
+- Fit check with the PCB, gasket, connectors and fasteners.
+- Cosmetic check under the agreed lighting and texture.
+- Warp and shrinkage measurement after cooling.
+- Written approval before the tool is modified.
+
+### Handover and maintenance
+
+A tool is an asset that outlives the first order. Ask for the tool drawings, the water-circuit diagram, the spare inserts and the maintenance schedule. Keep a record of every change, because a tool that is modified without a drawing becomes difficult to reproduce later.
+
+### Common tooling mistakes
+
+- Cutting the tool before the draft and wall thickness are reviewed.
+- Putting the gate on a visible surface and discovering the mark at T1.
+- Leaving an undercut in the design and adding a slide after the quote.
+- Specifying texture or gloss after the steel is polished.
+- Approving T1 without a dimensional report or a fit check.
+
+### Before the steel is cut
+
+### Questions from this part
+
+Short answers to the questions this part raises most often.
+
+A: It depends on part size, cavitation, tool complexity, texture and how many trials are needed. Plan for T1, a correction list and T2 rather than treating the first shot as the finish line.
+
+**Q: How long does a tool take?**
+It depends on part size, cavitation, tool complexity, texture and how many trials are needed. Plan for T1, a correction list and T2 rather than treating the first shot as the finish line.
+
+A: Small changes that remove steel are usually easier than changes that add it. A wall, a boss or a gate can often be adjusted; a new undercut or a different parting line can mean significant rework.
+
+**Q: Can I change the design after T1?**
+Small changes that remove steel are usually easier than changes that add it. A wall, a boss or a gate can often be adjusted; a new undercut or a different parting line can mean significant rework.
+
+A: Match it to the annual volume, the part size, the machine tonnage and the unit-cost target. More cavities reduce cycle cost but raise tool cost and balancing effort.
+
+**Q: How many cavities should the tool have?**
+Match it to the annual volume, the part size, the machine tonnage and the unit-cost target. More cavities reduce cycle cost but raise tool cost and balancing effort.
+
+A: P20 for moderate volumes, H13 for higher volume or abrasive material, S136 where corrosion resistance and polish matter. The final choice also depends on texture and maintenance plans.
+
+**Q: Which tool steel should be used?**
+P20 for moderate volumes, H13 for higher volume or abrasive material, S136 where corrosion resistance and polish matter. The final choice also depends on texture and maintenance plans.
+
+### Related capabilities
 
 ## How to Design a Custom Enclosure for an Existing PCB
 Source: https://www.pcbmold.com/design-enclosure-for-existing-pcb.html
