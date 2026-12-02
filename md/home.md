@@ -1,0 +1,169 @@
+---
+title: "Custom PCBs, Enclosures & Assembly."
+description: "PCBMold provides OEM and ODM manufacturing for custom PCBs, enclosures and box build assemblies, from prototype to production."
+url: https://www.pcbmold.com/
+updated: 2026-12-01
+---
+
+# Custom PCBs, Enclosures & Assembly.
+
+Get your circuit board and enclosure made to fit. Start with a prototype and carry the same design through tooling, assembly and production.
+
+[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
+
+Explore Capabilities →
+
+![Exploded view of a controller showing a lid, populated PCB, gasket and housing base](https://www.pcbmold.com/assets/images/exploded-controller-800.webp)
+
+_Controller assembly PCB · Gasket · Housing_
+
+## Where are you starting?
+
+Get an engineering review from the information you already have.
+
+### Fit an enclosure to my PCB
+
+Share your board model, dimensions or a photo. We'll start with fit, mounting and access.
+
+[Start here](https://www.pcbmold.com/request-a-quote.html?mode=enclosure&service=enclosure)
+
+### Build from my files
+
+Send your PCB and housing files for a quote covering the parts, assembly and testing you need.
+
+[Start here](https://www.pcbmold.com/request-a-quote.html?mode=files&service=pcb)
+
+### Plan a product from scratch
+
+Describe how the device should work and where it will be used to scope the design and prototype.
+
+[Start here](https://www.pcbmold.com/request-a-quote.html?mode=new&service=full)
+
+## PCB, enclosure and assembly services
+
+Request the services your project needs, from a bare board to an assembled unit.
+
+[![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)](https://www.pcbmold.com/pcb-assembly.html)
+
+### PCB Fabrication & Assembly
+
+Bare boards, component sourcing and SMT assembly, planned around the interfaces your enclosure needs.
+
+[Explore service →](https://www.pcbmold.com/pcb-assembly.html)
+
+[![Two halves of a molded electronics enclosure with standoffs and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)](https://www.pcbmold.com/custom-electronics-enclosures.html)
+
+### Custom Electronics Enclosures
+
+Design an enclosure around your PCB, then select 3D printing, CNC machining or injection molding for your stage.
+
+[Explore service →](https://www.pcbmold.com/custom-electronics-enclosures.html)
+
+[![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)](https://www.pcbmold.com/box-build-assembly.html)
+
+### Box Build Assembly
+
+Integrate the board, housing, wiring and controls into one assembly with a test plan agreed for your project.
+
+[Explore service →](https://www.pcbmold.com/box-build-assembly.html)
+
+How we work
+
+## OEM / ODM support, from files or from an idea.
+
+Some projects arrive as a released PCB and housing. Others start as a product idea. Both get the same review: what has to fit, what has to be tested, and what has to be settled before tooling. The board, housing and assembly are reviewed together, so a decision in one does not get undone in the other.
+
+OEM manufacturing
+
+### You own the design
+
+Send approved PCB, enclosure and assembly files. We quote tooling, sourcing, build and test against your specification.
+
+A good fit when the design is released and the next decision is production.
+
+ODM development
+
+### You bring the product idea
+
+Start from a new requirement. We scope the electronics, housing, prototype and production path before tooling.
+
+A good fit when the product still needs engineering decisions before files exist.
+
+### How a project moves
+
+The board and housing are developed in parallel, then checked together before either goes to production.
+
+1. 01 Design Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.
+2. 02 Validate Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
+3. 03 Produce Pilot build, agreed tests, then production units packed and ready for the next step.
+
+### See the full 12-step process +
+
+Tell us what you already have and where the project is stuck. We will reply with the next practical step.
+
+[Talk through your project →](https://www.pcbmold.com/request-a-quote.html)
+
+## Featured products & news
+
+Recent work and notes from our PCB, enclosure and assembly projects.
+
+[![Contact and contactless card reader with display, card slot, contactless area and USB-C port](https://www.pcbmold.com/assets/images/contact-card-reader-800.webp)](https://www.pcbmold.com/contact-card-reader.html)
+
+### Contact & Contactless Card Reader
+
+A dual-interface reader with display, contact slot and contactless area, built as one complete unit.
+
+[View product →](https://www.pcbmold.com/contact-card-reader.html)
+
+[![Finished USB fingerprint reader with a compact housing and cable](https://www.pcbmold.com/assets/images/usb-fingerprint-reader-480.webp)](https://www.pcbmold.com/usb-fingerprint-reader.html)
+
+### USB Fingerprint Reader
+
+A compact USB capture unit with a custom housing, sensor window and populated PCB.
+
+[View product →](https://www.pcbmold.com/usb-fingerprint-reader.html)
+
+[![PCB stack-up with copper and dielectric layers](https://www.pcbmold.com/assets/images/pcb-stackup-card.png)](https://www.pcbmold.com/news-manufacturing-series.html)
+
+### New Manufacturing Series: PCB, PCBA and Tooling
+
+Three guides follow one board from fabrication to assembly and the tooling decision.
+
+[Read news →](https://www.pcbmold.com/news-manufacturing-series.html)
+
+## From files to the finished build
+
+Review the circuit board and housing together before committing to tooling and production.
+
+[Start Your Project →](https://www.pcbmold.com/request-a-quote.html)
+
+1. Share the scope Send your files, sample or brief with quantities and a target date.
+2. Review the fit Check board clearance, ports, mounting and the planned assembly sequence.
+3. Approve a sample Verify assembly fit and agreed checks on the sample before tooling or a pilot run.
+4. Move to production Confirm the released files, test requirements and production quote.
+
+## Compact IoT Controller
+
+A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
+
+[View Project →](https://www.pcbmold.com/compact-iot-controller.html)
+
+## Project questions
+
+[Read the engineering guide →](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
+
+### Can you quote an enclosure for an existing PCB?
+
+Yes. Share a STEP model of the populated PCB if you have one. Photos with dimensions, mounting-hole positions and connector locations are a good starting point.
+
+### Can I start without complete drawings?
+
+Yes. Use the new product option on the inquiry form. Describe the function, use environment, approximate size, quantities and target date. The design scope can be reviewed before detailed manufacturing work.
+
+### How are prototypes and tooling quoted?
+
+The quote can show design, samples, tooling and production unit pricing as applicable. The material, manufacturing process and production quantity affect the tooling proposal.
+
+### Can we arrange an NDA before sharing files?
+
+Yes. Select the NDA option and submit your contact details and a brief project summary. You can leave the attachment field empty.

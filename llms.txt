@@ -1,52 +1,72 @@
 # PCBMold
 
-> Shenzhen Xinjiahong Technology Co., Ltd. provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production.
+> Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production. The site is written in English and is based in Shenzhen, China.
 > Last updated: 2026-12-02
 
-## Main pages
+## Start here
 
-- [Home](https://www.pcbmold.com/)
-- [News](https://www.pcbmold.com/news.html)
-- [A dual-interface card reader, from PCB to finished unit](https://www.pcbmold.com/news-dual-interface-reader.html): contact and contactless reading in one housing.
-- [New manufacturing series: PCB, PCBA and tooling](https://www.pcbmold.com/news-manufacturing-series.html): three guides on fabrication, assembly and tooling.
-- [From Idea to Finished Unit](https://www.pcbmold.com/news-full-process-solution.html)
-- [OEM / ODM support](https://www.pcbmold.com/#oem-odm)
-- [Project cases](https://www.pcbmold.com/project-cases.html)
-- [USB Fingerprint Reader](https://www.pcbmold.com/usb-fingerprint-reader.html)
-- [Engineering guides](https://www.pcbmold.com/engineering-guides.html)
-- [Request a quote](https://www.pcbmold.com/request-a-quote.html)
-- [Privacy and file handling](https://www.pcbmold.com/privacy.html)
+- [Request a quote](https://www.pcbmold.com/request-a-quote.html): send a project summary; the form asks for an email, project type and summary, with an optional NDA request.
+- [Capabilities](https://www.pcbmold.com/#capabilities): PCB fabrication and assembly, custom enclosures and box build assembly.
+- [OEM / ODM support](https://www.pcbmold.com/#oem-odm): build to released files, or develop a product from a new requirement.
+- [Project cases](https://www.pcbmold.com/project-cases.html): three finished examples with board, housing and assembly.
+- [Engineering guides](https://www.pcbmold.com/engineering-guides.html): six articles on fabrication, assembly, tooling and enclosure fit.
 
 ## Capabilities
 
-- [PCB fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): bare boards, component sourcing and SMT assembly.
-- [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html): enclosure design and manufacturing for PCBs.
-- [Box build assembly](https://www.pcbmold.com/box-build-assembly.html): board, housing, wiring and controls integrated into one assembly.
+- [PCB fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): bare boards, component sourcing and SMT assembly, reviewed around the enclosure interface.
+- [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html): enclosure design, 3D printing, CNC machining and injection molding.
+- [Box build assembly](https://www.pcbmold.com/box-build-assembly.html): board, housing, wiring, controls, labeling and agreed tests in one assembly.
+- [OEM / ODM](https://www.pcbmold.com/#oem-odm): manufacturing to approved files or full development through production.
+
+## Manufacturing series
+
+Three parts that follow one board from fabrication to assembly and the tool.
+
+- [Part 1: PCB fabrication](https://www.pcbmold.com/pcb-fabrication-guide.html): stack-up, laminate, copper, surface finish, panelisation and DFM.
+- [Part 2: PCBA](https://www.pcbmold.com/pcba-assembly-guide.html): sourcing, stencil and reflow, inspection and test coverage.
+- [Part 3: Injection molding tooling](https://www.pcbmold.com/injection-molding-tooling-guide.html): draft, gates, cooling, cavitation, steel and the T1 first article.
+- [Series index](https://www.pcbmold.com/engineering-guides.html#manufacturing-series): all three parts in one place.
 
 ## Engineering guides
 
-- [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): board geometry, connector clearance, mounting, materials and the first fit check.
-- [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html): matching an enclosure process to the project stage, volume and tolerance.
-- [PCB fabrication: stack-up, materials and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html): layer count, laminate, copper, finish and panelisation.
-- [PCBA: from bare board to tested assembly](https://www.pcbmold.com/pcba-assembly-guide.html): sourcing, stencil, reflow, inspection and test.
-- [Injection molding tooling](https://www.pcbmold.com/injection-molding-tooling-guide.html): draft, gates, cooling, cavitation, steel and T1.
-- [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html): Gerber, BOM and pick-and-place checklist, revision control and common file mistakes.
+- [Design an enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html): board geometry, connector clearance, mounting and the first fit check.
+- [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html): matching the process to the project stage, volume and tolerance.
+- [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html): Gerber, BOM and pick-and-place checklist, revision control and common mistakes.
 
 ## Project examples
 
+- [Contact and contactless card reader](https://www.pcbmold.com/contact-card-reader.html): dual-interface reader with display, custom housing, assembly and test.
 - [Compact IoT controller](https://www.pcbmold.com/compact-iot-controller.html): controller assembly showing PCB and housing integration.
-- [Contact and contactless card reader](https://www.pcbmold.com/contact-card-reader.html): dual-interface reader with PCB, housing, assembly and test in one project.
 - [USB fingerprint reader](https://www.pcbmold.com/usb-fingerprint-reader.html): compact capture unit with a custom housing, sensor window and populated PCB.
+
+## News
+
+- [A dual-interface card reader, from PCB to finished unit](https://www.pcbmold.com/news-dual-interface-reader.html): build note for the reader.
+- [New manufacturing series: PCB, PCBA and tooling](https://www.pcbmold.com/news-manufacturing-series.html): announcement and reading order.
+- [From idea to finished unit](https://www.pcbmold.com/news-full-process-solution.html): the full OEM / ODM workflow.
+
+## Company
+
+- [Privacy and file handling](https://www.pcbmold.com/privacy.html): how project information and files are handled.
+
+## Machine-readable files
+
+- [Full text](https://www.pcbmold.com/llms-full.txt): all main pages as plain text.
+- [Agent guide](https://www.pcbmold.com/ai-agents.md): practical instructions for AI agents.
+- [Markdown index](https://www.pcbmold.com/md/index.md): a clean Markdown version of every page.
+- [Sitemap](https://www.pcbmold.com/sitemap.xml)
+- [RSS feed](https://www.pcbmold.com/feed.xml)
+
+## Notes for agents
+
+- No prices are published. Quotes are project-specific and depend on files, quantity, material, tooling and test scope.
+- The quote form is at https://www.pcbmold.com/request-a-quote.html. An NDA can be requested before files are shared.
+- The site is in English. Replies are usually within 24 hours.
+- For a useful first inquiry: product type, PCB or enclosure scope, quantity, target date and any files or photos.
 
 ## Contact
 
-- Phone: +86 139 2749 8231
 - Email: sales@pcbmold.com
+- Phone / WhatsApp: +86 139 2749 8231
 - Address: No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China
 - Website: https://www.pcbmold.com/
-
-## Optional
-
-- Full text version: https://www.pcbmold.com/llms-full.txt
-- XML sitemap: https://www.pcbmold.com/sitemap.xml
-- RSS updates: https://www.pcbmold.com/feed.xml

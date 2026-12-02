@@ -1,7 +1,57 @@
+# PCBMold robots policy
+# Search engines and AI answer engines are welcome. Attribution is appreciated.
+
 User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Google Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Other answer engines and crawlers
+User-agent: CCBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: MistralAI-User
 Allow: /
 
 Sitemap: https://www.pcbmold.com/sitemap.xml
 
-# Machine-readable site information
+# AI entry points
 # LLM overview: https://www.pcbmold.com/llms.txt
+# Full text: https://www.pcbmold.com/llms-full.txt
+# Agent guide: https://www.pcbmold.com/ai-agents.md
+# Markdown index: https://www.pcbmold.com/md/index.md
