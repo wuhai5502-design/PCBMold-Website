@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PCB, PCBA and Injection Molding Glossary | PCBMold</title>
+  <meta name="description" content="A practical glossary of PCB, PCBA, enclosure and injection molding terms used in custom electronics manufacturing, from Gerber and BOM to T1 and DFM.">
+  <meta name="theme-color" content="#f7f9f6">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="image" href="assets/images/guide-glossary.png" fetchpriority="high">
+  <link rel="stylesheet" href="assets/styles.css?v=20261201q">
+  <script src="assets/site.js?v=20261201f" defer></script>
+  <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
+  <link rel="canonical" href="https://www.pcbmold.com/pcb-manufacturing-glossary.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.pcbmold.com/#organization",
+   "name": "Shenzhen Xinjiahong Technology Co., Ltd.",
+   "alternateName": "PCBMold",
+   "url": "https://www.pcbmold.com/",
+   "telephone": "+86-139-2749-8231",
+   "email": "sales@pcbmold.com",
+   "logo": "https://www.pcbmold.com/assets/images/logo-512.png",
+   "sameAs": [
+    "https://wa.me/8613927498231"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict",
+    "addressLocality": "Shenzhen",
+    "addressRegion": "Guangdong",
+    "addressCountry": "CN"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.pcbmold.com/#website",
+   "url": "https://www.pcbmold.com/",
+   "name": "PCBMold",
+   "publisher": {
+    "@id": "https://www.pcbmold.com/#organization"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "@id": "https://www.pcbmold.com/pcb-manufacturing-glossary.html#article",
+   "headline": "PCB, PCBA and Injection Molding Glossary",
+   "description": "A practical glossary of PCB, PCBA, enclosure and injection molding terms used in custom electronics manufacturing, from Gerber and BOM to T1 and DFM.",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "en",
+   "image": "https://www.pcbmold.com/assets/images/guide-glossary.png",
+   "author": {
+    "@type": "Organization",
+    "name": "PCBMold",
+    "url": "https://www.pcbmold.com/"
+   },
+   "publisher": {
+    "@id": "https://www.pcbmold.com/#organization"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.pcbmold.com/pcb-manufacturing-glossary.html"
+   },
+   "articleSection": "Engineering guides",
+   "keywords": [
+    "PCB glossary",
+    "PCBA terms",
+    "injection molding glossary",
+    "DFM meaning",
+    "T1 sample"
+   ]
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://www.pcbmold.com/pcb-manufacturing-glossary.html#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://www.pcbmold.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Engineering Guides",
+   "item": "https://www.pcbmold.com/engineering-guides.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "PCB, PCBA and Injection Molding Glossary",
+   "item": "https://www.pcbmold.com/pcb-manufacturing-glossary.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/pcb-manufacturing-glossary.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is the difference between DFM and DFA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DFM checks whether the design can be manufactured repeatably: stack-up, tolerances, tooling, panel and process. DFA checks whether the product can be assembled and serviced: access, orientation, fasteners, cable routing and sequence."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a T1 sample?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "T1 is the first trial of a new injection mould. It is used to check fill, dimensions, cosmetics and fit before the tool is adjusted for production."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between turnkey and consigned?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a turnkey build the assembler buys the components; in a consigned build the customer supplies them. The sourcing model changes who owns part risk, lead time and substitution approval."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does MOQ mean in practice?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is the smallest quantity a process can economically accept. It is driven by panel size, component reels, tool cavitation, setup and material minimums, so it changes with the project rather than being one company-wide number."
+   }
+  }
+ ]
+}
+</script>
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PCBMold">
+  <meta property="og:title" content="PCB, PCBA and Injection Molding Glossary | PCBMold">
+  <meta property="og:description" content="A practical glossary of PCB, PCBA, enclosure and injection molding terms used in custom electronics manufacturing, from Gerber and BOM to T1 and DFM.">
+  <meta property="og:url" content="https://www.pcbmold.com/pcb-manufacturing-glossary.html">
+  <meta property="og:image" content="https://www.pcbmold.com/assets/images/guide-glossary.png">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="PCB, PCBA and Injection Molding Glossary - PCBMold">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PCB, PCBA and Injection Molding Glossary | PCBMold">
+  <meta name="twitter:description" content="A practical glossary of PCB, PCBA, enclosure and injection molding terms used in custom electronics manufacturing, from Gerber and BOM to T1 and DFM.">
+  <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/guide-glossary.png">
+  <meta name="twitter:image:alt" content="PCB, PCBA and Injection Molding Glossary - PCBMold">
+  <link rel="alternate" type="text/markdown" href="md/pcb-manufacturing-glossary.md">
+</head><body class="public-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+      <header class="site-header"><div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a>      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html#capabilities" >Capabilities</a>
+                  <a href="project-cases.html" >Project Cases</a>
+        <a href="index.html#oem-odm" >OEM / ODM</a>
+        <a href="news.html" >News</a>
+                  <a href="engineering-guides.html" >Engineering Guides</a>
+                <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>      </nav>
+    </div></header>
+    <main id="main" tabindex="-1"><article class="container article-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="engineering-guides.html">Engineering Guides</a><span aria-hidden="true">/</span><span aria-current="page">PCB and Manufacturing Glossary</span></nav>
+  <header class="article-header">
+    <p class="series-label">Reference &middot; Glossary</p>
+    <h1>PCB, PCBA and Injection Molding Glossary</h1>
+    <p>The terms that appear in a file package, a fabrication drawing, a tooling review and a quote, explained in the way a project uses them.</p>
+    <p class="article-meta">Last updated: December 2, 2026 &middot; PCBMold</p>
+  </header>
+  <figure class="article-media guide-media"><img src="assets/images/guide-glossary.png" alt="Glossary of PCB, PCBA and injection molding terms" width="800" height="500" fetchpriority="high"><figcaption>A shared vocabulary shortens the review: the same word should mean the same thing to design, fabrication, tooling and assembly.</figcaption></figure>
+  <div class="article-body">
+    <div class="key-takeaways"><h2>Key takeaways</h2><ul><li>Most misunderstandings come from a term being used at the wrong stage, not from a missing definition.</li><li>A file term, a process term and a commercial term can sound similar but answer different questions.</li><li>Use the glossary with the guide that covers the decision, not as a substitute for the drawing or the quote.</li></ul></div>
+<h2>Files and documents</h2>
+<dl class="glossary-list">
+  <div><dt>Gerber</dt><dd>The image data for each copper, mask, silkscreen and drill layer. It describes geometry, not the stack-up or the finish.</dd></div>
+  <div><dt>Drill file</dt><dd>The hole positions, diameters and plating information, usually in Excellon format.</dd></div>
+  <div><dt>BOM</dt><dd>Bill of materials: the approved parts, reference designators, quantities and manufacturer part numbers for an assembly.</dd></div>
+  <div><dt>Pick-and-place</dt><dd>Also called centroid or POS file: the X/Y position, rotation and side of each component for the assembly machine.</dd></div>
+  <div><dt>Assembly drawing</dt><dd>The drawing that shows connector positions, polarity, assembly notes, torque and any part that is not obvious from the BOM.</dd></div>
+  <div><dt>STEP</dt><dd>A 3D CAD exchange format used to check the board, housing, connectors and cable clearance together.</dd></div>
+  <div><dt>DFM</dt><dd>Design for manufacturability: the review that checks whether the design can be built repeatably at the intended process and volume.</dd></div>
+  <div><dt>DFA</dt><dd>Design for assembly: the review of access, orientation, fasteners, cable routing and the sequence used to put the unit together.</dd></div>
+  <div><dt>Revision</dt><dd>The controlled version of a file set. A build should point to one revision, and a change should create a new one.</dd></div>
+  <div><dt>ECO</dt><dd>Engineering change order: the record of a change, its reason, its approval and the files or parts it affects.</dd></div>
+</dl>
+
+<h2>PCB fabrication</h2>
+<dl class="glossary-list">
+  <div><dt>Stack-up</dt><dd>The order and thickness of copper, prepreg and core layers, including the target impedance and the total board thickness.</dd></div>
+  <div><dt>Prepreg</dt><dd>Partially cured resin-impregnated glass cloth used to bond layers during lamination.</dd></div>
+  <div><dt>Core</dt><dd>A fully cured laminate with copper on both sides; it forms the rigid centre of many multilayer boards.</dd></div>
+  <div><dt>FR-4</dt><dd>A family of glass-reinforced epoxy laminates. “FR-4” alone does not define Tg, CTI or electrical performance; the grade does.</dd></div>
+  <div><dt>Tg</dt><dd>Glass transition temperature: the point where the laminate softens and its properties change. Higher Tg helps with thermal exposure but is not the only property to compare.</dd></div>
+  <div><dt>CTI</dt><dd>Comparative tracking index: a measure of resistance to surface electrical tracking, relevant to creepage and clearance.</dd></div>
+  <div><dt>Copper weight</dt><dd>The copper thickness, usually stated in ounces per square foot. One ounce is about 35 µm.</dd></div>
+  <div><dt>Solder mask</dt><dd>The protective coating over the copper, with openings at pads and test points. It is not a substitute for proper spacing.</dd></div>
+  <div><dt>Silkscreen</dt><dd>The printed legend: reference designators, polarity marks, warnings and connector labels.</dd></div>
+  <div><dt>Surface finish</dt><dd>The coating that protects exposed copper and provides a solderable surface, such as HASL, ENIG or OSP.</dd></div>
+  <div><dt>HASL</dt><dd>Hot air solder levelling: a tin-lead or lead-free solder finish, economical and robust, with less flat pads than ENIG.</dd></div>
+  <div><dt>ENIG</dt><dd>Electroless nickel immersion gold: a flat finish used for fine pitch, BGAs and long storage.</dd></div>
+  <div><dt>OSP</dt><dd>Organic solderability preservative: a thin organic finish with a shorter shelf life and sensitivity to handling.</dd></div>
+  <div><dt>Via</dt><dd>A plated hole that connects layers. A via may be through, blind or buried, and may be tented, plugged or filled.</dd></div>
+  <div><dt>Annular ring</dt><dd>The copper ring around a drilled hole. Too small a ring increases the risk of breakout and plating defects.</dd></div>
+  <div><dt>Panelisation</dt><dd>Arranging boards in a panel with rails, fiducials, tooling holes and a breakaway method for fabrication and assembly.</dd></div>
+  <div><dt>Fiducial</dt><dd>A visual reference mark used by the placement or inspection machine to align the board.</dd></div>
+  <div><dt>Controlled impedance</dt><dd>A trace geometry designed to hit a target impedance, defined with the reference layer and the stack-up.</dd></div>
+  <div><dt>V-score</dt><dd>A scoring method for separating boards, leaving a controlled web that snaps after assembly.</dd></div>
+</dl>
+
+<h2>PCBA and assembly</h2>
+<dl class="glossary-list">
+  <div><dt>SMT</dt><dd>Surface-mount technology: parts are placed on pads and joined by reflowing solder paste.</dd></div>
+  <div><dt>THT</dt><dd>Through-hole technology: leads pass through the board and are soldered, often by wave or selective soldering.</dd></div>
+  <div><dt>Stencil</dt><dd>A thin metal template that deposits solder paste on the pads before placement.</dd></div>
+  <div><dt>Solder paste</dt><dd>A mixture of solder powder and flux that becomes the joint during reflow.</dd></div>
+  <div><dt>Reflow</dt><dd>The thermal profile that melts the paste and forms the solder joints. The profile depends on the board, the parts and the paste.</dd></div>
+  <div><dt>Wave soldering</dt><dd>A bulk soldering method for through-hole parts, using a standing wave of molten solder.</dd></div>
+  <div><dt>AOI</dt><dd>Automated optical inspection: a camera-based check for placement, polarity, solder and visible defects.</dd></div>
+  <div><dt>X-ray</dt><dd>Inspection through the board, used for BGA, QFN and other hidden joints that AOI cannot see.</dd></div>
+  <div><dt>ICT</dt><dd>In-circuit test: a bed-of-nails or flying-probe test of nets and component values on an assembled board.</dd></div>
+  <div><dt>FCT</dt><dd>Functional circuit test: a test of the board or unit against its intended behaviour, often with a fixture and firmware.</dd></div>
+  <div><dt>Conformal coating</dt><dd>A thin protective film applied to a assembled board to resist moisture, contamination or corrosion.</dd></div>
+  <div><dt>Rework</dt><dd>Repair or replacement of a component or joint after the initial assembly.</dd></div>
+  <div><dt>DNP</dt><dd>Do not populate: a BOM or drawing instruction that a reference designator is intentionally left unplaced.</dd></div>
+  <div><dt>Turnkey</dt><dd>A sourcing model where the assembler buys the components and delivers the populated board.</dd></div>
+  <div><dt>Consigned</dt><dd>A sourcing model where the customer supplies the components and the assembler provides the process.</dd></div>
+</dl>
+
+<h2>Enclosure and tooling</h2>
+<dl class="glossary-list">
+  <div><dt>Draft</dt><dd>The taper on a vertical wall that lets the part release from the tool. Too little draft causes drag marks and ejection damage.</dd></div>
+  <div><dt>Wall thickness</dt><dd>The nominal thickness of a moulded wall. It affects fill, cooling, stiffness, sink and warpage.</dd></div>
+  <div><dt>Gate</dt><dd>The small opening where plastic enters the cavity. Its position and size affect flow, weld lines and appearance.</dd></div>
+  <div><dt>Runner</dt><dd>The channel that carries plastic from the sprue to the gate.</dd></div>
+  <div><dt>Sprue</dt><dd>The main channel from the machine nozzle into the mould.</dd></div>
+  <div><dt>Cooling</dt><dd>The channels and process that remove heat from the part. Cooling time is often the largest part of the cycle.</dd></div>
+  <div><dt>Ejector pin</dt><dd>A pin that pushes the finished part out of the cavity. Its position can leave a visible mark.</dd></div>
+  <div><dt>Slide</dt><dd>A moving tool component that forms an undercut or a side feature. Slides add cost, wear and maintenance.</dd></div>
+  <div><dt>Insert</dt><dd>A metal or other part placed into the mould and bonded into the plastic during moulding.</dd></div>
+  <div><dt>Cavitation</dt><dd>The number of parts a tool produces per cycle. More cavities raise tool cost and output.</dd></div>
+  <div><dt>Tool steel</dt><dd>The steel grade used for the cavity and core. It is selected for wear, polishability, corrosion and production life.</dd></div>
+  <div><dt>T1</dt><dd>The first trial of a new tool, used to check fill, dimensions, cosmetics and fit before production.</dd></div>
+  <div><dt>First article</dt><dd>The part or assembly checked against the drawing before full production; T1 is the moulding example.</dd></div>
+  <div><dt>Flash</dt><dd>Excess plastic at the parting line or an opening, caused by tool fit, pressure or wear.</dd></div>
+  <div><dt>Sink</dt><dd>A visible depression caused by uneven cooling or a thick section shrinking away from the surface.</dd></div>
+  <div><dt>Warpage</dt><dd>Distortion after moulding caused by uneven shrinkage, cooling or fibre orientation.</dd></div>
+  <div><dt>Texture</dt><dd>The surface pattern applied to the tool or the part, specified by a plaque or a standard.</dd></div>
+  <div><dt>Gasket</dt><dd>A compressible seal between two surfaces. The joint design, compression and material decide whether it seals.</dd></div>
+  <div><dt>IP rating</dt><dd>Ingress protection rating for dust and water. It is a system result, not a single material property.</dd></div>
+  <div><dt>CNC</dt><dd>Computer numerical control machining: cutting a part from stock, useful for prototypes and low volume without a mould.</dd></div>
+  <div><dt>3D printing</dt><dd>Additive manufacturing used for fit checks and low-volume parts; the process and material affect strength and finish.</dd></div>
+</dl>
+
+<h2>Commercial terms</h2>
+<dl class="glossary-list">
+  <div><dt>NRE</dt><dd>Non-recurring engineering: the one-time cost of tooling, fixtures, programming, setup and engineering review.</dd></div>
+  <div><dt>Tooling</dt><dd>The mould, fixture or program needed to make a part. It is usually a one-time cost with its own ownership terms.</dd></div>
+  <div><dt>Unit price</dt><dd>The recurring price per accepted unit, excluding one-time costs unless the quote says otherwise.</dd></div>
+  <div><dt>Lead time</dt><dd>The time from a defined start point to a defined delivery point. Always ask which start and end the number refers to.</dd></div>
+  <div><dt>MOQ</dt><dd>Minimum order quantity: the smallest quantity a process can economically accept, set by panel, reel, tool, setup or material minimums.</dd></div>
+  <div><dt>Incoterms</dt><dd>Standard trade terms that define who arranges and pays for freight, insurance and customs.</dd></div>
+  <div><dt>Pilot build</dt><dd>A small production run used to validate the process, fixtures, test and yield before mass production.</dd></div>
+  <div><dt>Mass production</dt><dd>Repeatable production at the planned volume, using the approved revision, process and test plan.</dd></div>
+</dl>
+  </div>
+  <aside class="article-cta">
+    <h2>Not sure which term applies to your file?</h2>
+    <p>Send the file or the drawing and tell us what stage you are at. We will use the same vocabulary in the review and the quote.</p>
+    <div class="actions"><a class="button" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="engineering-guides.html">All engineering guides <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+  </aside>
+</article>
+<section class="container section faq-section">
+  <div><h2>Glossary questions</h2><p>Three terms that are often confused, and one commercial question.</p></div>
+  <div class="faq-list"><details><summary>What is the difference between DFM and DFA?</summary><p>DFM checks whether the design can be manufactured repeatably: stack-up, tolerances, tooling, panel and process. DFA checks whether the product can be assembled and serviced: access, orientation, fasteners, cable routing and sequence.</p></details><details><summary>What is a T1 sample?</summary><p>T1 is the first trial of a new injection mould. It is used to check fill, dimensions, cosmetics and fit before the tool is adjusted for production.</p></details><details><summary>What is the difference between turnkey and consigned?</summary><p>In a turnkey build the assembler buys the components; in a consigned build the customer supplies them. The sourcing model changes who owns part risk, lead time and substitution approval.</p></details><details><summary>What does MOQ mean in practice?</summary><p>It is the smallest quantity a process can economically accept. It is driven by panel size, component reels, tool cavitation, setup and material minimums, so it changes with the project rather than being one company-wide number.</p></details></div>
+</section>
+<section class="container section series-callout">
+  <div><p class="series-label">Read next</p><h2>Put the vocabulary to work</h2><p>The manufacturing series follows one board from fabrication to assembly and the tool.</p></div>
+  <div class="series-callout-links"><a href="pcb-fabrication-guide.html"><span>Part 1</span><strong>PCB fabrication: stack-up, materials and DFM</strong><span class="arrow" aria-hidden="true">&rarr;</span></a><a href="pcb-enclosure-cost-guide.html"><span>Guide</span><strong>What actually drives PCB and enclosure cost</strong><span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+</section>
+<section class="container section related-links">
+  <h2>Related capabilities</h2>
+  <div><a class="text-link" href="engineering-guides.html">All engineering guides <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="pcb-assembly.html">PCB fabrication &amp; assembly <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="request-a-quote.html">Request a quote <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+</section></main>
+      <footer class="site-footer"><div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a><p>Custom circuit boards, enclosures and finished electronics assemblies.</p>
+<p class="footer-links"><a href="about.html">About</a><a href="quality.html">Quality</a><a href="contact.html">Contact</a></p><p class="footer-contact">Shenzhen Xinjiahong Technology Co., Ltd.<br>深圳市歆佳鸿科技有限公司<br>No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China<br>深圳市龙岗区坂田街道坂田社区天安路38号<br><a href="tel:+8613927498231">+86 139 2749 8231</a><br><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+        <div><p class="footer-heading">Capabilities</p>
+          <a href="pcb-assembly.html">PCB &amp; PCBA</a><a href="custom-electronics-enclosures.html">Custom Enclosures</a><a href="box-build-assembly.html">Box Build Assembly</a><a href="index.html#oem-odm">OEM / ODM</a>        </div>
+        <div><p class="footer-heading">Projects</p>
+          <a href="news.html">News</a>
+          <a href="project-cases.html">Project Cases</a><a href="usb-fingerprint-reader.html">USB Fingerprint Reader</a><a href="engineering-guides.html">Engineering Guides</a>          <a href="request-a-quote.html">Request a Quote</a>
+                  </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 PCBMold</span></div>
+    </div></footer>
+  <a class="whatsapp-pill" href="https://wa.me/8613927498231" target="_blank" rel="noopener" aria-label="Chat with PCBMold on WhatsApp">WhatsApp</a>
+</body>
+</html>

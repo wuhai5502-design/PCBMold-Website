@@ -71,6 +71,50 @@ The Gerber, BOM and pick-and-place data an assembly quote depends on, plus the r
 
 [Read guide →](https://www.pcbmold.com/pcb-assembly-files.html)
 
+## Cost, timing and materials
+
+Decision guides for the numbers and trade-offs that shape a quote.
+
+[![What Actually Drives PCB and Enclosure Cost](https://www.pcbmold.com/assets/images/guide-cost.png)](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+
+Guide
+
+## What Actually Drives PCB and Enclosure Cost
+
+Stack-up, parts, tooling, test and volume: the five cost pools behind a custom electronics quote.
+
+[Read guide →](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+
+[![Lead Time and MOQ Without the Guesswork](https://www.pcbmold.com/assets/images/guide-lead-time.png)](https://www.pcbmold.com/lead-time-moq-guide.html)
+
+Guide
+
+## Lead Time and MOQ Without the Guesswork
+
+Where the 15-day prototype and 30-day mold-to-shipment timelines come from, and what MOQ really depends on.
+
+[Read guide →](https://www.pcbmold.com/lead-time-moq-guide.html)
+
+[![PCB and Enclosure Materials That Fit the Product](https://www.pcbmold.com/assets/images/guide-materials.png)](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+
+Guide
+
+## PCB and Enclosure Materials That Fit the Product
+
+FR-4, Tg, copper, finish and enclosure plastics, chosen for the environment rather than the catalogue.
+
+[Read guide →](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+
+[![PCB, PCBA and Tooling Glossary](https://www.pcbmold.com/assets/images/guide-glossary.png)](https://www.pcbmold.com/pcb-manufacturing-glossary.html)
+
+Guide
+
+## PCB, PCBA and Tooling Glossary
+
+The file, fabrication, assembly and tooling terms a project uses, defined in one place.
+
+[Read guide →](https://www.pcbmold.com/pcb-manufacturing-glossary.html)
+
 ## Start with the handoff you are at
 
 If you already have a board, start with the enclosure fit check. If the housing design is open, decide the process before the geometry is frozen. If the design is ready to build, check the file package before requesting a quote.

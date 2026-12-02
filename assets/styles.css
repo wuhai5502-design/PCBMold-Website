@@ -527,3 +527,24 @@ input[readonly] { background: var(--paper); }
 .lead-time-row > p { grid-column: 1 / -1; margin: 0; padding: 10px 20px; background: var(--soft); color: var(--muted); font-size: .8rem; }
 .timing-note { margin-top: 16px; padding-left: 14px; border-left: 2px solid var(--green); color: var(--ink); font-size: .95rem; }
 @media (max-width: 720px) { .lead-time-row { grid-template-columns: 1fr; } .lead-time { align-items: flex-start; flex-direction: column; gap: 4px; } }
+
+
+/* Decision guides */
+.key-takeaways { margin: 22px 0 26px; padding: 20px 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); }
+.key-takeaways h2 { margin: 0 0 8px; font-size: 1.05rem; }
+.key-takeaways ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.key-takeaways li { margin-bottom: 6px; }
+.data-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.data-table th, .data-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.data-table th { background: var(--soft); font-weight: 720; white-space: nowrap; }
+.data-table tr:last-child td { border-bottom: 0; }
+.glossary-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 42px; margin: 14px 0 6px; }
+.glossary-list > div { padding: 11px 0; border-top: 1px solid var(--line); }
+.glossary-list dt { color: var(--ink); font-weight: 720; }
+.glossary-list dd { margin: 4px 0 0; color: var(--muted); font-size: .93rem; }
+.service-grid.guide-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 720px) { .glossary-list { grid-template-columns: 1fr; } .service-grid.guide-grid-4 { grid-template-columns: 1fr; } }
+
+
+/* Guide cover images */
+.article-media.guide-media img { max-height: none; object-fit: contain; background: var(--soft); }

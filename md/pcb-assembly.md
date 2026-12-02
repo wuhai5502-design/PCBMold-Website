@@ -98,6 +98,10 @@ Fabrication and assembly are two steps in the same build. These guides go deeper
 
 ## Next steps in the build
 
+[PCB and enclosure cost drivers →](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+
+[Material selection guide →](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)

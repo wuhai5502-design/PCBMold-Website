@@ -120,6 +120,10 @@ Yes, but agree the panel drawing: rail width, fiducials, tooling holes, breakawa
 
 ## Related capabilities
 
+[What drives PCB cost →](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+
+[PCB material selection →](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)

@@ -98,6 +98,10 @@ Two reads: the tooling decisions behind a mold, and how to choose the process fo
 
 ## Related manufacturing steps
 
+[Enclosure and tooling cost drivers →](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+
+[Lead time and MOQ →](https://www.pcbmold.com/lead-time-moq-guide.html)
+
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)

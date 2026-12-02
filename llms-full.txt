@@ -532,6 +532,34 @@ Match the enclosure process to the project stage, volume and tolerance, and desi
 
 The Gerber, BOM and pick-and-place data an assembly quote depends on, plus the revision mistakes that cause requotes.
 
+### Cost, timing and materials
+
+Decision guides for the numbers and trade-offs that shape a quote.
+
+Guide
+
+### What Actually Drives PCB and Enclosure Cost
+
+Stack-up, parts, tooling, test and volume: the five cost pools behind a custom electronics quote.
+
+Guide
+
+### Lead Time and MOQ Without the Guesswork
+
+Where the 15-day prototype and 30-day mold-to-shipment timelines come from, and what MOQ really depends on.
+
+Guide
+
+### PCB and Enclosure Materials That Fit the Product
+
+FR-4, Tg, copper, finish and enclosure plastics, chosen for the environment rather than the catalogue.
+
+Guide
+
+### PCB, PCBA and Tooling Glossary
+
+The file, fabrication, assembly and tooling terms a project uses, defined in one place.
+
 ### Start with the handoff you are at
 
 If you already have a board, start with the enclosure fit check. If the housing design is open, decide the process before the geometry is frozen. If the design is ready to build, check the file package before requesting a quote.
@@ -1730,6 +1758,512 @@ Open in Google Maps
 We reply within 24 hours. If the project needs an NDA before files are shared, say so in the first message and we will arrange it. The quote form is the fastest way to send the summary.
 
 ### Ready to send the project?
+
+## What Actually Drives PCB and Enclosure Cost
+Source: https://www.pcbmold.com/pcb-enclosure-cost-guide.html
+
+Decision guide · Cost
+
+A quote is not a price list. It is the sum of a board, a bill of materials, a tool, an assembly sequence and a test plan. Change one and the number moves.
+
+_The useful question is not only what a part costs, but what the next stage will cost because of it._
+
+### Key takeaways
+
+- Most of the cost is fixed by choices made before the quote: stack-up, part selection, tooling approach and test scope.
+- Tooling is a one-time cost; the unit price depends on quantity, material, cycle time and yield.
+- A lower unit price can come from a higher quantity, a simpler design or a narrower test scope. Those are different trade-offs.
+- The most useful inquiry includes files, quantity, target date and the tests the product must pass.
+
+### Why the same product can quote differently
+
+Two suppliers can receive the same Gerbers and return different numbers because they are quoting different scopes. One may include component sourcing and test; another may assume consigned parts and a visual check only. One may include a tool with a single cavity; another may price a hardened tool with a slide. The number is only comparable when the scope is comparable.
+
+For a custom electronics project, cost usually sits in five pools. Breaking the quote into those pools makes it easier to see which decisions are worth changing and which are not.
+
+### The five cost pools
+
+| Cost pool | What moves it | Where to reduce it |
+| --- | --- | --- |
+| PCB fabrication | Layer count, board size, copper weight, finish, tolerance, panel utilisation, quantity | Simplify the stack-up, use a standard finish, improve panel utilisation |
+| Components | Part choice, package, approved alternates, reel or MOQ, lead time, sourcing model | Approve alternates, consolidate part numbers, avoid long-lead parts |
+| Tooling and housing | Process, part size, cavitation, steel, slides, inserts, finish, expected life | Prototype before tooling, right-size the tool, avoid unnecessary slides |
+| Assembly and test | SMT and through-hole content, stencil, fixtures, test coverage, rework, labour | Design for assembly, test by risk, keep test points accessible |
+| Packing and freight | Labeling, accessories, packing, carton size, Incoterms, destination | Specify packing early, consolidate shipments, agree the Incoterm |
+
+### PCB fabrication
+
+The board is usually the smallest part of a finished unit, but it sets the yield of everything after it. Layer count is the biggest lever: a four-layer board can solve return-path and routing problems that a two-layer board cannot, and the extra fabrication cost may be smaller than the cost of a respin.
+
+- Size and panel: the price follows the panel, not only the board. A small change in outline can improve the number of boards per panel.
+- Copper and finish: two-ounce copper or ENIG can be justified by current, thermal or pad flatness; if not, a standard finish is usually enough.
+- Tolerance and inspection: fine line, small annular ring, via-in-pad or a tight impedance target add process steps and review time.
+- Quantity: fabrication has setup costs; a prototype panel and a production panel are not priced the same way per board.
+
+### Components and assembly
+
+On a populated board, the BOM often carries more cost uncertainty than the bare board. A part that is available in a reel, with an approved alternate, is easier to build than a part that must be sourced from one broker. The assembly process also matters: a board with fine-pitch parts, a press-fit connector and a selective conformal coat needs more process control than a single-sided board with a few through-hole parts.
+
+- Check the approved manufacturer part number, the package and the temperature grade, not only the value.
+- Ask for alternates before the build, not after a part is short.
+- Keep test points and programming access on the board; test time is a recurring cost.
+- Decide whether parts are consigned or sourced; the two models carry different risk and administration.
+
+### Enclosure and tooling
+
+Tooling is where a small design change can become a large cost. The process decides the tool: 3D printing and CNC need no steel, while injection molding needs a tool whose size, cavitation, steel and finish are matched to the volume. A tool with a slide or an insert costs more than a simple open-and-close tool, and a tool built for a short pilot run is not the same as one built for years of production.
+
+- Prototype the housing before committing to steel; a fit check is cheaper than a tool change.
+- Right-size cavitation to the forecast, not to the largest number anyone mentioned.
+- Keep draft, wall thickness and gate position in the design review; they affect cycle time and scrap.
+- Agree the cosmetic standard: a texture or high-gloss finish may need a different tool finish and inspection.
+
+### Test, packing and freight
+
+Test scope should follow risk. A visual check and a power-on test may be enough for a simple controller; a unit with radios, sensors or safety functions may need functional test, calibration or a burn-in step. Each added test has a fixture, a time and a record. Packing and freight are smaller lines, but they are easy to underestimate when the unit is fragile, heavy or shipped with accessories.
+
+### Quantity, NRE and the unit price
+
+NRE stands for non-recurring engineering: the one-time work that is not repeated per unit, such as tooling, fixtures, programming, setup and engineering review. Spreading NRE over more units lowers the unit price. That is why a production quote can look much lower per unit than a prototype quote without either quote being wrong.
+
+But quantity is not the only variable. A larger order may move to a different process, a multi-cavity tool or a different test approach, and the unit price may not fall in a straight line. The useful comparison is total cost at the quantity you actually plan to buy, including tooling, test and freight.
+
+### How to reduce cost without hurting the build
+
+1. 01Simplify before you negotiateRemove unnecessary layers, finishes, part variants and cosmetic requirements. A simpler design is cheaper at every stage.
+
+#### Simplify before you negotiate
+
+Remove unnecessary layers, finishes, part variants and cosmetic requirements. A simpler design is cheaper at every stage.
+
+1. 02Approve alternates earlyAn approved alternate can avoid a broker premium and a schedule slip. Approve the part, not only the value.
+
+#### Approve alternates early
+
+An approved alternate can avoid a broker premium and a schedule slip. Approve the part, not only the value.
+
+1. 03Prototype the fitA printed or machined housing can settle connector access and mounting before a tool is cut.
+
+#### Prototype the fit
+
+A printed or machined housing can settle connector access and mounting before a tool is cut.
+
+1. 04Test by riskSpend test time where a failure would be expensive. Not every unit needs every test.
+
+#### Test by risk
+
+Spend test time where a failure would be expensive. Not every unit needs every test.
+
+1. 05Give a real forecastTool cavitation, material ordering and assembly setup all depend on the quantity you expect to buy.
+
+#### Give a real forecast
+
+Tool cavitation, material ordering and assembly setup all depend on the quantity you expect to buy.
+
+### What to send for a useful quote
+
+- Gerber, drill, BOM and pick-and-place files, or a clear statement of what is still missing.
+- Board and housing models, or measured photos with the interfaces marked.
+- Prototype and production quantities, and the target date.
+- Test, packing, labeling and compliance requirements.
+- Which parts you will supply and which should be sourced.
+With those inputs, a quote can separate the one-time and recurring costs instead of hiding them in a single number.
+
+### Want the cost split for your project?
+
+### Cost questions
+
+The questions that come up before a first quote.
+
+A: A photo can start a review, but it does not show dimensions, material, tolerances, connector part numbers or quantity. Those are the inputs that move the number, so a photo is a starting point rather than a quote.
+
+**Q: Why can't you quote from a photo alone?**
+A photo can start a review, but it does not show dimensions, material, tolerances, connector part numbers or quantity. Those are the inputs that move the number, so a photo is a starting point rather than a quote.
+
+A: Usually it spreads tooling and setup over more units, but not always. A larger quantity may need a different tool, more test time or more material, and the unit price can change in steps rather than a straight line.
+
+**Q: Is a higher quantity always cheaper per unit?**
+Usually it spreads tooling and setup over more units, but not always. A larger quantity may need a different tool, more test time or more material, and the unit price can change in steps rather than a straight line.
+
+A: NRE is non-recurring engineering: the one-time cost of tooling, fixtures, programming, setup and engineering review. It is charged once, not per unit, which is why it has a large effect on small orders.
+
+**Q: What is NRE?**
+NRE is non-recurring engineering: the one-time cost of tooling, fixtures, programming, setup and engineering review. It is charged once, not per unit, which is why it has a large effect on small orders.
+
+A: Not necessarily, but the scope has to match. Compare the material, finish, tool steel, test coverage, packing and who supplies the parts before comparing the number.
+
+**Q: Does a lower quote mean lower quality?**
+Not necessarily, but the scope has to match. Compare the material, finish, tool steel, test coverage, packing and who supplies the parts before comparing the number.
+
+A: It is often shown separately because it is a one-time cost with its own ownership and transfer terms. Ask what the tool price includes, who owns it and what happens if the project moves.
+
+**Q: Should tooling be paid separately?**
+It is often shown separately because it is a one-time cost with its own ownership and transfer terms. Ask what the tool price includes, who owns it and what happens if the project moves.
+
+Read next
+
+### Two more decisions that change the number
+
+Schedule and material choice are not separate from cost. They are the same decision seen from another side.
+
+### Related capabilities
+
+## Lead Time and MOQ Without the Guesswork
+Source: https://www.pcbmold.com/lead-time-moq-guide.html
+
+Decision guide · Timing
+
+A date is a chain of decisions, not a single promise. The two dates buyers ask about most are the prototype sample and the shipment after tooling.
+
+_Typical timing for a standard project; tooling, testing and quantity can change the schedule._
+
+### Key takeaways
+
+- Two clocks matter: custom design to prototype sample (about 15 days) and mold start to shipment (about 30 days).
+- Both are typical for a standard project. A new tool, a difficult part or an added test can move the date.
+- MOQ is set by panel size, component reels, tool cavitation, setup and material minimums, not by a single company rule.
+- The fastest way to a reliable date is a frozen design, approved parts and a test plan agreed before the build.
+
+### Two clocks, not one
+
+“Lead time” is too broad to be useful. A prototype and a molded production unit are not waiting on the same steps. Split the question into two clocks and the answer becomes easier to plan around.
+
+| Clock | Starts when | Ends when | Typical |
+| --- | --- | --- | --- |
+| Custom design to prototype sample | The design scope and key interfaces are agreed | A sample is built and ready for the fit or function check | About 15 days |
+| Mold start to shipment | The tool design and part design are released for tooling | The production parts or units are packed for shipment | About 30 days |
+
+Both numbers are typical for a standard project. They are not a guarantee: a tool with a slide, a difficult cosmetic requirement, a long-lead component or an added test can change the schedule. The quote should confirm the dates for the actual scope.
+
+### Where the 15 days go
+
+1. 01Scope and interface reviewConfirm the board outline, connectors, display, mounting points and the functions the sample has to demonstrate.
+
+#### Scope and interface review
+
+Confirm the board outline, connectors, display, mounting points and the functions the sample has to demonstrate.
+
+1. 02Design and DFMFix the schematic, layout, stack-up, housing model and the fabrication and assembly files.
+
+#### Design and DFM
+
+Fix the schematic, layout, stack-up, housing model and the fabrication and assembly files.
+
+1. 03Parts and buildRelease the board, confirm the BOM and build the sample with the intended connectors and hardware.
+
+#### Parts and build
+
+Release the board, confirm the BOM and build the sample with the intended connectors and hardware.
+
+1. 04Fit and function checkAssemble the sample, check the interfaces and record what has to change before tooling or production.
+
+#### Fit and function check
+
+Assemble the sample, check the interfaces and record what has to change before tooling or production.
+
+The 15 days assumes the design inputs are ready and the decisions are made in the first review. If the product definition is still moving, the clock restarts with each change.
+
+### Where the 30 days go
+
+1. 01Tool design and steelFinalise the parting line, gates, cooling, ejection and any slide or insert, then cut the tool.
+
+#### Tool design and steel
+
+Finalise the parting line, gates, cooling, ejection and any slide or insert, then cut the tool.
+
+1. 02T1 first articleMold the first parts, check dimensions, fit and cosmetics, and record the corrections.
+
+#### T1 first article
+
+Mold the first parts, check dimensions, fit and cosmetics, and record the corrections.
+
+1. 03Correction and T2 if neededAdjust steel or process, then re-check the parts that changed. Some tools need more than one round.
+
+#### Correction and T2 if needed
+
+Adjust steel or process, then re-check the parts that changed. Some tools need more than one round.
+
+1. 04Production and assemblyRun the production parts, assemble the units and complete the agreed tests.
+
+#### Production and assembly
+
+Run the production parts, assemble the units and complete the agreed tests.
+
+1. 05Packing and shipmentLabel, pack and release the shipment against the agreed documents and Incoterm.
+
+#### Packing and shipment
+
+Label, pack and release the shipment against the agreed documents and Incoterm.
+
+### What can move the date
+
+- A design change after the tool or the board is released.
+- A part on allocation, a long lead time or a missing approved alternate.
+- A tool with a slide, an insert or a cosmetic texture that needs more trial rounds.
+- An unresolved test plan, a missing fixture or a firmware version that is not ready.
+- A first article that needs a steel change rather than a process adjustment.
+- Material shortage, a public holiday or a shipping booking that closes earlier than expected.
+- Documentation, compliance or labeling that is completed after production instead of before it.
+
+### What MOQ means
+
+MOQ is the minimum order quantity a supplier will accept for a given process. It is not a marketing rule. It comes from the economics of a panel, a component reel, a tool, a setup or a material purchase. A PCB panel has a fixed number of boards; a reel has a fixed number of parts; a tool has a cavitation and a setup; a test fixture has a cost that has to be recovered.
+
+That is why MOQ changes with the project. A simple board with common parts can run at a low quantity. A board with a fine-pitch BGA, a programmed part or a custom fixture may have a higher practical minimum, even if the supplier does not publish a number.
+
+### What sets MOQ
+
+- Panel: the number of boards that fit a standard panel, and how much of the panel is used.
+- Components: reel or cut-tape minimums, and parts that are only sold in full reels.
+- Tool: cavitation, setup and the number of parts needed to justify the tool.
+- Material: plastic or sheet minimum purchases, and color or grade changes.
+- Setup: stencil, programming, test fixture and line changeover time.
+- Yield: the number of units needed to deliver the accepted quantity after scrap.
+
+### Can you order less than the MOQ?
+
+Often yes, through a prototype or pilot path rather than a production order. The unit cost is higher because the setup is spread over fewer units, and the process may use a different method: a printed housing instead of a molded one, a hand-placed part instead of a full SMT line, or a manual test instead of a fixture. The right question is not “what is your MOQ?” but “what is the smallest sensible build for this stage?”
+
+### How to shorten the schedule
+
+- Freeze the interfaces early: board outline, connector positions, display window and mounting points.
+- Approve alternates for long-lead parts before the BOM is released.
+- Use a prototype process for the first fit check instead of waiting for production tooling.
+- Agree the test plan and fixtures while the board is being built, not after it arrives.
+- Keep one revision owner; parallel edits to the same files cost more time than they save.
+
+### What to send to confirm a date
+
+- The current files and a clear revision number.
+- Prototype and production quantities, and the date you need the units.
+- Which parts are consigned and which are sourced.
+- The test, packing and compliance requirements.
+- Any hard deadline, such as a trade show, installation or regulatory submission.
+
+### Need a date you can plan around?
+
+### Lead time and MOQ questions
+
+Short answers before you plan a launch date.
+
+A: No. It is a typical timing for a standard project with the design inputs agreed. A new tool, a difficult part, an added test or a design change can extend it; the quote confirms the dates for your scope.
+
+**Q: Is the 15-day prototype lead time guaranteed?**
+No. It is a typical timing for a standard project with the design inputs agreed. A new tool, a difficult part, an added test or a design change can extend it; the quote confirms the dates for your scope.
+
+A: The timings are stated in days rather than working days, so weekends and public holidays can fall inside the window. For a hard deadline, give the date and we will plan backwards with the holiday calendar.
+
+**Q: Do weekends and holidays count?**
+The timings are stated in days rather than working days, so weekends and public holidays can fall inside the window. For a hard deadline, give the date and we will plan backwards with the holiday calendar.
+
+A: Sometimes. Standard materials, approved parts and parallel prototype work can shorten the path. A compressed schedule is a scope decision, so it should be agreed before the build rather than assumed.
+
+**Q: Can the schedule be faster?**
+Sometimes. Standard materials, approved parts and parallel prototype work can shorten the path. A compressed schedule is a scope decision, so it should be agreed before the build rather than assumed.
+
+A: MOQ is the minimum order quantity for a process. It is driven by panel size, component reels, tool cavitation, setup and material minimums, not by a single company-wide rule.
+
+**Q: What is MOQ?**
+MOQ is the minimum order quantity for a process. It is driven by panel size, component reels, tool cavitation, setup and material minimums, not by a single company-wide rule.
+
+A: Usually yes, through a prototype or pilot path. The unit cost is higher because setup is spread over fewer units, and the process may differ from production.
+
+**Q: Can I order a prototype below the production MOQ?**
+Usually yes, through a prototype or pilot path. The unit cost is higher because setup is spread over fewer units, and the process may differ from production.
+
+A: Not automatically. A larger order can add production and test time even while it lowers the unit price. The date and the quantity should be planned together.
+
+**Q: Does a larger order shorten lead time?**
+Not automatically. A larger order can add production and test time even while it lowers the unit price. The date and the quantity should be planned together.
+
+Read next
+
+### The cost and material side of the same plan
+
+A date is easier to hold when the cost drivers and the materials are settled at the same time.
+
+### Related capabilities
+
+## PCB and Enclosure Materials That Fit the Product
+Source: https://www.pcbmold.com/pcb-enclosure-materials-guide.html
+
+Decision guide · Materials
+
+A material is a set of behaviours, not a label. The right choice depends on the environment, the assembly process and how the product will be used.
+
+_Board, finish, plastic and gasket are one system; changing one can change the others._
+
+### Key takeaways
+
+- Start with the environment: temperature, humidity, UV, chemicals, impact and ingress.
+- FR-4 covers most indoor boards; higher Tg, CTI, Dk and Df matter only when the application needs them.
+- Surface finish is an assembly decision as much as a corrosion decision: flatness and shelf life matter.
+- Enclosure plastics trade impact strength, heat resistance, UV stability, cost and appearance; specify the grade, not only the family.
+
+### Start with the environment
+
+Material selection starts with the conditions the product will see, not with a preferred supplier catalogue. Four questions narrow the field quickly:
+
+- Temperature: operating temperature, reflow exposure and any thermal cycling.
+- Environment: indoor, outdoor, humidity, UV, salt, chemicals or cleaning agents.
+- Mechanical: drop, impact, vibration, mounting torque and connector insertion force.
+- Compliance: flammability, RoHS or REACH declarations, and any customer-specific material restrictions.
+Write the answers down before comparing materials. A material that is better on one axis can be worse on another, and the trade-off should be visible.
+
+### PCB base material
+
+Standard FR-4 is the default for most indoor electronics because it is widely available, well understood and compatible with normal SMT assembly. The grade still matters. Common Tg values sit around 130–170°C; a higher-Tg laminate is worth considering when the board sees lead-free reflow, thermal cycling, a hot enclosure or a thick board with many layers.
+
+For high-voltage spacing, compare CTI rather than only the Tg. For RF or high-speed designs, compare Dk and Df, and treat the stack-up as part of the electrical design. For a product that will be stored or shipped in humid conditions, check moisture absorption and the surface finish together, not separately.
+
+- Ask for the laminate datasheet and compare Tg, Td, CTE and moisture absorption.
+- Check the assembly temperature and the number of reflow passes, not only the operating temperature.
+- For outdoor or humid products, plan conformal coating or another protection method as well.
+
+### Copper and surface finish
+
+Copper weight affects current capacity and etch resolution. One ounce copper is the common starting point. Two ounces helps with current, thermal spreading and heavy connectors, but it makes fine traces and small gaps harder to etch. Agree the minimum trace, space and annular ring with the fabricator before layout.
+
+| Finish | Strength | Watch-out |
+| --- | --- | --- |
+| Lead-free HASL | Economical, robust, easy to inspect | Less flat; coarse-pitch and through-hole are its comfort zone |
+| ENIG | Flat pads for fine pitch and long storage | More process steps; cost and nickel/gold control matter |
+| OSP | Low cost, simple process | Shorter shelf life, sensitive to handling and multiple reflows |
+
+For fine-pitch parts and BGAs, pad flatness usually matters more than the finish name. State the finish on the fabrication drawing; do not leave it to a default.
+
+### Solder mask and legend
+
+Solder mask protects the copper and controls solder bridging. On fine-pitch parts, mask dams may not survive; say which side of that trade-off you prefer. Silkscreen should stay off pads and out of via holes, and the legend should be readable after assembly. A dark mask with white legend is a common cosmetic choice, but it also affects inspection contrast; check it on a prototype before production.
+
+### Enclosure plastics
+
+Plastic selection is a balance of impact, heat, UV, chemical resistance, appearance, moulding behaviour and cost. The family name is only the start; the grade and the additive package matter.
+
+| Material | Strengths | Watch-outs | Typical use |
+| --- | --- | --- | --- |
+| ABS | Good impact, easy to mould, economical, good surface | Moderate heat and UV; not the first choice for outdoor parts | Indoor enclosures, consumer devices, prototype-to-production |
+| PC | High impact, better heat resistance, dimensional stability | Higher cost, more sensitive to moulding conditions, can stress-crack | Industrial controllers, devices with heat or impact risk |
+| PC-ABS | Balance of PC strength and ABS processability | Property depends heavily on the blend; confirm the grade | Housings that need toughness without PC's full cost |
+| PA66-GF | Stiffness, strength, heat resistance | Moisture absorption, anisotropic shrinkage, abrasive to tooling | Structural parts, brackets, industrial housings |
+| TPE / TPU | Flexible, grippy, good for seals and overmoulds | Lower stiffness; bonding and overmoulding need a compatible substrate | Gaskets, strain relief, soft-touch areas |
+
+For an outdoor product, UV stabilisation and colour fastness matter as much as impact strength. For a device that is cleaned with solvents, check chemical compatibility before choosing a texture or a painted finish. For a part with a thin wall or a long flow path, the material's flow behaviour can decide whether the tool fills.
+
+### Metal parts and gaskets
+
+When the housing needs stiffness, EMI shielding, thermal spreading or a premium feel, aluminium or steel may be the better choice. CNC machining avoids tooling but has a higher unit cost at volume; die-cast or stamped parts have their own tooling and minimums. Gaskets should be selected with the joint design: a compressed silicone or TPE gasket, a dispensed form-in-place gasket and an ultrasonic weld solve different problems. An IP rating is a system result, not a gasket datasheet claim.
+
+### Finish, texture and colour
+
+Finish is both functional and cosmetic. A texture can hide flow marks and fingerprints; a high-gloss surface shows every sink and scratch. Paint, laser marking, pad printing and in-mould decoration each have a minimum, a durability and a colour-matching method. For a colour match, give a Pantone, RAL or physical sample and agree the light source and the acceptable delta. For a textured part, approve a texture plaque or a T1 sample, not a screen image.
+
+### How to specify a material
+
+- Name the family and the grade, not only “ABS” or “PC”.
+- State the environment, the expected life and any cleaning or sterilization exposure.
+- Give the flammability, RoHS or REACH requirement and who provides the declaration.
+- For plastics, state the colour, texture, gloss and the cosmetic acceptance standard.
+- For the PCB, state the laminate, Tg or CTI requirement, copper weight and finish on the fabrication drawing.
+- Ask for a sample or a T1 part before approving a production finish.
+
+### Need help choosing a material?
+
+### Material questions
+
+The trade-offs buyers ask about most often.
+
+A: For most indoor, low-to-moderate thermal boards, yes. It is not automatically enough for high voltage, RF, high temperature or harsh environments; those need a different laminate or a different stack-up, and the datasheet decides.
+
+**Q: Is FR-4 always enough?**
+For most indoor, low-to-moderate thermal boards, yes. It is not automatically enough for high voltage, RF, high temperature or harsh environments; those need a different laminate or a different stack-up, and the datasheet decides.
+
+A: ABS is economical, easy to mould and good for many indoor products. PC adds impact and heat resistance but costs more and is more sensitive to moulding. PC-ABS is a middle ground; the grade matters more than the family name.
+
+**Q: ABS or PC for an enclosure?**
+ABS is economical, easy to mould and good for many indoor products. PC adds impact and heat resistance but costs more and is more sensitive to moulding. PC-ABS is a middle ground; the grade matters more than the family name.
+
+A: Tg is the glass transition temperature of the laminate. Above it, the material softens and dimensional and electrical behaviour change. A higher Tg helps with lead-free reflow, thermal cycling and hot environments, but it is not the only property to compare.
+
+**Q: What does Tg mean?**
+Tg is the glass transition temperature of the laminate. Above it, the material softens and dimensional and electrical behaviour change. A higher Tg helps with lead-free reflow, thermal cycling and hot environments, but it is not the only property to compare.
+
+A: ENIG is usually chosen for fine pitch because the pads are flat. Lead-free HASL is economical and robust for coarser pitch. OSP can work but has a shorter shelf life and is sensitive to handling and multiple reflows.
+
+**Q: Which surface finish is best for fine pitch?**
+ENIG is usually chosen for fine pitch because the pads are flat. Lead-free HASL is economical and robust for coarser pitch. OSP can work but has a shorter shelf life and is sensitive to handling and multiple reflows.
+
+A: Yes, with a physical standard: a Pantone or RAL reference, a sample part or a texture plaque. A screen image is not a reliable match. The acceptance should be agreed on a T1 or a production sample.
+
+**Q: Can you match a specific colour or texture?**
+Yes, with a physical standard: a Pantone or RAL reference, a sample part or a texture plaque. A screen image is not a reliable match. The acceptance should be agreed on a T1 or a production sample.
+
+Read next
+
+### Where material choices meet the process
+
+The material decision is only useful if the process and the tool can hold it.
+
+### Related capabilities
+
+## PCB, PCBA and Tooling Glossary
+Source: https://www.pcbmold.com/pcb-manufacturing-glossary.html
+
+Reference · Glossary
+
+The terms that appear in a file package, a fabrication drawing, a tooling review and a quote, explained in the way a project uses them.
+
+_A shared vocabulary shortens the review: the same word should mean the same thing to design, fabrication, tooling and assembly._
+
+### Key takeaways
+
+- Most misunderstandings come from a term being used at the wrong stage, not from a missing definition.
+- A file term, a process term and a commercial term can sound similar but answer different questions.
+- Use the glossary with the guide that covers the decision, not as a substitute for the drawing or the quote.
+
+### Files and documents
+
+### PCB fabrication
+
+### PCBA and assembly
+
+### Enclosure and tooling
+
+### Commercial terms
+
+### Not sure which term applies to your file?
+
+### Glossary questions
+
+Three terms that are often confused, and one commercial question.
+
+A: DFM checks whether the design can be manufactured repeatably: stack-up, tolerances, tooling, panel and process. DFA checks whether the product can be assembled and serviced: access, orientation, fasteners, cable routing and sequence.
+
+**Q: What is the difference between DFM and DFA?**
+DFM checks whether the design can be manufactured repeatably: stack-up, tolerances, tooling, panel and process. DFA checks whether the product can be assembled and serviced: access, orientation, fasteners, cable routing and sequence.
+
+A: T1 is the first trial of a new injection mould. It is used to check fill, dimensions, cosmetics and fit before the tool is adjusted for production.
+
+**Q: What is a T1 sample?**
+T1 is the first trial of a new injection mould. It is used to check fill, dimensions, cosmetics and fit before the tool is adjusted for production.
+
+A: In a turnkey build the assembler buys the components; in a consigned build the customer supplies them. The sourcing model changes who owns part risk, lead time and substitution approval.
+
+**Q: What is the difference between turnkey and consigned?**
+In a turnkey build the assembler buys the components; in a consigned build the customer supplies them. The sourcing model changes who owns part risk, lead time and substitution approval.
+
+A: It is the smallest quantity a process can economically accept. It is driven by panel size, component reels, tool cavitation, setup and material minimums, so it changes with the project rather than being one company-wide number.
+
+**Q: What does MOQ mean in practice?**
+It is the smallest quantity a process can economically accept. It is driven by panel size, component reels, tool cavitation, setup and material minimums, so it changes with the project rather than being one company-wide number.
+
+Read next
+
+### Put the vocabulary to work
+
+The manufacturing series follows one board from fabrication to assembly and the tool.
+
+### Related capabilities
 
 ## Privacy and File Handling
 Source: https://www.pcbmold.com/privacy.html

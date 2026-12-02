@@ -97,6 +97,8 @@ Assembly brings two tracks together. These guides cover the board build and the 
 
 ## Connected services
 
+[Lead time and MOQ →](https://www.pcbmold.com/lead-time-moq-guide.html)
+
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)

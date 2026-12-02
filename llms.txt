@@ -33,6 +33,13 @@ Three parts that follow one board from fabrication to assembly and the tool.
 - [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html): matching the process to the project stage, volume and tolerance.
 - [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html): Gerber, BOM and pick-and-place checklist, revision control and common mistakes.
 
+## Decision guides
+
+- [Cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html): PCB, components, tooling, assembly and test, and where the number comes from.
+- [Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html): the 15-day prototype and 30-day mold-to-shipment path, and what MOQ depends on.
+- [Materials](https://www.pcbmold.com/pcb-enclosure-materials-guide.html): laminate, copper, finish, solder mask and enclosure plastics.
+- [Glossary](https://www.pcbmold.com/pcb-manufacturing-glossary.html): PCB, PCBA, enclosure and tooling terms.
+
 ## Project examples
 
 - [Contact and contactless card reader](https://www.pcbmold.com/contact-card-reader.html): dual-interface reader with display, custom housing, assembly and test.
