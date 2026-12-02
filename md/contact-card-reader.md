@@ -73,6 +73,14 @@ If the board already exists, the housing is designed around it. The [enclosure c
 
 One team from PCB to finished unit: the board, housing and assembly are reviewed together, so the card slot, display window and connector openings are settled before tooling.
 
+## What the first article checks
+
+The first article is checked against the real board: display window alignment, contact slot position, contactless area, USB-C opening and speaker opening. The two housing halves are closed with the intended screws, and the card interfaces are exercised before the tooling is released.
+
+## Where the process can be reused
+
+The same sequence applies to other access-control or identification devices: fix the board interfaces, design the housing around them, verify the first article, then move to pilot and production. The [tooling guide](https://www.pcbmold.com/injection-molding-tooling-guide.html) and the [PCBA guide](https://www.pcbmold.com/pcba-assembly-guide.html) cover the two technical tracks in more detail.
+
 ## Need a reader built as a complete unit?
 
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
