@@ -11,11 +11,11 @@ Comparison guide · Assembly
 
 The choice is usually made per part, not per board. Density, current, mechanical load and rework decide which process fits.
 
-Last updated: December 2, 2026 · PCBMold
+Last updated: December 4, 2026 · PCBMold
 
 ![PCB cross-section showing an SMT part on pads and a through-hole part with leads](https://www.pcbmold.com/assets/images/compare-smt-tht.png)
 
-_Most boards use both. The choice is per part, not per board._
+_The process decision is per part; the board usually needs both._
 
 ## Key takeaways
 

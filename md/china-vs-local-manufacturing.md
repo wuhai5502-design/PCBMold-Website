@@ -11,11 +11,11 @@ Comparison guide · Sourcing
 
 The useful comparison is not country against country. It is total cost, response time, process depth and the risk you are prepared to carry.
 
-Last updated: December 2, 2026 · PCBMold
+Last updated: December 4, 2026 · PCBMold
 
 ![Local supplier and China partner compared on freight, tooling, visits and volume](https://www.pcbmold.com/assets/images/compare-china-local.png)
 
-_Same files, different logistics. Compare total cost, not the unit price on its own._
+_The comparison starts with the chain: who fabricates, who tools and who ships._
 
 ## Key takeaways
 

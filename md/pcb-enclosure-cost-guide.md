@@ -137,10 +137,14 @@ Schedule and material choice are not separate from cost. They are the same decis
 
 - **Guide** — [PCB and enclosure materials that fit the product](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
 
-## Related capabilities
+## Related capabilities and comparisons
 
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
+
+[China vs local manufacturing →](https://www.pcbmold.com/china-vs-local-manufacturing.html)
+
+[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

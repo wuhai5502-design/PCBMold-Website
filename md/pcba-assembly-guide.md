@@ -122,10 +122,14 @@ Not always. In-circuit test pays off at volume and when the board has accessible
 
 X-ray is the usual method for solder joints under the package, supported by AOI for placement and visible joints. Agree whether the check is 100% or sampled before the build starts.
 
-## Related capabilities
+## Related capabilities and comparisons
 
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [PCB assembly files checklist →](https://www.pcbmold.com/pcb-assembly-files.html)
 
 [Request a quote →](https://www.pcbmold.com/request-a-quote.html)
+
+[SMT vs through-hole assembly →](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+
+[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

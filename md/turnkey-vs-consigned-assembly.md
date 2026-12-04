@@ -11,11 +11,11 @@ Comparison guide · Sourcing
 
 The assembly process can be the same; the difference is who buys the components, who carries the shortage and who approves the substitute.
 
-Last updated: December 2, 2026 · PCBMold
+Last updated: December 4, 2026 · PCBMold
 
 ![Turnkey and consigned assembly flows showing who buys the parts](https://www.pcbmold.com/assets/images/compare-turnkey-consigned.png)
 
-_The sourcing model changes risk, lead time and who approves a substitute._
+_The BOM stays the same; the party carrying the purchase changes._
 
 ## Key takeaways
 

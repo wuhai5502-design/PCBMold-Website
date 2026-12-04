@@ -126,8 +126,10 @@ A file that lists each component reference, its X and Y position, rotation and b
 
 Often yes, but the missing information becomes an assumption or a question. Send what you have and mark what is still in progress so the quote can state its basis.
 
-## Related engineering guides
+## Related guides and comparisons
 
 [Enclosure for an existing PCB →](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
 
 [3D printing, CNC or injection molding →](https://www.pcbmold.com/enclosure-manufacturing-process.html)
+
+[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

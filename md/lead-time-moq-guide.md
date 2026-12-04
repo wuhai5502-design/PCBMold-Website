@@ -143,10 +143,14 @@ A date is easier to hold when the cost drivers and the materials are settled at 
 
 - **Guide** — [Choosing PCB and enclosure materials](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
 
-## Related capabilities
+## Related capabilities and comparisons
 
 [PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
 
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 [All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+
+[China vs local manufacturing →](https://www.pcbmold.com/china-vs-local-manufacturing.html)
+
+[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

@@ -102,6 +102,10 @@ Fabrication and assembly are two steps in the same build. These guides go deeper
 
 [Material selection guide →](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
 
+[SMT vs through-hole assembly →](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+
+[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+
 [Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
