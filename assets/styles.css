@@ -598,3 +598,9 @@ input[readonly] { background: var(--paper); }
 .article-page ~ .faq-section,
 .article-page ~ .series-callout,
 .article-page ~ .related-links { max-width: 980px; margin-inline: auto; }
+
+
+/* Remaining narrow article intros */
+.service-intro { max-width: 980px; margin-inline: auto; }
+.service-intro .article-body { max-width: 100%; }
+.page-intro + .container > .article-body { max-width: 980px; margin-inline: auto; }
