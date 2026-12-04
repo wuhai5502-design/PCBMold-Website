@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>China vs Local Manufacturing: Which Fits Your Build | PCBMold</title>
+  <meta name="description" content="A practical comparison of local and China-based manufacturing for custom PCBs, enclosures and assembly: tooling, freight, communication, IP and volume.">
+  <meta name="theme-color" content="#f7f9f6">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="image" href="assets/images/compare-china-local.png" fetchpriority="high">
+  <link rel="stylesheet" href="assets/styles.css?v=20261201r">
+  <script src="assets/site.js?v=20261201g" defer></script>
+  <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
+  <link rel="canonical" href="https://www.pcbmold.com/china-vs-local-manufacturing.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.pcbmold.com/#organization",
+   "name": "Shenzhen Xinjiahong Technology Co., Ltd.",
+   "alternateName": "PCBMold",
+   "url": "https://www.pcbmold.com/",
+   "telephone": "+86-139-2749-8231",
+   "email": "sales@pcbmold.com",
+   "logo": "https://www.pcbmold.com/assets/images/logo-512.png",
+   "sameAs": [
+    "https://wa.me/8613927498231"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict",
+    "addressLocality": "Shenzhen",
+    "addressRegion": "Guangdong",
+    "addressCountry": "CN"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.pcbmold.com/#website",
+   "url": "https://www.pcbmold.com/",
+   "name": "PCBMold",
+   "publisher": {
+    "@id": "https://www.pcbmold.com/#organization"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "@id": "https://www.pcbmold.com/china-vs-local-manufacturing.html#article",
+   "headline": "China vs Local Manufacturing: Which Fits Your Build",
+   "description": "A practical comparison of local and China-based manufacturing for custom PCBs, enclosures and assembly: tooling, freight, communication, IP and volume.",
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "inLanguage": "en",
+   "image": "https://www.pcbmold.com/assets/images/compare-china-local.png",
+   "author": {
+    "@type": "Organization",
+    "name": "PCBMold",
+    "url": "https://www.pcbmold.com/"
+   },
+   "publisher": {
+    "@id": "https://www.pcbmold.com/#organization"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.pcbmold.com/china-vs-local-manufacturing.html"
+   },
+   "articleSection": "Engineering guides",
+   "keywords": [
+    "China vs local manufacturing",
+    "PCB assembly China",
+    "offshore manufacturing",
+    "local supplier comparison"
+   ]
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://www.pcbmold.com/china-vs-local-manufacturing.html#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://www.pcbmold.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Engineering Guides",
+   "item": "https://www.pcbmold.com/engineering-guides.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "China vs Local Manufacturing: Which Fits Your Build",
+   "item": "https://www.pcbmold.com/china-vs-local-manufacturing.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/china-vs-local-manufacturing.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is China always cheaper?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. At low volume, setup, freight and communication can make a local supplier cheaper or faster. China usually becomes more competitive as volume and tooling amortise, but the landed cost has to be compared, not the unit price alone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is local manufacturing lower risk?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not automatically. A local supplier may broker the board or the tool. Risk depends on who actually makes each step, who owns the files and how changes are controlled, not only on distance."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can we prototype locally and produce in China?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, and it is common. Keep one owner for the board-to-housing interface and make sure the production tool is built from the approved revision, not from an earlier prototype."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What should be in the comparison?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Landed cost, response time, tooling ownership, process depth, IP control, minimum sensible quantity and the cost of a delay. A single unit price hides most of these."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does country of origin affect the decision?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It can, for customs, government or customer requirements. State the rule at the start; it may decide the process before the price is discussed."
+   }
+  }
+ ]
+}
+</script>
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PCBMold">
+  <meta property="og:title" content="China vs Local Manufacturing: Which Fits Your Build | PCBMold">
+  <meta property="og:description" content="A practical comparison of local and China-based manufacturing for custom PCBs, enclosures and assembly: tooling, freight, communication, IP and volume.">
+  <meta property="og:url" content="https://www.pcbmold.com/china-vs-local-manufacturing.html">
+  <meta property="og:image" content="https://www.pcbmold.com/assets/images/compare-china-local.png">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="China vs Local Manufacturing: Which Fits Your Build - PCBMold">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="China vs Local Manufacturing: Which Fits Your Build | PCBMold">
+  <meta name="twitter:description" content="A practical comparison of local and China-based manufacturing for custom PCBs, enclosures and assembly: tooling, freight, communication, IP and volume.">
+  <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/compare-china-local.png">
+  <meta name="twitter:image:alt" content="China vs Local Manufacturing: Which Fits Your Build - PCBMold">
+  <link rel="alternate" type="text/markdown" href="md/china-vs-local-manufacturing.md">
+</head><body class="public-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+      <header class="site-header"><div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a>      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html#capabilities" >Capabilities</a>
+                  <a href="project-cases.html" >Project Cases</a>
+        <a href="index.html#oem-odm" >OEM / ODM</a>
+        <a href="news.html" >News</a>
+                  <a href="engineering-guides.html" >Engineering Guides</a>
+                <a class="button nav-quote" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">→</span></a>      </nav>
+    </div></header>
+    <main id="main" tabindex="-1"><article class="container article-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="engineering-guides.html">Engineering Guides</a><span aria-hidden="true">/</span><span aria-current="page">China vs Local Manufacturing</span></nav>
+  <header class="article-header">
+    <p class="series-label">Comparison guide &middot; Sourcing</p>
+    <h1>China vs Local Manufacturing: Which Fits Your Build</h1>
+    <p>The useful comparison is not country against country. It is total cost, response time, process depth and the risk you are prepared to carry.</p>
+    <p class="article-meta">Last updated: December 4, 2026 &middot; PCBMold</p>
+  </header>
+  <figure class="article-media guide-media"><img src="assets/images/compare-china-local.png" alt="Local supplier and China partner compared on freight, tooling, visits and volume" width="800" height="500" fetchpriority="high"><figcaption>The comparison starts with the chain: who fabricates, who tools and who ships.</figcaption></figure>
+  <div class="article-body">
+    <div class="key-takeaways"><h2>Key takeaways</h2><ul><li>Local wins on response time, visits and small-batch convenience; China wins on process depth, tooling ecosystem and volume cost.</li><li>Freight, duty, travel, inventory and communication belong in the comparison, not only the unit price.</li><li>A hybrid model is common: prototype near home, production where the tooling and volume make sense.</li><li>The right answer depends on quantity, tooling, IP sensitivity, target date and how much sourcing work you can absorb.</li></ul></div>
+<h2>The comparison is not country vs country</h2>
+<p>“Local” and “China” are not two suppliers with the same scope. They are two supply-chain configurations. A local shop may broker boards from Asia and assemble them locally; a China partner may source components globally and ship a finished unit. The label on the invoice does not tell you where each step happens.</p>
+<p>Compare the actual chain: who fabricates the board, who buys the parts, who cuts the tool, who assembles and who tests. Then compare the total cost and the response time of that chain.</p>
+
+<h2>The dimensions that matter</h2>
+<div class="table-scroll"><table class="data-table">
+  <thead><tr><th>Dimension</th><th>Local supplier</th><th>China partner</th><th>What to check</th></tr></thead>
+  <tbody>
+    <tr><td>Response and visits</td><td>Same time zone, easier to visit</td><td>Remote, usually email and video</td><td>Who answers, in which language, and how fast</td></tr>
+    <tr><td>Tooling</td><td>Fewer tooling shops; may broker</td><td>Deep tooling ecosystem</td><td>Who owns the tool and where it is cut</td></tr>
+    <tr><td>Volume cost</td><td>Higher labour and setup at volume</td><td>Lower unit cost at volume</td><td>Total landed cost, not unit price</td></tr>
+    <tr><td>Freight and duty</td><td>Short or domestic</td><td>Freight, duty and customs</td><td>Incoterm, duty, insurance, transit time</td></tr>
+    <tr><td>IP and control</td><td>Closer oversight</td><td>Needs clear agreements and access control</td><td>NDA, file access, audit, revision control</td></tr>
+    <tr><td>Small batches</td><td>Easier to start</td><td>Setup and freight can dominate</td><td>Minimum sensible build, not just MOQ</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Where a local supplier wins</h2>
+<p>Local is strong when the project is still moving. A same-day sample, a visit to the shop floor or a quick meeting about a connector can be worth more than a lower unit price. It is also easier to keep a small repair or a short pilot run close to the team that designed it.</p>
+<ul>
+  <li>Prototype iterations where the design changes weekly.</li>
+  <li>Low-volume, high-mix builds with little freight to absorb.</li>
+  <li>Products that need frequent physical review or customer visits.</li>
+  <li>Situations where the team cannot manage an overseas supplier.</li>
+</ul>
+<p>Local does not automatically mean lower risk. If the local shop brokers the board or the tool, you still need to know who actually makes it and who owns the files.</p>
+
+<h2>Where a China partner wins</h2>
+<p>China is strong when the design is stable and the volume justifies the setup. The ecosystem covers fabrication, tooling, molding, assembly and testing in a short radius, which makes it easier to solve an interface problem between the board and the housing. At volume, the unit cost advantage is usually real, but it has to survive freight and duty.</p>
+<ul>
+  <li>Production quantities where tooling and setup can be amortised.</li>
+  <li>Projects that need board, housing and assembly under one roof.</li>
+  <li>Parts and processes that are easier to source in the region.</li>
+  <li>Teams that can work asynchronously and review files remotely.</li>
+</ul>
+
+<h2>The costs that are easy to miss</h2>
+<p>A unit price comparison is incomplete without the costs around it. Freight and duty are the obvious ones; the less obvious ones are inventory, travel, communication and rework.</p>
+<ul>
+  <li><strong>Freight:</strong> air versus sea, consolidation, insurance, packaging and the cost of a delay.</li>
+  <li><strong>Duty and tax:</strong> the classification, the Incoterm and who is the importer of record.</li>
+  <li><strong>Inventory:</strong> the cash tied up in a larger order and the space to store it.</li>
+  <li><strong>Travel:</strong> a factory visit, a T1 review or a supplier audit.</li>
+  <li><strong>Communication:</strong> the time-zone gap and the cost of a misunderstood change.</li>
+  <li><strong>Rework:</strong> the cost of a defect discovered after the unit has crossed a border.</li>
+</ul>
+
+<h2>The hybrid model</h2>
+<p>Many projects do not choose one side for every step. A common pattern is to prototype the housing close to the design team, then cut the production tool and mold where the volume justifies it. Another is to fabricate the board in Asia and assemble or configure the unit locally.</p>
+<p>A hybrid model adds handoffs, so it needs a clear owner for the interface: who checks the board against the housing, who approves a substitute, and who signs the first article. The <a href="design-enclosure-for-existing-pcb.html">enclosure fit guide</a> covers the interface review; the <a href="pcb-enclosure-cost-guide.html">cost guide</a> shows where the handoffs appear in the quote.</p>
+
+<h2>How to decide</h2>
+<ol class="build-steps">
+  <li><span class="build-step-num">01</span><div><h3>Fix the scope first</h3><p>Decide whether you are buying a board, a housing, an assembly or the whole unit. The country decision follows the scope.</p></div></li>
+  <li><span class="build-step-num">02</span><div><h3>Compare landed cost</h3><p>Add freight, duty, insurance, inventory and the cost of a delay to the unit price.</p></div></li>
+  <li><span class="build-step-num">03</span><div><h3>Check the real chain</h3><p>Ask who fabricates, who tools, who assembles and who tests. A broker adds a layer you cannot see.</p></div></li>
+  <li><span class="build-step-num">04</span><div><h3>Test the response</h3><p>Send a small question before the order. The answer tells you more than the website.</p></div></li>
+  <li><span class="build-step-num">05</span><div><h3>Plan the handoff</h3><p>Name the revision owner and the approval path for substitutes, first articles and changes.</p></div></li>
+</ol>
+
+<h2>What to send for a comparable quote</h2>
+<ul>
+  <li>Files, revision and quantity, plus the target date.</li>
+  <li>Which parts are consigned and which are sourced.</li>
+  <li>Test, packing, labeling and compliance requirements.</li>
+  <li>The destination and the Incoterm you expect.</li>
+  <li>Any hard constraint: a local visit, a country-of-origin rule or a customer mandate.</li>
+</ul>
+  </div>
+  <aside class="article-cta">
+    <h2>Comparing a local and a China quote?</h2>
+    <p>Send both scopes. We will separate the unit price from freight, tooling and the handoffs that decide the real cost.</p>
+    <div class="actions"><a class="button" href="request-a-quote.html">Request a Quote <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="engineering-guides.html">All engineering guides <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+  </aside>
+</article>
+<section class="container section faq-section">
+  <div><h2>China vs local questions</h2><p>The questions that decide more than the unit price.</p></div>
+  <div class="faq-list"><details><summary>Is China always cheaper?</summary><p>No. At low volume, setup, freight and communication can make a local supplier cheaper or faster. China usually becomes more competitive as volume and tooling amortise, but the landed cost has to be compared, not the unit price alone.</p></details><details><summary>Is local manufacturing lower risk?</summary><p>Not automatically. A local supplier may broker the board or the tool. Risk depends on who actually makes each step, who owns the files and how changes are controlled, not only on distance.</p></details><details><summary>Can we prototype locally and produce in China?</summary><p>Yes, and it is common. Keep one owner for the board-to-housing interface and make sure the production tool is built from the approved revision, not from an earlier prototype.</p></details><details><summary>What should be in the comparison?</summary><p>Landed cost, response time, tooling ownership, process depth, IP control, minimum sensible quantity and the cost of a delay. A single unit price hides most of these.</p></details><details><summary>Does country of origin affect the decision?</summary><p>It can, for customs, government or customer requirements. State the rule at the start; it may decide the process before the price is discussed.</p></details></div>
+</section>
+<section class="container section series-callout">
+  <div><p class="series-label">Read next</p><h2>Two more sourcing decisions</h2><p>The sourcing model and the schedule are part of the same comparison.</p></div>
+  <div class="series-callout-links"><a href="turnkey-vs-consigned-assembly.html"><span>Guide</span><strong>Turnkey vs consigned assembly</strong><span class="arrow" aria-hidden="true">&rarr;</span></a><a href="lead-time-moq-guide.html"><span>Guide</span><strong>Lead time and MOQ without the guesswork</strong><span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+</section>
+<section class="container section related-links">
+  <h2>Related capabilities</h2>
+  <div><a class="text-link" href="pcb-assembly.html">PCB fabrication &amp; assembly <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="custom-electronics-enclosures.html">Custom electronics enclosures <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="text-link" href="quality.html">Quality and inspection <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+</section></main>
+      <footer class="site-footer"><div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="index.html" aria-label="PCBMold home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>PCB<span class="brand-mold">Mold</span></span></a><p>Custom circuit boards, enclosures and finished electronics assemblies.</p>
+<p class="footer-links"><a href="about.html">About</a><a href="quality.html">Quality</a><a href="contact.html">Contact</a></p><p class="footer-contact">Shenzhen Xinjiahong Technology Co., Ltd.<br>深圳市歆佳鸿科技有限公司<br>No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China<br>深圳市龙岗区坂田街道坂田社区天安路38号<br><a href="tel:+8613927498231">+86 139 2749 8231</a><br><a href="mailto:sales@pcbmold.com">sales@pcbmold.com</a></p></div>
+        <div><p class="footer-heading">Capabilities</p>
+          <a href="pcb-assembly.html">PCB &amp; PCBA</a><a href="custom-electronics-enclosures.html">Custom Enclosures</a><a href="box-build-assembly.html">Box Build Assembly</a><a href="index.html#oem-odm">OEM / ODM</a>        </div>
+        <div><p class="footer-heading">Projects</p>
+          <a href="news.html">News</a>
+          <a href="project-cases.html">Project Cases</a><a href="usb-fingerprint-reader.html">USB Fingerprint Reader</a><a href="engineering-guides.html">Engineering Guides</a>          <a href="request-a-quote.html">Request a Quote</a>
+                  </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 PCBMold</span></div>
+    </div></footer>
+  <a class="whatsapp-pill" href="https://wa.me/8613927498231" target="_blank" rel="noopener" aria-label="Chat with PCBMold on WhatsApp">WhatsApp</a>
+</body>
+</html>

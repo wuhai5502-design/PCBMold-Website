@@ -115,6 +115,40 @@ The file, fabrication, assembly and tooling terms a project uses, defined in one
 
 [Read guide →](https://www.pcbmold.com/pcb-manufacturing-glossary.html)
 
+## Comparisons
+
+Two options, side by side, with the trade-off that decides between them.
+
+[![Local supplier and China partner compared on freight, tooling and volume](https://www.pcbmold.com/assets/images/compare-china-local.png)](https://www.pcbmold.com/china-vs-local-manufacturing.html)
+
+Comparison
+
+## China vs Local Manufacturing
+
+Landed cost, response time, tooling and the real supply chain behind the quote.
+
+[Read comparison →](https://www.pcbmold.com/china-vs-local-manufacturing.html)
+
+[![Turnkey and consigned assembly flows showing who buys the parts](https://www.pcbmold.com/assets/images/compare-turnkey-consigned.png)](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+
+Comparison
+
+## Turnkey vs Consigned Assembly
+
+Who buys the parts, who carries the shortage and who approves a substitute.
+
+[Read comparison →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+
+[![PCB cross-section with an SMT part and a through-hole part](https://www.pcbmold.com/assets/images/compare-smt-tht.png)](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+
+Comparison
+
+## SMT vs Through-Hole Assembly
+
+Density, strength, thermal path and the cost of running two processes on one board.
+
+[Read comparison →](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+
 ## Start with the handoff you are at
 
 If you already have a board, start with the enclosure fit check. If the housing design is open, decide the process before the geometry is frozen. If the design is ready to build, check the file package before requesting a quote.

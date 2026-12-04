@@ -40,6 +40,12 @@ Three parts that follow one board from fabrication to assembly and the tool.
 - [Materials](https://www.pcbmold.com/pcb-enclosure-materials-guide.html): laminate, copper, finish, solder mask and enclosure plastics.
 - [Glossary](https://www.pcbmold.com/pcb-manufacturing-glossary.html): PCB, PCBA, enclosure and tooling terms.
 
+## Comparisons
+
+- [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html): landed cost, response time, tooling and supply-chain control.
+- [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html): who buys the parts, who carries the shortage and who approves a substitute.
+- [SMT vs through-hole](https://www.pcbmold.com/smt-vs-through-hole-assembly.html): density, mechanical and thermal requirements, and mixed assembly cost.
+
 ## Project examples
 
 - [Contact and contactless card reader](https://www.pcbmold.com/contact-card-reader.html): dual-interface reader with display, custom housing, assembly and test.
