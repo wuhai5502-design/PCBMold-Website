@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <link rel="preload" as="image" href="assets/images/guide-materials.png" fetchpriority="high">
-  <link rel="stylesheet" href="assets/styles.css?v=20261201u">
+  <link rel="stylesheet" href="assets/styles.css?v=20261201y">
   <script src="assets/site.js?v=20261201g" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
@@ -220,12 +220,12 @@
 
 <h2>Copper and surface finish</h2>
 <p>Copper weight affects current capacity and etch resolution. One ounce copper is the common starting point. Two ounces helps with current, thermal spreading and heavy connectors, but it makes fine traces and small gaps harder to etch. Agree the minimum trace, space and annular ring with the fabricator before layout.</p>
-<div class="table-scroll"><table class="data-table">
+<div class="table-scroll data-table-wrap"><table class="data-table">
   <thead><tr><th>Finish</th><th>Strength</th><th>Watch-out</th></tr></thead>
   <tbody>
-    <tr><td>Lead-free HASL</td><td>Economical, robust, easy to inspect</td><td>Less flat; coarse-pitch and through-hole are its comfort zone</td></tr>
-    <tr><td>ENIG</td><td>Flat pads for fine pitch and long storage</td><td>More process steps; cost and nickel/gold control matter</td></tr>
-    <tr><td>OSP</td><td>Low cost, simple process</td><td>Shorter shelf life, sensitive to handling and multiple reflows</td></tr>
+    <tr><td data-label="Finish">Lead-free HASL</td><td data-label="Strength">Economical, robust, easy to inspect</td><td data-label="Watch-out">Less flat; coarse-pitch and through-hole are its comfort zone</td></tr>
+    <tr><td data-label="Finish">ENIG</td><td data-label="Strength">Flat pads for fine pitch and long storage</td><td data-label="Watch-out">More process steps; cost and nickel/gold control matter</td></tr>
+    <tr><td data-label="Finish">OSP</td><td data-label="Strength">Low cost, simple process</td><td data-label="Watch-out">Shorter shelf life, sensitive to handling and multiple reflows</td></tr>
   </tbody>
 </table></div>
 <p>For fine-pitch parts and BGAs, pad flatness usually matters more than the finish name. State the finish on the fabrication drawing; do not leave it to a default.</p>
@@ -235,14 +235,14 @@
 
 <h2>Enclosure plastics</h2>
 <p>Plastic selection is a balance of impact, heat, UV, chemical resistance, appearance, moulding behaviour and cost. The family name is only the start; the grade and the additive package matter.</p>
-<div class="table-scroll"><table class="data-table">
+<div class="table-scroll data-table-wrap"><table class="data-table">
   <thead><tr><th>Material</th><th>Strengths</th><th>Watch-outs</th><th>Typical use</th></tr></thead>
   <tbody>
-    <tr><td>ABS</td><td>Good impact, easy to mould, economical, good surface</td><td>Moderate heat and UV; not the first choice for outdoor parts</td><td>Indoor enclosures, consumer devices, prototype-to-production</td></tr>
-    <tr><td>PC</td><td>High impact, better heat resistance, dimensional stability</td><td>Higher cost, more sensitive to moulding conditions, can stress-crack</td><td>Industrial controllers, devices with heat or impact risk</td></tr>
-    <tr><td>PC-ABS</td><td>Balance of PC strength and ABS processability</td><td>Property depends heavily on the blend; confirm the grade</td><td>Housings that need toughness without PC's full cost</td></tr>
-    <tr><td>PA66-GF</td><td>Stiffness, strength, heat resistance</td><td>Moisture absorption, anisotropic shrinkage, abrasive to tooling</td><td>Structural parts, brackets, industrial housings</td></tr>
-    <tr><td>TPE / TPU</td><td>Flexible, grippy, good for seals and overmoulds</td><td>Lower stiffness; bonding and overmoulding need a compatible substrate</td><td>Gaskets, strain relief, soft-touch areas</td></tr>
+    <tr><td data-label="Material">ABS</td><td data-label="Strengths">Good impact, easy to mould, economical, good surface</td><td data-label="Watch-outs">Moderate heat and UV; not the first choice for outdoor parts</td><td data-label="Typical use">Indoor enclosures, consumer devices, prototype-to-production</td></tr>
+    <tr><td data-label="Material">PC</td><td data-label="Strengths">High impact, better heat resistance, dimensional stability</td><td data-label="Watch-outs">Higher cost, more sensitive to moulding conditions, can stress-crack</td><td data-label="Typical use">Industrial controllers, devices with heat or impact risk</td></tr>
+    <tr><td data-label="Material">PC-ABS</td><td data-label="Strengths">Balance of PC strength and ABS processability</td><td data-label="Watch-outs">Property depends heavily on the blend; confirm the grade</td><td data-label="Typical use">Housings that need toughness without PC's full cost</td></tr>
+    <tr><td data-label="Material">PA66-GF</td><td data-label="Strengths">Stiffness, strength, heat resistance</td><td data-label="Watch-outs">Moisture absorption, anisotropic shrinkage, abrasive to tooling</td><td data-label="Typical use">Structural parts, brackets, industrial housings</td></tr>
+    <tr><td data-label="Material">TPE / TPU</td><td data-label="Strengths">Flexible, grippy, good for seals and overmoulds</td><td data-label="Watch-outs">Lower stiffness; bonding and overmoulding need a compatible substrate</td><td data-label="Typical use">Gaskets, strain relief, soft-touch areas</td></tr>
   </tbody>
 </table></div>
 <p>For an outdoor product, UV stabilisation and colour fastness matter as much as impact strength. For a device that is cleaned with solvents, check chemical compatibility before choosing a texture or a painted finish. For a part with a thin wall or a long flow path, the material's flow behaviour can decide whether the tool fills.</p>

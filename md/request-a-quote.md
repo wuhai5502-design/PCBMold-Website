@@ -45,7 +45,7 @@ Typical for a standard project; tooling, testing and quantity can change the sch
 
 ## Prefer email or chat?
 
-Email [sales@pcbmold.com](mailto:sales@pcbmold.com) or use the WhatsApp button at the bottom right. Both reach the same project team.
+Email [sales@pcbmold.com](mailto:sales@pcbmold.com) or [chat on WhatsApp](https://wa.me/8613927498231). Both reach the same project team.
 
 ## Quote questions
 

@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <link rel="preload" as="image" href="assets/images/compare-smt-tht.png" fetchpriority="high">
-  <link rel="stylesheet" href="assets/styles.css?v=20261201u">
+  <link rel="stylesheet" href="assets/styles.css?v=20261201y">
   <script src="assets/site.js?v=20261201g" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
@@ -203,15 +203,15 @@
 <p>The useful question is not “SMT or THT?” but “which process does this part need?”. A fine-pitch sensor and a locking connector can live on the same board and should.</p>
 
 <h2>Side by side</h2>
-<div class="table-scroll"><table class="data-table">
+<div class="table-scroll data-table-wrap"><table class="data-table">
   <thead><tr><th>Dimension</th><th>SMT</th><th>Through-hole</th></tr></thead>
   <tbody>
-    <tr><td>Density</td><td>High; small packages and fine pitch</td><td>Lower; the hole and lead take space</td></tr>
-    <tr><td>Mechanical strength</td><td>Good for light parts; large parts may need adhesive or extra support</td><td>Strong for connectors, transformers and parts under load</td></tr>
-    <tr><td>Thermal path</td><td>Good with thermal pads and vias</td><td>Good for high-power leads and heat-generating parts</td></tr>
-    <tr><td>Assembly</td><td>Stencil, paste, placement, reflow</td><td>Insertion plus wave, selective or hand soldering</td></tr>
-    <tr><td>Rework</td><td>Hot air or infrared; fine pitch needs skill</td><td>Desoldering and reflow; often easier for large leads</td></tr>
-    <tr><td>Inspection</td><td>AOI, X-ray for hidden joints</td><td>Visual and X-ray for barrel fill</td></tr>
+    <tr><td data-label="Dimension">Density</td><td data-label="SMT">High; small packages and fine pitch</td><td data-label="Through-hole">Lower; the hole and lead take space</td></tr>
+    <tr><td data-label="Dimension">Mechanical strength</td><td data-label="SMT">Good for light parts; large parts may need adhesive or extra support</td><td data-label="Through-hole">Strong for connectors, transformers and parts under load</td></tr>
+    <tr><td data-label="Dimension">Thermal path</td><td data-label="SMT">Good with thermal pads and vias</td><td data-label="Through-hole">Good for high-power leads and heat-generating parts</td></tr>
+    <tr><td data-label="Dimension">Assembly</td><td data-label="SMT">Stencil, paste, placement, reflow</td><td data-label="Through-hole">Insertion plus wave, selective or hand soldering</td></tr>
+    <tr><td data-label="Dimension">Rework</td><td data-label="SMT">Hot air or infrared; fine pitch needs skill</td><td data-label="Through-hole">Desoldering and reflow; often easier for large leads</td></tr>
+    <tr><td data-label="Dimension">Inspection</td><td data-label="SMT">AOI, X-ray for hidden joints</td><td data-label="Through-hole">Visual and X-ray for barrel fill</td></tr>
   </tbody>
 </table></div>
 
