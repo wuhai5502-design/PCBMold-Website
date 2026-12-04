@@ -587,3 +587,14 @@ input[readonly] { background: var(--paper); }
   .news-desc { font-size: .88rem; }
   .news-arrow { width: 32px; height: 32px; font-size: .95rem; }
 }
+
+
+/* Center article pages on a readable measure */
+.article-page { max-width: 980px; }
+.article-page .article-header,
+.article-page .article-media,
+.article-page .article-body,
+.article-page .article-cta { max-width: 100%; }
+.article-page ~ .faq-section,
+.article-page ~ .series-callout,
+.article-page ~ .related-links { max-width: 980px; margin-inline: auto; }
