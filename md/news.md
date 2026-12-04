@@ -9,45 +9,15 @@ updated: 2026-12-02
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
-[![Cost, timing, materials and glossary guides](https://www.pcbmold.com/assets/images/guide-cost.png)](https://www.pcbmold.com/news-decision-guides.html)
+[![Four decision guides covering cost, timing, materials and terms](https://www.pcbmold.com/assets/images/guide-cost.png) 2026-12-04 New Decision Guides: Cost, Timing, Materials and Terms Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses. →](https://www.pcbmold.com/news-decision-guides.html)
 
-## New Decision Guides: Cost, Timing, Materials and Terms
+[![15 days from custom design to prototype and 30 days from mold start to shipment](https://www.pcbmold.com/assets/images/guide-lead-time.png) 2026-12-04 What Happens After You Send a Quote Request A confirmation on the page, a reply within 24 hours, and the two dates that matter. →](https://www.pcbmold.com/news-quote-process.html)
 
-Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses.
+[![Contact and contactless card reader with display, card slot and USB-C port](https://www.pcbmold.com/assets/images/contact-card-reader-480.webp) 2026-12-02 A Dual-Interface Card Reader, From PCB to Finished Unit Contact and contactless reading in one housing, built as one project from board to test. →](https://www.pcbmold.com/news-dual-interface-reader.html)
 
-[Read news →](https://www.pcbmold.com/news-decision-guides.html)
+[![PCB stack-up with copper and dielectric layers](https://www.pcbmold.com/assets/images/pcb-stackup-card.png) 2026-12-02 New Manufacturing Series: PCB, PCBA and Tooling Three guides follow one board from fabrication to assembly and into the tooling decision. →](https://www.pcbmold.com/news-manufacturing-series.html)
 
-[![Quote confirmation and the two lead-time clocks](https://www.pcbmold.com/assets/images/guide-lead-time.png)](https://www.pcbmold.com/news-quote-process.html)
-
-## What Happens After You Send a Quote Request
-
-A confirmation on the page, a reply within 24 hours, and the two dates that matter.
-
-[Read news →](https://www.pcbmold.com/news-quote-process.html)
-
-[![Contact and contactless card reader with display, card slot and USB-C port](https://www.pcbmold.com/assets/images/contact-card-reader-800.webp)](https://www.pcbmold.com/news-dual-interface-reader.html)
-
-## A Dual-Interface Card Reader, From PCB to Finished Unit
-
-Contact and contactless reading in one housing, built as one project from board to test.
-
-[Read news →](https://www.pcbmold.com/news-dual-interface-reader.html)
-
-[![PCB stack-up with copper and dielectric layers](https://www.pcbmold.com/assets/images/pcb-stackup-card.png)](https://www.pcbmold.com/news-manufacturing-series.html)
-
-## New Manufacturing Series: PCB, PCBA and Tooling
-
-Three guides follow one board from fabrication to assembly and into the tooling decision.
-
-[Read news →](https://www.pcbmold.com/news-manufacturing-series.html)
-
-[![Controller assembly with a lid, populated PCB, gasket and housing base](https://www.pcbmold.com/assets/images/exploded-controller-800.webp)](https://www.pcbmold.com/news-full-process-solution.html)
-
-## From Idea to Finished Unit: PCBMold Delivers Full-Process OEM and ODM Manufacturing
-
-How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow.
-
-[Read news →](https://www.pcbmold.com/news-full-process-solution.html)
+[![Controller assembly with a lid, populated PCB, gasket and housing](https://www.pcbmold.com/assets/images/exploded-controller-480.webp) 2026-11-30 From Idea to Finished Unit: PCBMold Delivers Full-Process OEM and ODM Manufacturing How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow. →](https://www.pcbmold.com/news-full-process-solution.html)
 
 ## Between the updates
 

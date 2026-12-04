@@ -115,6 +115,12 @@ A compact USB capture unit with a custom housing, sensor window and populated PC
 
 Four guides for the questions before a quote: cost, lead time and MOQ, materials, and the terms a project uses.
 
+Compare
+
+### Compare before you commit.
+
+Two sourcing models or two assembly processes? Start with the trade-off, not the unit price.
+
 ### From files to the finished build
 
 Review the circuit board and housing together before committing to tooling and production.
@@ -812,7 +818,7 @@ A: X-ray is the usual method for solder joints under the package, supported by A
 **Q: How are BGAs inspected?**
 X-ray is the usual method for solder joints under the package, supported by AOI for placement and visible joints. Agree whether the check is 100% or sampled before the build starts.
 
-### Related capabilities
+### Related capabilities and comparisons
 
 ## Injection Molding Tooling: What to Settle Before the Steel Is Cut
 Source: https://www.pcbmold.com/injection-molding-tooling-guide.html
@@ -1250,7 +1256,7 @@ A: Often yes, but the missing information becomes an assumption or a question. S
 **Q: Can you work from a partial file package?**
 Often yes, but the missing information becomes an assumption or a question. Send what you have and mark what is still in progress so the quote can state its basis.
 
-### Related engineering guides
+### Related guides and comparisons
 
 ## Project Cases
 Source: https://www.pcbmold.com/project-cases.html
@@ -1944,7 +1950,7 @@ Read next
 
 Schedule and material choice are not separate from cost. They are the same decision seen from another side.
 
-### Related capabilities
+### Related capabilities and comparisons
 
 ## Lead Time and MOQ Without the Guesswork
 Source: https://www.pcbmold.com/lead-time-moq-guide.html
@@ -2120,7 +2126,7 @@ Read next
 
 A date is easier to hold when the cost drivers and the materials are settled at the same time.
 
-### Related capabilities
+### Related capabilities and comparisons
 
 ## PCB and Enclosure Materials That Fit the Product
 Source: https://www.pcbmold.com/pcb-enclosure-materials-guide.html
@@ -2407,7 +2413,7 @@ Comparison guide · Sourcing
 
 The useful comparison is not country against country. It is total cost, response time, process depth and the risk you are prepared to carry.
 
-_Same files, different logistics. Compare total cost, not the unit price on its own._
+_The comparison starts with the chain: who fabricates, who tools and who ships._
 
 ### Key takeaways
 
@@ -2555,7 +2561,7 @@ Comparison guide · Sourcing
 
 The assembly process can be the same; the difference is who buys the components, who carries the shortage and who approves the substitute.
 
-_The sourcing model changes risk, lead time and who approves a substitute._
+_The BOM stays the same; the party carrying the purchase changes._
 
 ### Key takeaways
 
@@ -2696,7 +2702,7 @@ Comparison guide · Assembly
 
 The choice is usually made per part, not per board. Density, current, mechanical load and rework decide which process fits.
 
-_Most boards use both. The choice is per part, not per board._
+_The process decision is per part; the board usually needs both._
 
 ### Key takeaways
 
