@@ -141,6 +141,18 @@ Four guides for the questions before a quote: cost, lead time and MOQ, materials
 
 [Read news →](https://www.pcbmold.com/news-decision-guides.html)
 
+Compare
+
+## Compare before you commit.
+
+Two sourcing models or two assembly processes? Start with the trade-off, not the unit price.
+
+- **Comparison** — [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html)
+
+- **Comparison** — [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+
+- **Comparison** — [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+
 ## From files to the finished build
 
 Review the circuit board and housing together before committing to tooling and production.
