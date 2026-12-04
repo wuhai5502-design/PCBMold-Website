@@ -9,6 +9,22 @@ updated: 2026-12-02
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
+[![Cost, timing, materials and glossary guides](https://www.pcbmold.com/assets/images/guide-cost.png)](https://www.pcbmold.com/news-decision-guides.html)
+
+## New Decision Guides: Cost, Timing, Materials and Terms
+
+Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses.
+
+[Read news →](https://www.pcbmold.com/news-decision-guides.html)
+
+[![Quote confirmation and the two lead-time clocks](https://www.pcbmold.com/assets/images/guide-lead-time.png)](https://www.pcbmold.com/news-quote-process.html)
+
+## What Happens After You Send a Quote Request
+
+A confirmation on the page, a reply within 24 hours, and the two dates that matter.
+
+[Read news →](https://www.pcbmold.com/news-quote-process.html)
+
 [![Contact and contactless card reader with display, card slot and USB-C port](https://www.pcbmold.com/assets/images/contact-card-reader-800.webp)](https://www.pcbmold.com/news-dual-interface-reader.html)
 
 ## A Dual-Interface Card Reader, From PCB to Finished Unit

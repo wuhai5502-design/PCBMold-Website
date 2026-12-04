@@ -111,9 +111,9 @@ A dual-interface reader with display, contact slot and contactless area, built a
 
 A compact USB capture unit with a custom housing, sensor window and populated PCB.
 
-#### New Manufacturing Series: PCB, PCBA and Tooling
+#### New Decision Guides: Cost, Timing, Materials and Terms
 
-Three guides follow one board from fabrication to assembly and the tooling decision.
+Four guides for the questions before a quote: cost, lead time and MOQ, materials, and the terms a project uses.
 
 ### From files to the finished build
 
@@ -1423,6 +1423,14 @@ Source: https://www.pcbmold.com/news.html
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
+### New Decision Guides: Cost, Timing, Materials and Terms
+
+Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses.
+
+### What Happens After You Send a Quote Request
+
+A confirmation on the page, a reply within 24 hours, and the two dates that matter.
+
 ### A Dual-Interface Card Reader, From PCB to Finished Unit
 
 Contact and contactless reading in one housing, built as one project from board to test.
@@ -2272,6 +2280,103 @@ Read next
 The manufacturing series follows one board from fabrication to assembly and the tool.
 
 ### Related capabilities
+
+## New Decision Guides: Cost, Timing, Materials and Terms
+Source: https://www.pcbmold.com/news-decision-guides.html
+
+News
+
+Four guides for the questions that arrive before a quote: what it costs, how long it takes, what it is made of, and what the words mean.
+
+_The new guides sit together on the engineering guides page, under Cost, timing and materials._
+
+We have published four decision guides for the questions that come before a quote. They are written for buyers and engineers who need to make a choice, not read a catalogue: what drives cost, how the schedule is set, how to choose a material, and what the terms in a file package or a tooling review actually mean.
+
+### Why these four
+
+The existing manufacturing series follows a board from fabrication to assembly and into the tool. These guides sit one level earlier. They answer the questions that decide whether a project is ready to quote: the budget, the date, the material and the vocabulary.
+
+Each guide is standalone. Read the one that matches the decision in front of you, or use the glossary when a drawing, a BOM or a tooling email uses a term that is not clear.
+
+### Cost: the five pools
+
+What Actually Drives PCB and Enclosure Cost breaks a quote into PCB fabrication, components, tooling, assembly and test, and packing and freight. It explains NRE, why a unit price falls with quantity, and why a lower quote is not automatically a better one.
+
+It does not publish a price list. A custom project is quoted from its files, quantity and test scope; the guide shows which decisions move the number.
+
+### Timing: the two clocks
+
+Lead Time and MOQ Without the Guesswork separates custom design to prototype sample (about 15 days) from mold start to shipment (about 30 days). It also explains what MOQ is made of: panel size, component reels, tool cavitation, setup and material minimums.
+
+Both timings are typical for a standard project. Tooling complexity, testing and quantity can change the schedule, so the quote confirms the dates for the actual scope.
+
+### Materials: choose for the environment
+
+PCB and Enclosure Materials That Fit the Product covers FR-4 and higher-Tg laminates, copper weight, HASL, ENIG and OSP, solder mask, and the common enclosure plastics: ABS, PC, PC-ABS, PA66-GF and TPE.
+
+The point is not to name a favourite material. It is to match the material to temperature, humidity, UV, impact, ingress and the assembly process, and to specify the grade rather than the family name.
+
+### Glossary: one vocabulary
+
+PCB, PCBA and Injection Molding Glossary defines the file, fabrication, assembly, tooling and commercial terms a project uses, from Gerber and BOM to T1, MOQ and NRE.
+
+A shared vocabulary shortens the review. The same word should mean the same thing to design, fabrication, tooling and assembly.
+
+### Where to find them
+
+The four guides are collected under Cost, timing and materials on the engineering guides page. They are also linked from the PCB and PCBA service page, the enclosure service page and the quote form.
+
+If you want the process view instead, the manufacturing series announcement explains the three fabrication, assembly and tooling guides.
+
+### Have a decision to make?
+
+### Related news
+
+## What Happens After You Send a Quote Request
+Source: https://www.pcbmold.com/news-quote-process.html
+
+News
+
+A quote request should not leave you wondering whether it was received. Here is what the form now confirms, what we review, and when the two dates start.
+
+_The prototype and tooling clocks start at different points; the quote should say which one it is quoting._
+
+Most quote forms end with a generic thank-you page. We changed ours so the confirmation appears on the page, directly under the form: a clear “Thank you”, the statement that the inquiry was received, and the 24-hour reply commitment.
+
+The change is small, but it answers a real question. After a form is submitted, the buyer should not have to guess whether the message went through, whether files are needed, or when a reply will arrive.
+
+### Confirmation on the page
+
+After the form is submitted, the page replaces the fields with a confirmation panel. It confirms that the inquiry has been received and that the project summary is with the engineering team. If you need to add files, reply to the email from sales@pcbmold.com; the first form does not require an attachment.
+
+If JavaScript is unavailable, the form still posts normally and lands on a thank-you page with the same confirmation. The delivery path to the sales inbox is unchanged.
+
+### A reply within 24 hours
+
+The first reply is not always a price. It is a review: we read the summary, check the scope against the services you need, and ask for the missing drawing, part number or quantity if something is unclear. That is why the form asks for the project type, quantity, target date and a short summary.
+
+If the project needs an NDA before files are shared, say so in the summary or select the NDA option. The agreement can be put in place before the drawing package is exchanged.
+
+### The two dates
+
+Two clocks matter, and they start at different points. For a standard project:
+
+- About 15 days from custom design to prototype sample.
+- About 30 days from mold start to shipment.
+These are typical timings, not an unconditional promise. A tool with a slide, a long-lead component, an added test or a design change can move the date. The quote confirms the dates for your scope; the lead time and MOQ guide explains what can move them.
+
+### What to include for a faster quote
+
+- Product type and how it will be used.
+- PCB, enclosure or assembly scope, and whether parts are consigned or sourced.
+- Prototype and production quantity, plus the target date.
+- Gerber, BOM and placement files, or a note that they are still in progress.
+- Test, packing, labeling and compliance requirements.
+If the files are not ready, a description and a photo can still start the review. The cost guide shows which inputs change the number, and the quality page explains what we check before a build.
+
+### Ready to send the summary?
+
+### Related news
 
 ## Privacy and File Handling
 Source: https://www.pcbmold.com/privacy.html

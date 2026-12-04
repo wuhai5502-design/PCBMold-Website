@@ -133,13 +133,13 @@ A compact USB capture unit with a custom housing, sensor window and populated PC
 
 [View product →](https://www.pcbmold.com/usb-fingerprint-reader.html)
 
-[![PCB stack-up with copper and dielectric layers](https://www.pcbmold.com/assets/images/pcb-stackup-card.png)](https://www.pcbmold.com/news-manufacturing-series.html)
+[![Cost, lead time, materials and glossary guides](https://www.pcbmold.com/assets/images/guide-cost.png)](https://www.pcbmold.com/news-decision-guides.html)
 
-### New Manufacturing Series: PCB, PCBA and Tooling
+### New Decision Guides: Cost, Timing, Materials and Terms
 
-Three guides follow one board from fabrication to assembly and the tooling decision.
+Four guides for the questions before a quote: cost, lead time and MOQ, materials, and the terms a project uses.
 
-[Read news →](https://www.pcbmold.com/news-manufacturing-series.html)
+[Read news →](https://www.pcbmold.com/news-decision-guides.html)
 
 ## From files to the finished build
 

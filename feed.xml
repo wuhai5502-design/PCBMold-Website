@@ -6,7 +6,7 @@
     <link>https://www.pcbmold.com/</link>
     <description>Custom PCBs, enclosures, box build assembly and OEM / ODM manufacturing from PCBMold.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
     <item>
       <title>What Actually Drives PCB and Enclosure Cost</title>
       <link>https://www.pcbmold.com/pcb-enclosure-cost-guide.html</link>
@@ -42,6 +42,24 @@
       <dc:creator>PCBMold</dc:creator>
       <description>The file, fabrication, assembly and tooling terms a project uses, defined in one place.</description>
       <content:encoded><![CDATA[<p>The file, fabrication, assembly and tooling terms a project uses, defined in one place.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Decision Guides: Cost, Timing, Materials and Terms</title>
+      <link>https://www.pcbmold.com/news-decision-guides.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/news-decision-guides.html</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses.</description>
+      <content:encoded><![CDATA[<p>Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What Happens After You Send a Quote Request</title>
+      <link>https://www.pcbmold.com/news-quote-process.html</link>
+      <guid isPermaLink="true">https://www.pcbmold.com/news-quote-process.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>PCBMold</dc:creator>
+      <description>A confirmation on the page, a reply within 24 hours, and the two dates that matter.</description>
+      <content:encoded><![CDATA[<p>A confirmation on the page, a reply within 24 hours, and the two dates that matter.</p>]]></content:encoded>
     </item>
     <item>
       <title>A Dual-Interface Card Reader, From PCB to Finished Unit</title>
