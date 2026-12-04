@@ -1,53 +1,55 @@
 ---
-title: "PCB Fabrication & Assembly"
-description: "PCB fabrication, component sourcing and SMT assembly for prototypes, pilots and production, reviewed against the enclosure and the assembly plan."
+title: "PCB Design, Fabrication & Assembly"
+description: "PCB design and layout, bare-board fabrication, component sourcing and SMT assembly for prototypes, pilots and production."
 url: https://www.pcbmold.com/pcb-assembly.html
 updated: 2026-12-02
 ---
 
-# PCB Fabrication & Assembly
+# PCB Design, Fabrication & Assembly
 
-Build a bare board or a populated assembly, and review the board outline, connectors and mounting points before the enclosure goes into production.
+Take a schematic or a product requirement through layout, fabrication and SMT assembly, with the board outline and connectors reviewed against the enclosure.
 
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
 ![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)
 
-## Bare board or populated assembly
+## From schematic to populated board
 
-PCBMold builds bare boards and populated assemblies for prototypes, pilot builds and production. The board is reviewed against the connectors, mounting points and housing it has to fit, so fabrication and assembly decisions support the enclosure instead of arriving after it.
+PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.
 
-Send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting, and flag anything that would change the build.
+Start from a schematic or a product requirement; if the design already exists, send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting.
 
 **Typical timing:** about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
 
 ## Review points
 
-### PCB fabrication
+### PCB design and layout
 
-Review board dimensions, fabrication notes, copper stack-up, finish and the requirements in your production files.
+Schematic capture, stack-up, placement and routing, with a DFM review before the files are released.
 
-### Component sourcing and assembly
+### Fabrication and sourcing
 
-Review the BOM, placement files, substitutions and whether parts are supplied by you or included in the quote.
+Review board dimensions, fabrication notes, copper stack-up, finish, BOM and whether parts are sourced or consigned.
 
-### Prototype and pilot builds
+### SMT assembly and test
 
-Confirm the manufacturing revision, assembly fit and test scope before planning the production build.
+Stencil, paste, SMT and through-hole assembly, inspection and functional test to the agreed procedure.
 
 ## How a project runs
 
-Four stages, reviewed as one build.
+Five stages, reviewed as one build.
 
-1. **File and DFM review** — Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
-2. **Fabrication and sourcing** — Release the approved board and review part availability, alternates and the assembly plan.
-3. **Assembly** — Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
-4. **Inspection and test** — AOI and X-ray where needed, then functional test to the agreed procedure and packing.
+1. **Design and layout** — Schematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.
+2. **DFM and file review** — Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+3. **Fabrication and sourcing** — Release the approved board and review part availability, alternates and the assembly plan.
+4. **Assembly** — Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
+5. **Inspection and test** — AOI and X-ray where needed, then functional test to the agreed procedure and packing.
 
 ## Process and materials
 
 Confirmed against the files and the product stage before quoting.
 
+- Schematic, stack-up, placement and routing review
 - Rigid PCBs from single-sided to multilayer, reviewed against the files
 - FR-4 and higher-Tg laminates; ENIG, HASL or OSP finish as specified
 - SMT and through-hole assembly; turnkey or consigned parts
@@ -60,6 +62,7 @@ Send the files you have; we will confirm what is missing before the quote.
 
 [Send your project details →](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
+- Schematic or source files, if design support is needed
 - Gerber and drill files
 - BOM with manufacturer part numbers
 - Pick-and-place or centroid file
@@ -69,6 +72,10 @@ Send the files you have; we will confirm what is missing before the quote.
 ## Questions about this service
 
 Short answers before you send the files.
+
+### Can you design the PCB as well as build it?
+
+Yes. We can start from a schematic or a product requirement and work through stack-up, placement, routing and DFM before fabrication. If the design already exists, we review it against the enclosure and the assembly plan instead.
 
 ### Can you assemble a board with parts I supply?
 

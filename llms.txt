@@ -1,6 +1,6 @@
 # PCBMold
 
-> Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides OEM and ODM manufacturing for custom PCBs, electronics enclosures and box build assemblies, from prototype to production. The site is written in English and is based in Shenzhen, China.
+> Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides PCB design and layout, fabrication and SMT assembly, enclosure design and mold tooling, and box build assembly, from prototype to production. The site is written in English and is based in Shenzhen, China.
 > Last updated: 2026-12-04
 
 ## Start here
@@ -13,8 +13,8 @@
 
 ## Capabilities
 
-- [PCB fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): bare boards, component sourcing and SMT assembly, reviewed around the enclosure interface.
-- [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html): enclosure design, 3D printing, CNC machining and injection molding.
+- [PCB design, fabrication and assembly](https://www.pcbmold.com/pcb-assembly.html): schematic and layout, bare boards, component sourcing and SMT or through-hole assembly, reviewed around the enclosure interface.
+- [Enclosure design and tooling](https://www.pcbmold.com/custom-electronics-enclosures.html): housing design, prototype fit checks, 3D printing, CNC machining and injection mold tooling.
 - [Box build assembly](https://www.pcbmold.com/box-build-assembly.html): board, housing, wiring, controls, labeling and agreed tests in one assembly.
 - [OEM / ODM](https://www.pcbmold.com/#oem-odm): manufacturing to approved files or full development through production.
 

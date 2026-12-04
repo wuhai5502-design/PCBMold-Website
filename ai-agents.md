@@ -6,8 +6,8 @@
 
 PCBMold (Shenzhen Xinjiahong Technology Co., Ltd.) is an OEM / ODM manufacturer for:
 
-- PCB fabrication and PCB assembly (SMT, through-hole, component sourcing)
-- Custom electronics enclosures (design, 3D printing, CNC machining, injection molding and tooling)
+- PCB design and layout, PCB fabrication and PCB assembly (SMT, through-hole, component sourcing)
+- Enclosure design and tooling (housing design, 3D printing, CNC machining, injection molding and tooling)
 - Box build assembly (board, housing, wiring, controls, labeling, agreed tests)
 - Full product development from a new requirement through prototype and production
 
@@ -18,8 +18,8 @@ The site is a marketing and engineering site. It does not sell products online a
 | Page | URL |
 |---|---|
 | Home | https://www.pcbmold.com/ |
-| PCB fabrication and assembly | https://www.pcbmold.com/pcb-assembly.html |
-| Custom enclosures | https://www.pcbmold.com/custom-electronics-enclosures.html |
+| PCB design, fabrication and assembly | https://www.pcbmold.com/pcb-assembly.html |
+| Enclosure design and tooling | https://www.pcbmold.com/custom-electronics-enclosures.html |
 | Box build assembly | https://www.pcbmold.com/box-build-assembly.html |
 | Project cases | https://www.pcbmold.com/project-cases.html |
 | Engineering guides | https://www.pcbmold.com/engineering-guides.html |

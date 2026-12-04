@@ -1,27 +1,27 @@
 ---
-title: "Custom Electronics Enclosures"
-description: "Custom enclosure design and manufacturing around your PCB: fit review, 3D printing, CNC machining and injection molding tooling."
+title: "Enclosure Design & Tooling"
+description: "Enclosure design around your PCB, prototype fit checks, 3D printing, CNC machining and injection mold tooling for production."
 url: https://www.pcbmold.com/custom-electronics-enclosures.html
 updated: 2026-12-02
 ---
 
-# Custom Electronics Enclosures
+# Enclosure Design & Tooling
 
-Start with your PCB, housing model or physical sample. Work through connector openings, fasteners, materials and assembly access with the same project team.
+Start with your PCB or a housing concept. Work through design, fit, prototype and injection mold tooling with the same project team.
 
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=enclosure&mode=enclosure)
 
 ![Two halves of a molded electronics enclosure with standoffs and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)
 
-## A housing around the real board
+## From housing design to production tool
 
-The enclosure is designed around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
+We design the enclosure around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
 
-The same review decides the process: 3D printing or CNC for a fit check and low volume, injection molding when the design is stable and the volume can carry a tool.
+The same review chooses the process: 3D printing or CNC for a fit check and low volume, then injection mold tooling when the design is stable and the volume can carry it.
 
 **Typical timing:** about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
 
-## Review points
+## Design and tooling review points
 
 ### Design around your board
 
@@ -37,17 +37,19 @@ Review the tooling approach and quote pilot parts and production quantities afte
 
 ## How a project runs
 
-Four stages, reviewed as one build.
+Five stages, reviewed as one build.
 
-1. **Fit review** — Check the board model or measured photos, connector access and the assembly sequence.
-2. **Prototype** — Make a fit sample in the process that answers the current question: print, machine or a soft tool.
-3. **Tooling review** — Settle draft, wall thickness, gates, cooling and the T1 plan before the steel is cut.
-4. **Pilot and production** — Approve the first article, then run pilot and production parts with the agreed finish and checks.
+1. **Enclosure design** — Design around the board model or measured photos: wall thickness, draft, mounting, openings and assembly access.
+2. **Prototype and fit** — Make a fit sample in the process that answers the current question: print, machine or a soft tool.
+3. **Tooling review** — Settle gates, cooling, ejection, steel and the T1 plan before the tool is cut.
+4. **T1 and pilot** — Approve the first article, correct the tool if needed, then run the pilot parts.
+5. **Production** — Run production parts with the agreed finish, checks and packing.
 
 ## Process and materials
 
 Confirmed against the files and the product stage before quoting.
 
+- Enclosure design from a board model, measured photos or a housing concept
 - 3D printing for fit checks and low-volume housings
 - CNC machining for tight tolerances, metal parts and bridge builds
 - Injection molding and tooling for stable designs at volume

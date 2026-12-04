@@ -19,8 +19,8 @@ Most of our projects sit where the board and the housing meet. A connector that 
 
 ## What we do
 
-- **PCB fabrication and assembly:** bare boards, component sourcing and SMT or through-hole assembly.
-- **Custom enclosures:** housing design, 3D printing, CNC machining and injection molding tooling.
+- **PCB design, fabrication and assembly:** schematic and layout, bare boards, component sourcing and SMT or through-hole assembly.
+- **Enclosure design and tooling:** housing design, 3D printing, CNC machining and injection mold tooling.
 - **Box build assembly:** board, housing, wiring, controls, labeling and agreed tests in one unit.
 - **OEM / ODM:** manufacturing to released files, or development from a new product requirement.
 

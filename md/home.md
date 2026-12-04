@@ -1,11 +1,11 @@
 ---
-title: "Custom PCBs, Enclosures & Assembly."
-description: "PCBMold provides OEM and ODM manufacturing for custom PCBs, enclosures and box build assemblies, from prototype to production."
+title: "PCB Design, Tooling & Assembly."
+description: "PCBMold provides PCB design and layout, fabrication and SMT, enclosure design and mold tooling, and final assembly from prototype to production."
 url: https://www.pcbmold.com/
 updated: 2026-12-02
 ---
 
-# Custom PCBs, Enclosures & Assembly.
+# PCB Design, Tooling & Assembly.
 
 Get your circuit board and enclosure made to fit. Start with a prototype and carry the same design through tooling, assembly and production.
 
@@ -39,31 +39,31 @@ Describe how the device should work and where it will be used to scope the desig
 
 [Start here](https://www.pcbmold.com/request-a-quote.html?mode=new&service=full)
 
-## PCB, enclosure and assembly services
+## PCB design, tooling and assembly, in one project
 
-Request the services your project needs, from a bare board to an assembled unit.
+PCB design and layout, board fabrication and SMT, enclosure design and mold tooling, then final assembly — reviewed as one chain.
 
 [![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)](https://www.pcbmold.com/pcb-assembly.html)
 
-### PCB Fabrication & Assembly
+### PCB Design, Fabrication & SMT
 
-Bare boards, component sourcing and SMT assembly, planned around the interfaces your enclosure needs.
+Schematic and layout support, bare-board fabrication, component sourcing and SMT or through-hole assembly.
 
 [Explore service →](https://www.pcbmold.com/pcb-assembly.html)
 
 [![Two halves of a molded electronics enclosure with standoffs and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
-### Custom Electronics Enclosures
+### Enclosure Design & Tooling
 
-Design an enclosure around your PCB, then select 3D printing, CNC machining or injection molding for your stage.
+Housing design around the real board, prototype fit checks, 3D printing or CNC, and injection mold tooling.
 
 [Explore service →](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 [![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)](https://www.pcbmold.com/box-build-assembly.html)
 
-### Box Build Assembly
+### Assembly & Finished Unit
 
-Integrate the board, housing, wiring and controls into one assembly with a test plan agreed for your project.
+Board, housing, wiring, controls, labeling and agreed tests integrated into one finished unit.
 
 [Explore service →](https://www.pcbmold.com/box-build-assembly.html)
 

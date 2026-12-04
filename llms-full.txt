@@ -25,21 +25,21 @@ Send your PCB and housing files for a quote covering the parts, assembly and tes
 
 Describe how the device should work and where it will be used to scope the design and prototype.
 
-### PCB, enclosure and assembly services
+### PCB design, tooling and assembly, in one project
 
-Request the services your project needs, from a bare board to an assembled unit.
+PCB design and layout, board fabrication and SMT, enclosure design and mold tooling, then final assembly — reviewed as one chain.
 
-#### PCB Fabrication & Assembly
+#### PCB Design, Fabrication & SMT
 
-Bare boards, component sourcing and SMT assembly, planned around the interfaces your enclosure needs.
+Schematic and layout support, bare-board fabrication, component sourcing and SMT or through-hole assembly.
 
-#### Custom Electronics Enclosures
+#### Enclosure Design & Tooling
 
-Design an enclosure around your PCB, then select 3D printing, CNC machining or injection molding for your stage.
+Housing design around the real board, prototype fit checks, 3D printing or CNC, and injection mold tooling.
 
-#### Box Build Assembly
+#### Assembly & Finished Unit
 
-Integrate the board, housing, wiring and controls into one assembly with a test plan agreed for your project.
+Board, housing, wiring, controls, labeling and agreed tests integrated into one finished unit.
 
 How we work
 
@@ -178,53 +178,59 @@ Yes. Select the NDA option and submit your contact details and a brief project s
 ## PCB Fabrication and Assembly
 Source: https://www.pcbmold.com/pcb-assembly.html
 
-Build a bare board or a populated assembly, and review the board outline, connectors and mounting points before the enclosure goes into production.
+Take a schematic or a product requirement through layout, fabrication and SMT assembly, with the board outline and connectors reviewed against the enclosure.
 
-### Bare board or populated assembly
+### From schematic to populated board
 
-PCBMold builds bare boards and populated assemblies for prototypes, pilot builds and production. The board is reviewed against the connectors, mounting points and housing it has to fit, so fabrication and assembly decisions support the enclosure instead of arriving after it.
+PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.
 
-Send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting, and flag anything that would change the build.
+Start from a schematic or a product requirement; if the design already exists, send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting.
 
 Typical timing: about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
 
 ### Review points
 
-#### PCB fabrication
+#### PCB design and layout
 
-Review board dimensions, fabrication notes, copper stack-up, finish and the requirements in your production files.
+Schematic capture, stack-up, placement and routing, with a DFM review before the files are released.
 
-#### Component sourcing and assembly
+#### Fabrication and sourcing
 
-Review the BOM, placement files, substitutions and whether parts are supplied by you or included in the quote.
+Review board dimensions, fabrication notes, copper stack-up, finish, BOM and whether parts are sourced or consigned.
 
-#### Prototype and pilot builds
+#### SMT assembly and test
 
-Confirm the manufacturing revision, assembly fit and test scope before planning the production build.
+Stencil, paste, SMT and through-hole assembly, inspection and functional test to the agreed procedure.
 
 ### How a project runs
 
-Four stages, reviewed as one build.
+Five stages, reviewed as one build.
 
-1. 01File and DFM reviewCheck the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+1. 01Design and layoutSchematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.
 
-#### File and DFM review
+#### Design and layout
+
+Schematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.
+
+1. 02DFM and file reviewCheck the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+
+#### DFM and file review
 
 Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
 
-1. 02Fabrication and sourcingRelease the approved board and review part availability, alternates and the assembly plan.
+1. 03Fabrication and sourcingRelease the approved board and review part availability, alternates and the assembly plan.
 
 #### Fabrication and sourcing
 
 Release the approved board and review part availability, alternates and the assembly plan.
 
-1. 03AssemblyStencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
+1. 04AssemblyStencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
 
 #### Assembly
 
 Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
 
-1. 04Inspection and testAOI and X-ray where needed, then functional test to the agreed procedure and packing.
+1. 05Inspection and testAOI and X-ray where needed, then functional test to the agreed procedure and packing.
 
 #### Inspection and test
 
@@ -234,6 +240,7 @@ AOI and X-ray where needed, then functional test to the agreed procedure and pac
 
 Confirmed against the files and the product stage before quoting.
 
+- Schematic, stack-up, placement and routing review
 - Rigid PCBs from single-sided to multilayer, reviewed against the files
 - FR-4 and higher-Tg laminates; ENIG, HASL or OSP finish as specified
 - SMT and through-hole assembly; turnkey or consigned parts
@@ -244,6 +251,7 @@ Confirmed against the files and the product stage before quoting.
 
 Send the files you have; we will confirm what is missing before the quote.
 
+- Schematic or source files, if design support is needed
 - Gerber and drill files
 - BOM with manufacturer part numbers
 - Pick-and-place or centroid file
@@ -253,6 +261,11 @@ Send the files you have; we will confirm what is missing before the quote.
 ### Questions about this service
 
 Short answers before you send the files.
+
+A: Yes. We can start from a schematic or a product requirement and work through stack-up, placement, routing and DFM before fabrication. If the design already exists, we review it against the enclosure and the assembly plan instead.
+
+**Q: Can you design the PCB as well as build it?**
+Yes. We can start from a schematic or a product requirement and work through stack-up, placement, routing and DFM before fabrication. If the design already exists, we review it against the enclosure and the assembly plan instead.
 
 A: Yes. Consigned parts are checked on arrival for part number, packaging and condition. Any substitution still needs approval, and the BOM should list the approved manufacturer part numbers.
 
@@ -285,17 +298,17 @@ Fabrication and assembly are two steps in the same build. These guides go deeper
 ## Custom Electronics Enclosures
 Source: https://www.pcbmold.com/custom-electronics-enclosures.html
 
-Start with your PCB, housing model or physical sample. Work through connector openings, fasteners, materials and assembly access with the same project team.
+Start with your PCB or a housing concept. Work through design, fit, prototype and injection mold tooling with the same project team.
 
-### A housing around the real board
+### From housing design to production tool
 
-The enclosure is designed around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
+We design the enclosure around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
 
-The same review decides the process: 3D printing or CNC for a fit check and low volume, injection molding when the design is stable and the volume can carry a tool.
+The same review chooses the process: 3D printing or CNC for a fit check and low volume, then injection mold tooling when the design is stable and the volume can carry it.
 
 Typical timing: about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
 
-### Review points
+### Design and tooling review points
 
 #### Design around your board
 
@@ -311,36 +324,43 @@ Review the tooling approach and quote pilot parts and production quantities afte
 
 ### How a project runs
 
-Four stages, reviewed as one build.
+Five stages, reviewed as one build.
 
-1. 01Fit reviewCheck the board model or measured photos, connector access and the assembly sequence.
+1. 01Enclosure designDesign around the board model or measured photos: wall thickness, draft, mounting, openings and assembly access.
 
-#### Fit review
+#### Enclosure design
 
-Check the board model or measured photos, connector access and the assembly sequence.
+Design around the board model or measured photos: wall thickness, draft, mounting, openings and assembly access.
 
-1. 02PrototypeMake a fit sample in the process that answers the current question: print, machine or a soft tool.
+1. 02Prototype and fitMake a fit sample in the process that answers the current question: print, machine or a soft tool.
 
-#### Prototype
+#### Prototype and fit
 
 Make a fit sample in the process that answers the current question: print, machine or a soft tool.
 
-1. 03Tooling reviewSettle draft, wall thickness, gates, cooling and the T1 plan before the steel is cut.
+1. 03Tooling reviewSettle gates, cooling, ejection, steel and the T1 plan before the tool is cut.
 
 #### Tooling review
 
-Settle draft, wall thickness, gates, cooling and the T1 plan before the steel is cut.
+Settle gates, cooling, ejection, steel and the T1 plan before the tool is cut.
 
-1. 04Pilot and productionApprove the first article, then run pilot and production parts with the agreed finish and checks.
+1. 04T1 and pilotApprove the first article, correct the tool if needed, then run the pilot parts.
 
-#### Pilot and production
+#### T1 and pilot
 
-Approve the first article, then run pilot and production parts with the agreed finish and checks.
+Approve the first article, correct the tool if needed, then run the pilot parts.
+
+1. 05ProductionRun production parts with the agreed finish, checks and packing.
+
+#### Production
+
+Run production parts with the agreed finish, checks and packing.
 
 ### Process and materials
 
 Confirmed against the files and the product stage before quoting.
 
+- Enclosure design from a board model, measured photos or a housing concept
 - 3D printing for fit checks and low-volume housings
 - CNC machining for tight tolerances, metal parts and bridge builds
 - Injection molding and tooling for stable designs at volume
@@ -1696,8 +1716,8 @@ Most of our projects sit where the board and the housing meet. A connector that 
 
 ### What we do
 
-- PCB fabrication and assembly: bare boards, component sourcing and SMT or through-hole assembly.
-- Custom enclosures: housing design, 3D printing, CNC machining and injection molding tooling.
+- PCB design, fabrication and assembly: schematic and layout, bare boards, component sourcing and SMT or through-hole assembly.
+- Enclosure design and tooling: housing design, 3D printing, CNC machining and injection mold tooling.
 - Box build assembly: board, housing, wiring, controls, labeling and agreed tests in one unit.
 - OEM / ODM: manufacturing to released files, or development from a new product requirement.
 
