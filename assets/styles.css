@@ -663,3 +663,17 @@ input[readonly] { background: var(--paper); }
 @media (prefers-reduced-motion: reduce) {
   .whatsapp-pill { animation: none; }
 }
+
+
+/* WhatsApp pill with white logo badge */
+.whatsapp-pill { padding: 12px 30px 12px 12px; gap: 14px; font-size: 1.2rem; }
+.whatsapp-pill::before { display: none; }
+.wa-icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #fff; flex: none; }
+.wa-icon svg { width: 28px; height: 28px; fill: #25D366; }
+.wa-label { font-weight: 800; letter-spacing: -.01em; }
+
+@media (max-width: 640px) {
+  .whatsapp-pill { width: auto; height: auto; padding: 8px 18px 8px 8px; border-radius: 999px; gap: 10px; font-size: .95rem; }
+  .wa-icon { width: 40px; height: 40px; }
+  .wa-icon svg { width: 24px; height: 24px; }
+}
