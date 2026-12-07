@@ -677,3 +677,10 @@ input[readonly] { background: var(--paper); }
   .wa-icon { width: 40px; height: 40px; }
   .wa-icon svg { width: 24px; height: 24px; }
 }
+
+
+/* Form failure fallback */
+.form-error-panel { margin-top: 16px; padding: 16px 18px; border: 1px solid #e3c8c2; border-radius: 10px; background: #fbf4f2; }
+.form-error-panel[hidden] { display: none; }
+.form-error-panel p { margin: 0 0 6px; font-size: .9rem; color: var(--ink); }
+.form-error-panel .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 10px; }

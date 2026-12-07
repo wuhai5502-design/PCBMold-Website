@@ -9,6 +9,14 @@ updated: 2026-12-02
 
 Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.
 
+**We could not send the form automatically.** Please send it directly:
+
+[Email the inquiry](mailto:sales@pcbmold.com)
+
+[Send on WhatsApp](https://wa.me/8613927498231)
+
+The message is filled in from your form; review it before sending.
+
 ✓
 
 Inquiry received

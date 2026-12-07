@@ -1651,6 +1651,10 @@ Engineer reviewNDA on requestReply within 24 hours
 
 We will reply within 24 hours after receiving your inquiry.
 
+We could not send the form automatically. Please send it directly:
+
+The message is filled in from your form; review it before sending.
+
 Inquiry received
 
 ### Thank you!

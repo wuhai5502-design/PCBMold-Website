@@ -32,27 +32,40 @@ const briefForm = document.querySelector('[data-project-brief]');
 
 if (briefForm) {
   const typeField = briefForm.querySelector('[name="project_type"]');
-  const subjectField = briefForm.querySelector('[name="_subject"]');
+  const subjectField = briefForm.querySelector('[name="subject"]');
   const emailField = briefForm.querySelector('[name="email"]');
-  const replyField = briefForm.querySelector('[name="_replyto"]');
   const button = briefForm.querySelector('[data-send-brief]');
   const successPanel = document.querySelector('[data-form-success]');
+  const errorPanel = document.querySelector('[data-form-error]');
+  const errorMail = document.querySelector('[data-error-mail]');
+  const errorWhatsApp = document.querySelector('[data-error-whatsapp]');
   const sendAnother = document.querySelector('[data-send-another]');
   const resultNote = briefForm.querySelector('[data-form-result]');
   const originalButton = button ? button.innerHTML : '';
-  let submitted = false;
-  let submitTimer = null;
-  const frame = document.createElement('iframe');
-  frame.name = 'quote-submit-frame';
-  frame.title = 'Quote form submission';
-  frame.hidden = true;
-  frame.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(frame);
-  briefForm.target = frame.name;
+  let submitting = false;
+
+  const typeLabel = () => typeField && typeField.selectedIndex > 0 ? typeField.options[typeField.selectedIndex].text : '';
+  const fieldValue = name => {
+    const el = briefForm.querySelector('[name="' + name + '"]');
+    return el ? el.value.trim() : '';
+  };
+  const summary = () => {
+    const lines = [
+      'Project type: ' + (fieldValue('project_type') || 'Not specified'),
+      'Email: ' + fieldValue('email'),
+      'Company: ' + (fieldValue('company') || 'Not specified'),
+      'Quantity: ' + (fieldValue('quantity') || 'Not specified'),
+      'Target date: ' + (fieldValue('target_date') || 'Not specified'),
+      '',
+      fieldValue('details')
+    ];
+    if (fieldValue('nda')) lines.push('', 'NDA required before files are shared.');
+    return lines.join('\n');
+  };
 
   const showSuccess = () => {
-    if (!successPanel || !successPanel.hidden) return;
-    if (submitTimer) clearTimeout(submitTimer);
+    if (!successPanel) return;
+    if (errorPanel) errorPanel.hidden = true;
     briefForm.hidden = true;
     successPanel.hidden = false;
     successPanel.focus({ preventScroll: true });
@@ -60,17 +73,31 @@ if (briefForm) {
     window.dataLayer.push({ event: 'quote_success' });
   };
 
-  frame.addEventListener('load', () => {
-    if (submitted) showSuccess();
-  });
+  const showError = () => {
+    if (errorPanel) {
+      const body = encodeURIComponent(summary());
+      const subject = encodeURIComponent('Project inquiry from PCBMold website');
+      if (errorMail) errorMail.href = 'mailto:sales@pcbmold.com?subject=' + subject + '&body=' + body;
+      if (errorWhatsApp) errorWhatsApp.href = 'https://wa.me/8613927498231?text=' + body;
+      errorPanel.hidden = false;
+    }
+    if (button) {
+      button.disabled = false;
+      button.innerHTML = originalButton;
+    }
+    if (resultNote) {
+      resultNote.textContent = 'The form service did not confirm the send. Use the direct email or WhatsApp buttons below.';
+      resultNote.classList.add('form-error');
+    }
+    window.dataLayer.push({ event: 'quote_error' });
+  };
 
   if (sendAnother) {
     sendAnother.addEventListener('click', () => {
-      if (!successPanel) return;
-      successPanel.hidden = true;
+      if (successPanel) successPanel.hidden = true;
+      if (errorPanel) errorPanel.hidden = true;
       briefForm.hidden = false;
       briefForm.reset();
-      submitted = false;
       if (button) {
         button.disabled = false;
         button.innerHTML = originalButton;
@@ -82,6 +109,7 @@ if (briefForm) {
       briefForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   }
+
   const modeMap = {
     enclosure: 'enclosure',
     pcb: 'pcb',
@@ -93,7 +121,6 @@ if (briefForm) {
   };
   const params = new URLSearchParams(location.search);
   const requestedType = modeMap[params.get('mode')] || modeMap[params.get('service')];
-  const typeLabel = () => typeField && typeField.selectedIndex > 0 ? typeField.options[typeField.selectedIndex].text : '';
 
   if (typeField && requestedType) {
     typeField.value = requestedType;
@@ -105,33 +132,47 @@ if (briefForm) {
     });
   }
 
-  briefForm.addEventListener('submit', () => {
-    submitted = true;
+  briefForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submitting) return;
+    submitting = true;
     window.dataLayer.push({ event: 'quote_submit', project_type: typeField ? typeField.value : '' });
-    if (emailField && replyField) replyField.value = emailField.value.trim();
     if (resultNote) {
       resultNote.classList.remove('form-error');
-      resultNote.textContent = 'We will reply within 24 hours after receiving your inquiry.';
+      resultNote.textContent = 'Sending your inquiry...';
     }
+    if (errorPanel) errorPanel.hidden = true;
     if (button) {
       button.disabled = true;
       button.textContent = 'Sending...';
     }
-    if (submitTimer) clearTimeout(submitTimer);
-    submitTimer = setTimeout(() => {
-      if (!successPanel || !successPanel.hidden) return;
-      if (button) {
-        button.disabled = false;
-        button.innerHTML = originalButton;
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20000);
+    try {
+      const data = new FormData(briefForm);
+      data.delete('redirect');
+      const response = await fetch(briefForm.action, {
+        method: 'POST',
+        body: data,
+        headers: { Accept: 'application/json' },
+        signal: controller.signal
+      });
+      const payload = await response.json().catch(() => ({}));
+      const accepted = payload && (payload.success === true || payload.success === 'true');
+      if (!response.ok || !accepted) {
+        throw new Error(payload && payload.message ? payload.message : 'The form service did not accept the submission.');
       }
-      if (resultNote) {
-        resultNote.textContent = 'We could not confirm the submission yet. Please wait a moment, or email sales@pcbmold.com.';
-        resultNote.classList.add('form-error');
-      }
-    }, 15000);
+      if (resultNote) resultNote.textContent = 'We will reply within 24 hours after receiving your inquiry.';
+      showSuccess();
+    } catch (error) {
+      showError();
+    } finally {
+      clearTimeout(timer);
+      submitting = false;
+    }
   });
 }
-
 
 document.addEventListener('click', event => {
   const link = event.target.closest('a');

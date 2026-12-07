@@ -10,8 +10,8 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="assets/styles.css?v=20261201aa">
-  <script src="assets/site.js?v=20261201g" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261201ab">
+  <script src="assets/site.js?v=20261201h" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
   <link rel="canonical" href="https://www.pcbmold.com/request-a-quote.html">
@@ -136,13 +136,12 @@
     <p>Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.</p>
   </section>
   <section class="container quote-grid">
-    <form class="quote-form" action="https://formsubmit.co/2695c7d6b5b0577ce55115a27872fea7" method="POST" autocomplete="on" data-project-brief>
-      <input type="hidden" name="_subject" value="New project inquiry from PCBMold website">
-      <input type="hidden" name="_replyto" value="">
-      <input type="hidden" name="_next" value="https://www.pcbmold.com/thanks.html">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="checkbox" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <form class="quote-form" action="https://api.web3forms.com/submit" method="POST" autocomplete="on" data-project-brief>
+      <input type="hidden" name="access_key" value="73001653-b27d-4d46-9f79-bdb25d126d2e">
+      <input type="hidden" name="subject" value="New project inquiry from PCBMold website">
+      <input type="hidden" name="from_name" value="PCBMold Website">
+      <input type="hidden" name="redirect" value="https://www.pcbmold.com/thanks.html">
+      <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
       <fieldset><legend>Your project</legend>
         <div class="form-grid">
           <label class="span-all">Project type <span class="optional">(optional)</span>
@@ -181,6 +180,14 @@
       <p class="form-trust"><span>Engineer review</span><span>NDA on request</span><span>Reply within 24 hours</span></p>
       <p class="field-note" aria-live="polite" data-form-result>We will reply within 24 hours after receiving your inquiry.</p>
     </form>
+    <div class="form-error-panel" data-form-error hidden role="alert">
+      <p><strong>We could not send the form automatically.</strong> Please send it directly:</p>
+      <div class="actions">
+        <a class="button" data-error-mail href="mailto:sales@pcbmold.com">Email the inquiry</a>
+        <a class="text-link" data-error-whatsapp href="https://wa.me/8613927498231" target="_blank" rel="noopener">Send on WhatsApp</a>
+      </div>
+      <p class="field-note">The message is filled in from your form; review it before sending.</p>
+    </div>
     <div class="quote-form quote-success" data-form-success hidden tabindex="-1" role="status" aria-live="polite">
       <div class="success-panel">
         <span class="success-mark" aria-hidden="true">&#10003;</span>
