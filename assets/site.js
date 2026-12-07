@@ -111,13 +111,13 @@ if (briefForm) {
   }
 
   const modeMap = {
-    enclosure: 'enclosure',
-    pcb: 'pcb',
-    files: 'pcb',
-    assembly: 'boxbuild',
-    boxbuild: 'boxbuild',
-    new: 'full',
-    full: 'full'
+    enclosure: 'Enclosure design or molding',
+    pcb: 'PCB fabrication and assembly',
+    files: 'PCB fabrication and assembly',
+    assembly: 'Box build assembly',
+    boxbuild: 'Box build assembly',
+    new: 'Full product: PCB, enclosure and assembly',
+    full: 'Full product: PCB, enclosure and assembly'
   };
   const params = new URLSearchParams(location.search);
   const requestedType = modeMap[params.get('mode')] || modeMap[params.get('service')];
