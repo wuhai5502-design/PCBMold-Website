@@ -9,6 +9,10 @@ updated: 2026-12-02
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
+[![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png) 2026-12-07 Biometric Tablets: The Sensor Window Is a System Decision Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out. →](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
+
+[![Rugged biometric tablet with seal, thermal and mounting considerations](https://www.pcbmold.com/assets/images/cover-biometric-field.png) 2026-12-07 Rugged Biometric Tablets: Five Decisions Before Tooling Ingress and cleaning, drop and mount, thermal path, sensor service and the test plan. →](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html)
+
 [![Four decision guides covering cost, timing, materials and terms](https://www.pcbmold.com/assets/images/guide-cost.png) 2026-12-04 New Decision Guides: Cost, Timing, Materials and Terms Four guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a project uses. →](https://www.pcbmold.com/news-decision-guides.html)
 
 [![15 days from custom design to prototype and 30 days from mold start to shipment](https://www.pcbmold.com/assets/images/guide-lead-time.png) 2026-12-04 What Happens After You Send a Quote Request A confirmation on the page, a reply within 24 hours, and the two dates that matter. →](https://www.pcbmold.com/news-quote-process.html)

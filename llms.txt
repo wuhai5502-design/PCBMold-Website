@@ -1,7 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides PCB design and layout, fabrication and SMT assembly, enclosure design and mold tooling, and box build assembly, from prototype to production. The site is written in English and is based in Shenzhen, China.
-> Last updated: 2026-12-04
+> Last updated: 2026-12-07
 
 ## Start here
 
@@ -54,6 +54,8 @@ Three parts that follow one board from fabrication to assembly and the tool.
 
 ## News
 
+- [Biometric tablets: the sensor window decision](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html): fingerprint, iris and face windows as an optical, sealing and board problem.
+- [Rugged biometric tablets: five decisions before tooling](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html): ingress, drop and mount, thermal path, sensor service and the test plan.
 - [New decision guides: cost, timing, materials and terms](https://www.pcbmold.com/news-decision-guides.html): four guides on cost, lead time and MOQ, materials, and the project vocabulary.
 - [What happens after you send a quote request](https://www.pcbmold.com/news-quote-process.html): confirmation, the 24-hour reply, and the two lead-time clocks.
 - [A dual-interface card reader, from PCB to finished unit](https://www.pcbmold.com/news-dual-interface-reader.html): build note for the reader.

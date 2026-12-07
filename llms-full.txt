@@ -111,9 +111,9 @@ A dual-interface reader with display, contact slot and contactless area, built a
 
 A compact USB capture unit with a custom housing, sensor window and populated PCB.
 
-#### New Decision Guides: Cost, Timing, Materials and Terms
+#### Biometric Tablets: The Sensor Window Is a System Decision
 
-Four guides for the questions before a quote: cost, lead time and MOQ, materials, and the terms a project uses.
+Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out.
 
 Compare
 
@@ -1470,6 +1470,14 @@ _Exploded view of the housing, sensor window, populated PCB and base._
 Source: https://www.pcbmold.com/news.html
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
+
+### Biometric Tablets: The Sensor Window Is a System Decision
+
+Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out.
+
+### Rugged Biometric Tablets: Five Decisions Before Tooling
+
+Ingress and cleaning, drop and mount, thermal path, sensor service and the test plan.
 
 ### New Decision Guides: Cost, Timing, Materials and Terms
 
@@ -2853,6 +2861,121 @@ Read next
 The sourcing model and the process choice both affect the build.
 
 ### Related capabilities
+
+## Biometric Tablets: The Sensor Window Is a System Decision
+Source: https://www.pcbmold.com/news-biometric-tablet-sensor-window.html
+
+News
+
+A biometric tablet is not a tablet with a hole cut in the bezel. The sensor, the window, the seal and the board have to be designed as one optical path.
+
+_The sensor window sits where optics, mechanics, sealing and privacy meet._
+
+Biometric tablets are appearing in access control, identity enrollment, field service and kiosk applications. The temptation is to treat the biometric sensor as a module that can be dropped into an existing tablet design. In practice, the sensor window is one of the first decisions that affects the housing, the seal and the test plan.
+
+### Start with the biometric, not the tablet
+
+Fingerprint, iris and face recognition place different demands on the device. A fingerprint sensor needs contact and a defined platen. An iris camera needs a controlled distance, illumination and an infrared-transparent window. A face camera needs a field of view and may need near-infrared illumination for liveness checks.
+
+- Fingerprint: platen material, coating, scratch resistance and cleaning.
+- Iris: IR transmission, camera angle, working distance and visible feedback.
+- Face: field of view, NIR illumination, display brightness and privacy.
+The choice is not only recognition performance. It decides where the user stands, how the device is held, how the window is cleaned and how the housing is sealed.
+
+### The window is an optical part
+
+For an iris or face sensor, the window is in the optical path. Transmission, flatness, coating and internal reflections matter. A material that is clear to the eye may block the IR wavelength the sensor needs. A window that is flat but too thin may distort the image; a coating that improves scratch resistance may reduce transmission.
+
+Fingerprint windows have a different trade-off: the surface needs to be durable, cleanable and consistent under repeated contact. Optical bonding, anti-reflective coating and a bezel that does not create a shadow are part of the same decision.
+
+Ask for the sensor's optical requirements before selecting the window. Then ask the material supplier for the transmission curve, not only the datasheet headline.
+
+### The seal is part of the optical path
+
+A gasket around the window can compress unevenly and change the window angle. An adhesive can outgas and fog the optics. A bezel that is easy to assemble can trap cleaning fluid at the edge. The seal, the window and the housing should be reviewed together, because an ingress target is a system result, not a gasket property.
+
+If the window is serviceable, define the replacement procedure and the torque for the retaining screws. If it is bonded, define how the bond is cured and how the unit is tested after assembly.
+
+### Board, flex and thermal
+
+The sensor may sit on a flex, a small daughter board or the main board. Each has consequences for alignment, shielding and service. Keep the sensor away from the main heat source if the application needs stable optical performance. Route the flex so that assembly and cleaning do not pull on the window, and define the grounding and shielding around the camera or sensor.
+
+The enclosure review should include the window, the sensor, the connector and the cable bend. A board that fits the housing can still place the sensor at the wrong angle.
+
+### Privacy and user feedback
+
+A biometric device needs visible feedback: where to look, where to place a finger, whether the capture succeeded. An indicator LED, a display prompt and a clear field of view are part of the design, not decoration. Decide whether matching happens on the device or on a host, what is stored, and how the data is protected. Those decisions affect the processor, memory and interface, and they should be settled before the board is released.
+
+### What to settle before tooling
+
+- The biometric modality and the sensor's optical or contact requirements.
+- The window material, coating, thickness and transmission target.
+- The seal method, service access and cleaning procedure.
+- The sensor position, flex route, shielding and thermal environment.
+- The test plan for capture quality, sealing and drop or field handling.
+If you already have a sensor or a board, the USB fingerprint reader shows how a sensor window and housing are reviewed together. The enclosure fit guide covers the board-to-window dimensions, and the materials guide covers window and plastic selection.
+
+### Building a biometric device?
+
+### Related news
+
+## Rugged Biometric Tablets: Five Decisions Before Tooling
+Source: https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html
+
+News
+
+Field biometrics fail at the seams: the window, the port cover, the mount and the service access. These five decisions are cheaper before the tool is cut.
+
+_Five decisions before the housing goes into tooling._
+
+A rugged biometric tablet has to survive handling, cleaning and weather while keeping a sensor aligned. The enclosure is not a box around the electronics; it is the mechanical reference for the window, the seal and the user's hand.
+
+These five decisions are best settled before the tool is cut. Each one changes the housing, the test plan or both.
+
+### 1. Ingress and cleaning
+
+Start with the target environment, not a rating label. Will the device be wiped with alcohol, rinsed, used in dust or exposed to rain? The answer decides the gasket, the port covers, the speaker and microphone membranes and the window bond.
+
+- Define the cleaning agents and the frequency before choosing the plastic and the coating.
+- Keep the window seal and the display bond in the same review; a leak at either is a failure.
+- Design the port cover so it can be closed with gloves and does not trap water.
+An ingress rating is demonstrated by a test on the finished unit. It is not a property of a single gasket datasheet.
+
+### 2. Drop, mount and handling
+
+A tablet is carried, set down and sometimes mounted. The corners, the bumper and the mounting interface carry the load. A VESA or RAM mount needs a stiff insert or a metal plate; screwing into a thin cosmetic wall will crack or loosen.
+
+Check the hand strap, the stylus, the cable exit and the balance in one review. A device that is too heavy or too smooth will be dropped more often, whatever the bumper says.
+
+### 3. Thermal and power
+
+The display, the processor, the camera and the radio all produce heat in a sealed housing. The sensor needs a stable temperature, and the user's hand needs a surface that is not uncomfortable. Plan the thermal path before the wall thickness is frozen.
+
+- Keep the sensor away from the main heat source where the design allows.
+- Use a thermal pad or a metal spreader only where it can be assembled repeatably.
+- Review the docking or charging contact area for heat and for seal integrity.
+
+### 4. Sensor service and resealing
+
+If the window or sensor can be replaced, the service procedure becomes part of the design. Define the retaining method, the torque, the gasket replacement and the leak test after service. If the unit is sealed for life, define the factory test and the replacement policy instead.
+
+A serviceable window that cannot be resealed is worse than a bonded one, because it invites a leak after the first repair.
+
+### 5. Test plan and pilot
+
+The test plan should cover the biometric and the device: capture quality, alignment, sealing, drop, thermal soak and the cleaning cycle. Agree the pass/fail criteria before the pilot, not after the first failures.
+
+The quality page describes how incoming, assembly and finished-unit checks are reviewed. For the housing, the tooling guide covers draft, seals, T1 and the changes that are expensive after steel.
+
+### How the build runs
+
+For a standard project, a prototype sample typically takes about 15 days from custom design, and mold start to shipment about 30 days. Tooling complexity, testing and quantity can change the schedule; the quote confirms the dates for the scope.
+
+If the board and housing already exist, start with a fit review. If the product is still a concept, the process guide compares 3D printing, CNC and injection molding before the tool decision.
+
+### Planning a field biometric device?
+
+### Related news
 
 ## Privacy and File Handling
 Source: https://www.pcbmold.com/privacy.html

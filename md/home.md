@@ -133,13 +133,13 @@ A compact USB capture unit with a custom housing, sensor window and populated PC
 
 [View product →](https://www.pcbmold.com/usb-fingerprint-reader.html)
 
-[![Cost, lead time, materials and glossary guides](https://www.pcbmold.com/assets/images/guide-cost.png)](https://www.pcbmold.com/news-decision-guides.html)
+[![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png)](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
 
-### New Decision Guides: Cost, Timing, Materials and Terms
+### Biometric Tablets: The Sensor Window Is a System Decision
 
-Four guides for the questions before a quote: cost, lead time and MOQ, materials, and the terms a project uses.
+Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out.
 
-[Read news →](https://www.pcbmold.com/news-decision-guides.html)
+[Read news →](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
 
 Compare
 
