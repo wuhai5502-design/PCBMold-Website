@@ -143,6 +143,47 @@
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/contact-card-reader-og.jpg">
   <meta name="twitter:image:alt" content="Contact and contactless card reader with display, card slot and USB-C port">
   <link rel="alternate" type="text/markdown" href="md/contact-card-reader.md">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/contact-card-reader.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can you design around an existing reader board?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Send the board STEP or files, the reader module drawing, the display and connector positions, and the card path. The housing is designed around those interfaces, and the first article is checked against the real board."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you build a contact-only or contactless-only version?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The housing and board are adjusted to the interface that is actually used; the card slot, the contactless area and the first-article checks change with it. The tooling scope is confirmed after the interface review."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you write the reader firmware?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The build covers the board, housing, assembly and the agreed card-read check. Firmware and host software can be supplied by your team or a partner; the interface and test method are defined before the build."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What affects the tooling cost most?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The number of openings, the wall and draft, the finish, and whether the housing needs a seal or a light pipe. Changes after T1 are more expensive when they add material or a new side action."
+   }
+  }
+ ]
+}
+</script>
 </head><body class="public-page">
 
   <a class="skip-link" href="#main">Skip to content</a>
@@ -160,13 +201,18 @@
     <header class="article-header">
       <h1>Contact and Contactless Card Reader</h1>
       <p>A reader that takes both contact IC cards and contactless cards, built as one complete unit rather than a board looking for a housing.</p>
-      <p class="article-meta">Last updated: December 1, 2026 &middot; PCBMold</p>
+      <p class="article-meta">Last updated: December 8, 2026 &middot; PCBMold</p>
     </header>
     <figure class="article-media product-media">
       <img src="assets/images/contact-card-reader-800.webp" srcset="assets/images/contact-card-reader-480.webp 480w, assets/images/contact-card-reader-800.webp 800w, assets/images/contact-card-reader-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 920px" alt="Contact and contactless card reader with front display, card slot, contactless symbol and USB-C port" width="1536" height="1024" fetchpriority="high">
       <figcaption>Contact and contactless card reader with display, card slot, contactless area and USB-C port.</figcaption>
     </figure>
     <div class="article-body">
+      <div class="key-takeaways"><h2>At a glance</h2><ul>
+        <li>Contact IC slot and contactless reading area in one two-part housing.</li>
+        <li>The card slot, display window, USB-C and speaker openings are fixed before tooling.</li>
+        <li>Scope covers PCB, enclosure, assembly and the agreed card-read check.</li>
+      </ul></div>
       <h2>Product overview</h2>
       <p>This reader puts two card interfaces in one enclosure: a contact slot for an inserted IC card and a contactless area for a tapped card. The front carries the display and the reader markings; the base brings out a USB-C port and a speaker opening. The two housing halves close with four screws, so the unit can be opened for service.</p>
       <p>The important part is not the individual pieces, but the way they were planned. The board, the housing and the assembly were reviewed together, so the display window, card slot and connector openings were settled before tooling. One supplier covers the PCB, the enclosure and the finished assembly.</p>
@@ -178,6 +224,21 @@
         <li><strong>Display:</strong> the front window carries the prompt or status the user needs during a read.</li>
         <li><strong>Host connection:</strong> USB-C at the base, next to the speaker opening, for power and data.</li>
       </ul>
+
+      <h2>What each interface changes in the housing</h2>
+      <p>The two card paths look similar on the front but put different demands on the housing and the first-article check.</p>
+      <div class="table-scroll data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Interface</th><th>Housing feature</th><th>First-article check</th><th>What wears</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Interface">Contact IC slot</td><td data-label="Housing feature">Slot height, lead-in, card stop and contact access</td><td data-label="First-article check">Insertion, withdrawal, card seating and contact alignment</td><td data-label="What wears">Contacts, card edge and slot mouth</td></tr>
+            <tr><td data-label="Interface">Contactless area</td><td data-label="Housing feature">Marked reading area, wall thickness and clear space around it</td><td data-label="First-article check">Read position and repeatability with the intended card</td><td data-label="What wears">Top surface and marking</td></tr>
+            <tr><td data-label="Interface">Display</td><td data-label="Housing feature">Window size, flush or recessed fit, light path</td><td data-label="First-article check">Alignment, readability and window seating</td><td data-label="What wears">Window surface and edges</td></tr>
+            <tr><td data-label="Interface">USB-C</td><td data-label="Housing feature">Opening size, lead-in and strain relief</td><td data-label="First-article check">Plug insertion, cable fit and board alignment</td><td data-label="What wears">Cable, plug and opening edge</td></tr>
+            <tr><td data-label="Interface">Speaker</td><td data-label="Housing feature">Opening pattern and clear path to the sound source</td><td data-label="First-article check">Sound output and obstruction</td><td data-label="What wears">Opening and internal dust</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2>One project, four stages</h2>
       <p>The unit moves through the same four stages as any custom device. Keeping them in one project is what makes the interfaces line up instead of being discovered at the end.</p>
@@ -223,10 +284,22 @@
       </ul>
       <p>If the board already exists, the housing is designed around it. The <a href="design-enclosure-for-existing-pcb.html">enclosure checklist for an existing PCB</a> covers the measurements and clearances that matter first.</p>
       <p class="product-note">One team from PCB to finished unit: the board, housing and assembly are reviewed together, so the card slot, display window and connector openings are settled before tooling.</p>
+      <h2>What to send for a review</h2>
+      <ul>
+        <li>Board files or a STEP model, plus the reader module drawing if one is used.</li>
+        <li>Display, card slot and connector positions, with the card path and cable exit.</li>
+        <li>Housing requirement, finish, logo and the target quantity.</li>
+        <li>The card-read and interface checks the finished unit has to pass.</li>
+      </ul>
+      <p>If only a board exists, the housing can be designed around it. If only a product requirement exists, the board and housing are reviewed together from the start.</p>
+
       <h2>What the first article checks</h2>
       <p>The first article is checked against the real board: display window alignment, contact slot position, contactless area, USB-C opening and speaker opening. The two housing halves are closed with the intended screws, and the card interfaces are exercised before the tooling is released.</p>
       <h2>Where the process can be reused</h2>
       <p>The same sequence applies to other access-control or identification devices: fix the board interfaces, design the housing around them, verify the first article, then move to pilot and production. The <a href="injection-molding-tooling-guide.html">tooling guide</a> and the <a href="pcba-assembly-guide.html">PCBA guide</a> cover the two technical tracks in more detail.</p>
+
+      <h2>Questions about this reader</h2>
+      <div class="faq-list"><details><summary>Can you design around an existing reader board?</summary><p>Yes. Send the board STEP or files, the reader module drawing, the display and connector positions, and the card path. The housing is designed around those interfaces, and the first article is checked against the real board.</p></details><details><summary>Can you build a contact-only or contactless-only version?</summary><p>Yes. The housing and board are adjusted to the interface that is actually used; the card slot, the contactless area and the first-article checks change with it. The tooling scope is confirmed after the interface review.</p></details><details><summary>Do you write the reader firmware?</summary><p>The build covers the board, housing, assembly and the agreed card-read check. Firmware and host software can be supplied by your team or a partner; the interface and test method are defined before the build.</p></details><details><summary>What affects the tooling cost most?</summary><p>The number of openings, the wall and draft, the finish, and whether the housing needs a seal or a light pipe. Changes after T1 are more expensive when they add material or a new side action.</p></details></div>
     </div>
     <aside class="article-cta">
       <h2>Need a reader built as a complete unit?</h2>
