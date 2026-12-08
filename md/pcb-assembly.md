@@ -13,6 +13,12 @@ Take a schematic or a product requirement through layout, fabrication and SMT as
 
 ![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)
 
+## At a glance
+
+- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
+- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
+- About 15 days from custom design to prototype sample; dates confirmed in the quote.
+
 ## From schematic to populated board
 
 PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.

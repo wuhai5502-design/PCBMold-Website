@@ -2,7 +2,7 @@
 title: "Contact PCBMold"
 description: "Contact PCBMold in Shenzhen by email, phone or WhatsApp for PCB, enclosure and assembly projects. Send a short project summary to start."
 url: https://www.pcbmold.com/contact.html
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # Contact PCBMold

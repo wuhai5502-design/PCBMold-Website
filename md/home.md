@@ -1,8 +1,8 @@
 ---
 title: "PCB Design, Tooling & Assembly."
-description: "PCBMold provides PCB design and layout, fabrication and SMT, enclosure design and mold tooling, and final assembly from prototype to production."
+description: "Turnkey PCB design, fabrication and SMT assembly, custom enclosure design and mold tooling, and box build assembly from prototype to production."
 url: https://www.pcbmold.com/
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # PCB Design, Tooling & Assembly.

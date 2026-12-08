@@ -2,7 +2,7 @@
 title: "Enclosure Design & Tooling"
 description: "Enclosure design around your PCB, prototype fit checks, 3D printing, CNC machining and injection mold tooling for production."
 url: https://www.pcbmold.com/custom-electronics-enclosures.html
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # Enclosure Design & Tooling
@@ -12,6 +12,12 @@ Start with your PCB or a housing concept. Work through design, fit, prototype an
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=enclosure&mode=enclosure)
 
 ![Two halves of a molded electronics enclosure with standoffs and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)
+
+## At a glance
+
+- Enclosure design, prototype fit and production tooling are handled by one team.
+- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
+- About 15 days to prototype and 30 days from mold start to shipment.
 
 ## From housing design to production tool
 
@@ -44,6 +50,18 @@ Five stages, reviewed as one build.
 3. **Tooling review** — Settle gates, cooling, ejection, steel and the T1 plan before the tool is cut.
 4. **T1 and pilot** — Approve the first article, correct the tool if needed, then run the pilot parts.
 5. **Production** — Run production parts with the agreed finish, checks and packing.
+
+## Prototype or production process
+
+The process follows the stage, the tolerance and the volume, not a preference for one machine.
+
+| Process | Best for | Tooling | Typical use |
+| --- | --- | --- | --- |
+| 3D printing | Fit checks and low volume | None | First sample, ergonomics, connector access |
+| CNC machining | Tight tolerance, bridge builds, metal parts | None | Low-volume housings and fixtures |
+| Injection molding | Stable design and production volume | Steel mold | Pilot and production parts |
+
+The process is chosen after the fit review; the final tooling and finish are confirmed in the quote.
 
 ## Process and materials
 
@@ -87,6 +105,14 @@ Yes. A prototype housing is the usual way to check fit, connector access and ass
 ### What happens if the design changes after T1?
 
 Small steel-safe changes are easier than changes that add material or a new side action. The T1 report and the fit check define what changes before T2.
+
+### Can you design the enclosure if we only have a PCB?
+
+Yes. A STEP model or clear photos with dimensions, connector positions and mounting points are enough to start the design. The first review fixes the wall thickness, draft, openings and assembly access before a prototype is made.
+
+### Can you review the PCB and enclosure together?
+
+Yes. The board outline, connector heights, display window and mounting points are checked against the housing in the same review, so a change in one does not invalidate the other.
 
 Read next
 

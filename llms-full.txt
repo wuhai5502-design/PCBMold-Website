@@ -180,6 +180,12 @@ Source: https://www.pcbmold.com/pcb-assembly.html
 
 Take a schematic or a product requirement through layout, fabrication and SMT assembly, with the board outline and connectors reviewed against the enclosure.
 
+### At a glance
+
+- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
+- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
+- About 15 days from custom design to prototype sample; dates confirmed in the quote.
+
 ### From schematic to populated board
 
 PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.
@@ -353,6 +359,12 @@ Source: https://www.pcbmold.com/custom-electronics-enclosures.html
 
 Start with your PCB or a housing concept. Work through design, fit, prototype and injection mold tooling with the same project team.
 
+### At a glance
+
+- Enclosure design, prototype fit and production tooling are handled by one team.
+- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
+- About 15 days to prototype and 30 days from mold start to shipment.
+
 ### From housing design to production tool
 
 We design the enclosure around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
@@ -409,6 +421,18 @@ Approve the first article, correct the tool if needed, then run the pilot parts.
 
 Run production parts with the agreed finish, checks and packing.
 
+### Prototype or production process
+
+The process follows the stage, the tolerance and the volume, not a preference for one machine.
+
+| Process | Best for | Tooling | Typical use |
+| --- | --- | --- | --- |
+| 3D printing | Fit checks and low volume | None | First sample, ergonomics, connector access |
+| CNC machining | Tight tolerance, bridge builds, metal parts | None | Low-volume housings and fixtures |
+| Injection molding | Stable design and production volume | Steel mold | Pilot and production parts |
+
+The process is chosen after the fit review; the final tooling and finish are confirmed in the quote.
+
 ### Process and materials
 
 Confirmed against the files and the product stage before quoting.
@@ -454,6 +478,16 @@ A: Small steel-safe changes are easier than changes that add material or a new s
 **Q: What happens if the design changes after T1?**
 Small steel-safe changes are easier than changes that add material or a new side action. The T1 report and the fit check define what changes before T2.
 
+A: Yes. A STEP model or clear photos with dimensions, connector positions and mounting points are enough to start the design. The first review fixes the wall thickness, draft, openings and assembly access before a prototype is made.
+
+**Q: Can you design the enclosure if we only have a PCB?**
+Yes. A STEP model or clear photos with dimensions, connector positions and mounting points are enough to start the design. The first review fixes the wall thickness, draft, openings and assembly access before a prototype is made.
+
+A: Yes. The board outline, connector heights, display window and mounting points are checked against the housing in the same review, so a change in one does not invalidate the other.
+
+**Q: Can you review the PCB and enclosure together?**
+Yes. The board outline, connector heights, display window and mounting points are checked against the housing in the same review, so a change in one does not invalidate the other.
+
 Read next
 
 ### How the housing moves from design to tooling
@@ -466,6 +500,12 @@ Two reads: the tooling decisions behind a mold, and how to choose the process fo
 Source: https://www.pcbmold.com/box-build-assembly.html
 
 Bring the board, enclosure, connectors and cables together with a defined assembly sequence and acceptance checks for the finished unit.
+
+### At a glance
+
+- One supplier for board, housing, wiring, labels and the agreed test.
+- Turnkey or consigned parts; the scope is fixed before the pilot build.
+- A documented pilot sets the assembly sequence for repeatable production.
 
 ### One unit, not a box of parts
 
@@ -517,6 +557,24 @@ Run the agreed functional and safety checks, record the results and identify the
 
 Repeat the approved build, label and pack to the agreed requirement.
 
+### What changes from pilot to production
+
+The pilot proves the assembly sequence, the fixture, the torque values and the test procedure. It is also where the documentation is checked: the drawing, the BOM revision and the work instruction should describe the same build.
+
+Production repeats the approved sequence with the same revision and the agreed test scope. Any change to a part, a fastener, a label or a test limit goes through the same approval path, so the next batch is comparable with the pilot.
+
+### Turnkey, consigned or mixed
+
+The supply model decides who buys the parts, who carries the shortage and who approves a substitute.
+
+| Model | What is included | Who buys the parts | Best for |
+| --- | --- | --- | --- |
+| Turnkey | Board, housing, wiring, test and packing | The assembler | One purchase order and one owner for sourcing |
+| Consigned | Assembly of customer-supplied parts | The customer | An approved vendor list or existing inventory |
+| Mixed | Critical parts consigned, the rest sourced | Split by part | Long-lead or customer-approved parts |
+
+The quote states which parts are included, the approved alternates, and who owns substitution approval.
+
 ### Process and materials
 
 Confirmed against the files and the product stage before quoting.
@@ -559,6 +617,16 @@ A: Yes. Labeling, accessories, packing and carton marking are part of the box bu
 
 **Q: Can you label and pack the finished units?**
 Yes. Labeling, accessories, packing and carton marking are part of the box build scope and should be specified before the quote.
+
+A: Yes. A pilot build is the usual way to prove the assembly sequence, fixtures and test procedure before production. Unit cost is higher at low volume because setup is spread over fewer units.
+
+**Q: Can you assemble low volumes or a pilot batch?**
+Yes. A pilot build is the usual way to prove the assembly sequence, fixtures and test procedure before production. Unit cost is higher at low volume because setup is spread over fewer units.
+
+A: Yes. The board, housing, wiring and controls can be supplied as one box-build scope, with the supply model and test plan stated in the quote.
+
+**Q: Can you include the PCB and enclosure in one build?**
+Yes. The board, housing, wiring and controls can be supplied as one box-build scope, with the supply model and test plan stated in the quote.
 
 Read next
 
@@ -1808,6 +1876,18 @@ Fabricate, assemble and verify against the approved revision, with the test scop
 
 Pilot build, first-article review and production with the same board and housing design.
 
+### What a project looks like
+
+A typical project starts with a board, a housing concept, or a product requirement. The first review maps the interfaces: connectors to openings, display to window, mounting points to standoffs, and the assembly order to the service access.
+
+From there the work moves in one of two directions. If the files are released, the review checks the board, BOM, housing and test scope before the build. If the product is still open, the same review defines the prototype, the fit check and what has to be settled before tooling.
+
+### How decisions stay connected
+
+- Board and housing: the PCB outline, connector heights and mounting points are checked against the real enclosure, not a brochure drawing.
+- Prototype and tooling: the housing is proven before steel is cut, so a fit change does not become a tool change.
+- Build and test: the test scope is agreed before assembly, so the finished unit is checked against the same revision that was built.
+
 ### Where we are
 
 Our office and production support are in Shenzhen, China. We work in English and can arrange an NDA before files are shared. For contact details, see the contact page.
@@ -1836,6 +1916,16 @@ The review checks that the Gerbers, BOM and placement data agree, that the housi
 - Housing: fit check on the real board, dimensional and cosmetic checks, and a T1 review before tooling changes.
 - Finished unit: functional checks to the agreed procedure, labeling and packing requirements.
 
+### What a check looks like
+
+A check is only useful if it has a revision, a method and a record. The incoming inspection points to the approved part number and revision; the first article points to the drawing; the test record points to the procedure and the pass/fail limits. A result without those references cannot be compared with the next build.
+
+### When something fails
+
+When a check fails, the first step is containment: stop the affected units, identify the revision and the scope, and tell the customer before the next step. The cause is then reviewed against the process, the drawing and the test method, and the corrective action is written down. The build does not continue until the disposition is agreed.
+
+For a recurring issue, the review looks at the process window and the inspection method, not only the individual unit. That is how a fix stays fixed when the next batch runs.
+
 ### Revision and records
 
 A build is only repeatable if the revision is clear. File names, drawings and the assembly record should point to the same revision, and any change should be written down with the reason and the approval. Test results and first-article records are kept with the project so a later build can be compared.
@@ -1845,6 +1935,23 @@ A build is only repeatable if the revision is clear. File names, drawings and th
 Tell us which standard or certification the product has to meet. We confirm what applies to the project and share the relevant documents and test reports when they apply. Material declarations for RoHS or REACH, and any customer-specific acceptance criteria, should be stated before the quote so they can be included in the build and test scope.
 
 The tooling guide and the PCBA guide explain the checks behind the T1 and assembly stages in more detail.
+
+### Quality questions
+
+A: Records are kept for the agreed checks: incoming inspection, first article, assembly inspection and the functional test result. The format and the documents supplied with the build are agreed in the quote.
+
+**Q: Can you provide inspection and test records?**
+Records are kept for the agreed checks: incoming inspection, first article, assembly inspection and the functional test result. The format and the documents supplied with the build are agreed in the quote.
+
+A: Tell us the acceptance standard the product has to meet. We confirm what applies to the project and inspect to the agreed criteria; the standard and class are stated in the build documentation rather than assumed.
+
+**Q: Do you inspect to IPC-A-610?**
+Tell us the acceptance standard the product has to meet. We confirm what applies to the project and inspect to the agreed criteria; the standard and class are stated in the build documentation rather than assumed.
+
+A: The affected units are contained, the revision and scope are identified, and the customer is told before the next step. The cause is reviewed against the process and the inspection method, and the corrective action is recorded.
+
+**Q: What happens when a part or unit fails?**
+The affected units are contained, the revision and scope are identified, and the customer is told before the next step. The cause is reviewed against the process and the inspection method, and the corrective action is recorded.
 
 ### Need a quality plan for your build?
 

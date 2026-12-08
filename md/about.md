@@ -2,7 +2,7 @@
 title: "About PCBMold"
 description: "PCBMold is the manufacturing brand of Shenzhen Xinjiahong Technology Co., Ltd., building custom PCBs, enclosures and finished electronics assemblies."
 url: https://www.pcbmold.com/about.html
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # About PCBMold
@@ -31,6 +31,18 @@ The first step is a review, not a quote: what has to fit, what has to be tested,
 1. **Review** — Read the files, the board, the housing and the assembly sequence together. Flag the decisions that would be expensive later.
 2. **Build** — Fabricate, assemble and verify against the approved revision, with the test scope agreed before the build.
 3. **Release** — Pilot build, first-article review and production with the same board and housing design.
+
+## What a project looks like
+
+A typical project starts with a board, a housing concept, or a product requirement. The first review maps the interfaces: connectors to openings, display to window, mounting points to standoffs, and the assembly order to the service access.
+
+From there the work moves in one of two directions. If the files are released, the review checks the board, BOM, housing and test scope before the build. If the product is still open, the same review defines the prototype, the fit check and what has to be settled before tooling.
+
+## How decisions stay connected
+
+- **Board and housing:** the PCB outline, connector heights and mounting points are checked against the real enclosure, not a brochure drawing.
+- **Prototype and tooling:** the housing is proven before steel is cut, so a fit change does not become a tool change.
+- **Build and test:** the test scope is agreed before assembly, so the finished unit is checked against the same revision that was built.
 
 ## Where we are
 

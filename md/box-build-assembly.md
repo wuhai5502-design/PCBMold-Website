@@ -2,7 +2,7 @@
 title: "Box Build Assembly"
 description: "Box build assembly that integrates the board, housing, wiring, controls and labeling into one tested unit with an agreed acceptance plan."
 url: https://www.pcbmold.com/box-build-assembly.html
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # Box Build Assembly
@@ -12,6 +12,12 @@ Bring the board, enclosure, connectors and cables together with a defined assemb
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=box)
 
 ![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)
+
+## At a glance
+
+- One supplier for board, housing, wiring, labels and the agreed test.
+- Turnkey or consigned parts; the scope is fixed before the pilot build.
+- A documented pilot sets the assembly sequence for repeatable production.
 
 ## One unit, not a box of parts
 
@@ -43,6 +49,24 @@ Four stages, reviewed as one build.
 2. **Pilot build** — Assemble the first units to the drawing, record the sequence and fix any access or fit issues.
 3. **Test** — Run the agreed functional and safety checks, record the results and identify the firmware or configuration.
 4. **Production and packing** — Repeat the approved build, label and pack to the agreed requirement.
+
+## What changes from pilot to production
+
+The pilot proves the assembly sequence, the fixture, the torque values and the test procedure. It is also where the documentation is checked: the drawing, the BOM revision and the work instruction should describe the same build.
+
+Production repeats the approved sequence with the same revision and the agreed test scope. Any change to a part, a fastener, a label or a test limit goes through the same approval path, so the next batch is comparable with the pilot.
+
+## Turnkey, consigned or mixed
+
+The supply model decides who buys the parts, who carries the shortage and who approves a substitute.
+
+| Model | What is included | Who buys the parts | Best for |
+| --- | --- | --- | --- |
+| Turnkey | Board, housing, wiring, test and packing | The assembler | One purchase order and one owner for sourcing |
+| Consigned | Assembly of customer-supplied parts | The customer | An approved vendor list or existing inventory |
+| Mixed | Critical parts consigned, the rest sourced | Split by part | Long-lead or customer-approved parts |
+
+The quote states which parts are included, the approved alternates, and who owns substitution approval.
 
 ## Process and materials
 
@@ -84,6 +108,14 @@ State the version, programming method and configuration. The unit record should 
 ### Can you label and pack the finished units?
 
 Yes. Labeling, accessories, packing and carton marking are part of the box build scope and should be specified before the quote.
+
+### Can you assemble low volumes or a pilot batch?
+
+Yes. A pilot build is the usual way to prove the assembly sequence, fixtures and test procedure before production. Unit cost is higher at low volume because setup is spread over fewer units.
+
+### Can you include the PCB and enclosure in one build?
+
+Yes. The board, housing, wiring and controls can be supplied as one box-build scope, with the supply model and test plan stated in the quote.
 
 Read next
 
