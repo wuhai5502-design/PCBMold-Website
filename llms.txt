@@ -1,7 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides PCB design and layout, fabrication and SMT assembly, enclosure design and mold tooling, and box build assembly, from prototype to production. The site is written in English and is based in Shenzhen, China.
-> Last updated: 2026-12-07
+> Last updated: 2026-12-08
 
 ## Start here
 

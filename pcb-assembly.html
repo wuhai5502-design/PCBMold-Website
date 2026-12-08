@@ -125,8 +125,7 @@
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/og-image.png">
   <meta name="twitter:image:alt" content="Populated PCB assembly with connectors and gold test pads">
   <link rel="alternate" type="text/markdown" href="md/pcb-assembly.md">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "@id": "https://www.pcbmold.com/pcb-assembly.html#faq",
@@ -170,10 +169,33 @@
     "@type": "Answer",
     "text": "Yes. The same files can be used for a prototype, a pilot build and production. The assembly process and test coverage are matched to the stage and quantity."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "What layer count and materials can you review?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For the first review, 1–12 layers with 2–6 most common, standard FR-4 or high-Tg laminate around 130–180°C. These are industry-common ranges, not a published limit; the final stack-up is confirmed against the files and the quote."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which surface finish should I choose?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Lead-free HASL is economical and robust for coarser pitch; ENIG gives a flat pad for fine pitch and long storage; OSP is low cost but has a shorter shelf life. Choose with the assembly process and pad geometry, not only the finish name."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if my board is outside the typical range?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Send the files and the requirement. The table is a first-review guide, not a rejection rule; the actual stack-up, copper, finish and test scope are confirmed for the project."
+   }
   }
  ]
-}
-</script>
+}</script>
 </head><body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
       <header class="site-header"><div class="container header-inner">
@@ -202,6 +224,27 @@
     <p class="timing-note"><strong>Typical timing:</strong> about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.</p>
   </div>
 </section>
+<section class="container section" id="typical-range">
+  <div class="section-heading">
+    <h2>Typical range for the first review</h2>
+    <p>Industry-common ranges we use to check a design. They are a starting point, not a published capability limit; the final stack-up and test scope are confirmed against your files and the quote.</p>
+  </div>
+  <div class="table-scroll data-table-wrap">
+    <table class="data-table">
+      <thead><tr><th>Item</th><th>Typical range for review</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Item">Layers</td><td data-label="Typical range for review">1–12; 2–6 most common</td><td data-label="Why it matters">Routing, return paths and cost; higher counts are reviewed per project.</td></tr>
+        <tr><td data-label="Item">Base material</td><td data-label="Typical range for review">FR-4 standard and high-Tg (Tg around 130–180°C)</td><td data-label="Why it matters">Reflow exposure, thermal cycling and environment; compare the datasheet.</td></tr>
+        <tr><td data-label="Item">Copper</td><td data-label="Typical range for review">1 oz (35 µm) standard; 2 oz for current and thermal</td><td data-label="Why it matters">Current capacity vs etch resolution; heavier copper is reviewed.</td></tr>
+        <tr><td data-label="Item">Finish</td><td data-label="Typical range for review">Lead-free HASL, ENIG, OSP</td><td data-label="Why it matters">Pad flatness, shelf life, fine pitch and the assembly process.</td></tr>
+        <tr><td data-label="Item">Thickness</td><td data-label="Typical range for review">0.8–2.0 mm common</td><td data-label="Why it matters">Connector height, stiffness and card or cage fit.</td></tr>
+        <tr><td data-label="Item">Assembly</td><td data-label="Typical range for review">SMT 0603/0402 and fine-pitch; through-hole and BGA per project</td><td data-label="Why it matters">Stencil, placement, inspection and rework.</td></tr>
+        <tr><td data-label="Item">Test</td><td data-label="Typical range for review">Visual, AOI, X-ray, ICT or functional test as required</td><td data-label="Why it matters">The test scope follows the risk and the product stage.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="field-note">Typical industry ranges for the first review. They are not a guarantee of every combination; confirm the final stack-up, finish and test scope in the quote.</p>
+</section>
 <section class="section service-details"><div class="container">
   <div class="section-heading"><h2>Review points</h2></div>
   <div class="detail-grid"><article><h3>PCB design and layout</h3><p>Schematic capture, stack-up, placement and routing, with a DFM review before the files are released.</p></article><article><h3>Fabrication and sourcing</h3><p>Review board dimensions, fabrication notes, copper stack-up, finish, BOM and whether parts are sourced or consigned.</p></article><article><h3>SMT assembly and test</h3><p>Stencil, paste, SMT and through-hole assembly, inspection and functional test to the agreed procedure.</p></article></div>
@@ -210,9 +253,39 @@
   <div class="section-heading"><h2>How a project runs</h2><p>Five stages, reviewed as one build.</p></div>
   <ol class="build-steps"><li><span class="build-step-num">01</span><div><h3>Design and layout</h3><p>Schematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.</p></div></li><li><span class="build-step-num">02</span><div><h3>DFM and file review</h3><p>Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.</p></div></li><li><span class="build-step-num">03</span><div><h3>Fabrication and sourcing</h3><p>Release the approved board and review part availability, alternates and the assembly plan.</p></div></li><li><span class="build-step-num">04</span><div><h3>Assembly</h3><p>Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.</p></div></li><li><span class="build-step-num">05</span><div><h3>Inspection and test</h3><p>AOI and X-ray where needed, then functional test to the agreed procedure and packing.</p></div></li></ol>
 </section>
+<section class="container section files-section">
+  <div>
+    <h2>What we check before release</h2>
+    <p>The file review is where most expensive surprises are removed: an outline that ignores the housing, a panel that will not assemble, or a BOM that cannot be sourced.</p>
+    <a class="text-link" href="pcb-assembly-files.html">PCB assembly files checklist <span class="arrow" aria-hidden="true">&rarr;</span></a>
+  </div>
+  <ul class="check-list">
+    <li>Stack-up, drill data, solder mask, silkscreen and board outline</li>
+    <li>Trace, space, annular ring and copper balance</li>
+    <li>Panel, fiducials, tooling holes and breakaway method</li>
+    <li>BOM, reference designators, DNP lines and approved alternates</li>
+    <li>Connector positions and board outline against the housing</li>
+    <li>Test points, programming access and the agreed test scope</li>
+  </ul>
+</section>
 <section class="container section service-specs">
   <div class="section-heading"><h2>Process and materials</h2><p>Confirmed against the files and the product stage before quoting.</p></div>
   <ul class="check-list"><li>Schematic, stack-up, placement and routing review</li><li>Rigid PCBs from single-sided to multilayer, reviewed against the files</li><li>FR-4 and higher-Tg laminates; ENIG, HASL or OSP finish as specified</li><li>SMT and through-hole assembly; turnkey or consigned parts</li><li>Board outline and panel reviewed against the enclosure and assembly</li><li>AOI, X-ray for hidden joints and functional test where the project requires it</li></ul>
+</section>
+<section class="container section files-section">
+  <div>
+    <h2>How the build is inspected</h2>
+    <p>Inspection follows the risk. A simple board may need visual and AOI checks; a fine-pitch or BGA assembly may add X-ray and functional test.</p>
+    <a class="text-link" href="quality.html">Quality and inspection process <span class="arrow" aria-hidden="true">&rarr;</span></a>
+  </div>
+  <ul class="check-list">
+    <li>Incoming bare board and component checks against the approved revision</li>
+    <li>Paste, placement and reflow checks; AOI after assembly</li>
+    <li>X-ray for BGA, QFN and other hidden joints where required</li>
+    <li>ICT or functional test to a written procedure, with pass/fail limits</li>
+    <li>Visual and packing checks before release</li>
+    <li>Test records kept with the build revision</li>
+  </ul>
 </section>
 <section class="container section files-section">
   <div><h2>Files for a PCB quote</h2><p>Send the files you have; we will confirm what is missing before the quote.</p><a class="text-link" href="request-a-quote.html?service=pcb">Send your project details <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
@@ -220,7 +293,7 @@
 </section>
 <section class="container section faq-section">
   <div><h2>Questions about this service</h2><p>Short answers before you send the files.</p></div>
-  <div class="faq-list"><details><summary>Can you design the PCB as well as build it?</summary><p>Yes. We can start from a schematic or a product requirement and work through stack-up, placement, routing and DFM before fabrication. If the design already exists, we review it against the enclosure and the assembly plan instead.</p></details><details><summary>Can you assemble a board with parts I supply?</summary><p>Yes. Consigned parts are checked on arrival for part number, packaging and condition. Any substitution still needs approval, and the BOM should list the approved manufacturer part numbers.</p></details><details><summary>Do you review the BOM and placement file?</summary><p>Yes. The BOM, pick-and-place data and assembly drawing are checked against each other before quoting. Missing reference designators, DNP lines or approved alternates are flagged early.</p></details><details><summary>How is testing defined?</summary><p>Agree the test scope before the build: visual and AOI inspection, X-ray where hidden joints need it, and functional test to a written procedure. Test points and pass/fail limits are part of that review.</p></details><details><summary>Can you support both prototype and production quantities?</summary><p>Yes. The same files can be used for a prototype, a pilot build and production. The assembly process and test coverage are matched to the stage and quantity.</p></details></div>
+  <div class="faq-list"><details><summary>Can you design the PCB as well as build it?</summary><p>Yes. We can start from a schematic or a product requirement and work through stack-up, placement, routing and DFM before fabrication. If the design already exists, we review it against the enclosure and the assembly plan instead.</p></details><details><summary>Can you assemble a board with parts I supply?</summary><p>Yes. Consigned parts are checked on arrival for part number, packaging and condition. Any substitution still needs approval, and the BOM should list the approved manufacturer part numbers.</p></details><details><summary>Do you review the BOM and placement file?</summary><p>Yes. The BOM, pick-and-place data and assembly drawing are checked against each other before quoting. Missing reference designators, DNP lines or approved alternates are flagged early.</p></details><details><summary>How is testing defined?</summary><p>Agree the test scope before the build: visual and AOI inspection, X-ray where hidden joints need it, and functional test to a written procedure. Test points and pass/fail limits are part of that review.</p></details><details><summary>Can you support both prototype and production quantities?</summary><p>Yes. The same files can be used for a prototype, a pilot build and production. The assembly process and test coverage are matched to the stage and quantity.</p></details><details><summary>What layer count and materials can you review?</summary><p>For the first review, 1–12 layers with 2–6 most common, standard FR-4 or high-Tg laminate around 130–180°C. These are industry-common ranges, not a published limit; the final stack-up is confirmed against the files and the quote.</p></details><details><summary>Which surface finish should I choose?</summary><p>Lead-free HASL is economical and robust for coarser pitch; ENIG gives a flat pad for fine pitch and long storage; OSP is low cost but has a shorter shelf life. Choose with the assembly process and pad geometry, not only the finish name.</p></details><details><summary>What if my board is outside the typical range?</summary><p>Send the files and the requirement. The table is a first-review guide, not a rejection rule; the actual stack-up, copper, finish and test scope are confirmed for the project.</p></details></div>
 </section>
 <section class="container section series-callout">
   <div>
