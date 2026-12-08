@@ -2,12 +2,20 @@
 title: "News"
 description: "Read PCBMold news on OEM and ODM electronics manufacturing, from schematic and PCB to enclosure, assembly and delivery."
 url: https://www.pcbmold.com/news.html
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # News
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
+
+## Topics on this page
+
+The notes fall into three groups: manufacturing decisions, project build notes, and updates to the engineering guides. They are written for a product team that has to choose a process, a material or a test scope, not for a general news feed.
+
+- **Engineering decisions:** sensor windows, seals, thermal paths, materials and tooling.
+- **Build notes:** how a board, housing and assembly came together in a real project.
+- **Guide updates:** new comparisons for cost, lead time, MOQ and terms.
 
 [![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png) 2026-12-07 Biometric Tablets: The Sensor Window Is a System Decision Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out. →](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
 
