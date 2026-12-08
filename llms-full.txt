@@ -1429,9 +1429,24 @@ Source: https://www.pcbmold.com/compact-iot-controller.html
 
 A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
 
+### At a glance
+
+- Board outline, connector openings and a two-part housing reviewed as one assembly.
+- A physical fit sample checks lid closure, connector insertion and service access before tooling.
+- Scope can include PCB, enclosure, prototype, tooling and the agreed functional check.
+
 ### Project brief
 
-This project shows the engineering review used for a compact connected device. The images show the board, internal mounting points and finished enclosure.
+This project shows the engineering review used for a compact connected device. The board, the connector openings and the two-part housing are planned together, so the unit can be assembled and serviced without forcing the board into a finished shell.
+
+The case is intentionally small: a controller, its mounting points and a lid. That makes the interfaces easy to see, and the same review scales to a larger enclosure with more connectors, a display or a seal.
+
+### Constraints that shaped the design
+
+- Board outline: the PCB has to sit on the standoffs without touching the walls or the lid.
+- Connector height: the opening is checked against the populated board, not the bare outline.
+- Service access: the lid and fasteners have to allow the board to be reached after assembly.
+- Assembly order: the board, connector and lid are installed in an order that can be repeated.
 
 ### Board and enclosure fit
 
@@ -1439,25 +1454,46 @@ This project shows the engineering review used for a compact connected device. T
 - Align the connector opening with the populated board and check clearance around the mating plug.
 - Review how the lid, fasteners and seal are assembled and whether the board remains serviceable.
 
+### Assembly sequence
+
+1. Inspect the board, housing and hardware against the approved revision.
+1. Install the board on the standoffs and check the connector alignment.
+1. Route any cable or wiring clear of the lid and fastener paths.
+1. Close the housing, check the split line and tighten the fasteners.
+1. Run the agreed functional check and pack the unit.
+
 ### Prototype checks
 
 Build a fit sample using the intended connectors and mounting hardware. Check lid closure, connector insertion and assembly order. If the device requires environmental or functional testing, define the test conditions with the customer before releasing tooling.
 
-### Quotation scope
+The first sample is also the point to check the small things that a drawing hides: a connector latch that is hard to reach, a cable that sits under a screw, or a lid that needs to be flexed to close.
 
-A quotation for a project like this can cover board fabrication and assembly, prototype housings, tooling, final assembly and the agreed test procedure.
+### From prototype to production
 
-### Enclosure and mounting
+A printed or machined housing is enough to prove the fit and the assembly order. Once the design is stable, the same geometry can move to production tooling; the tooling scope, finish and pilot quantity are confirmed in the quote.
 
-The housing is a two-part enclosure with internal standoffs and four corner fixing points. The PCB is located from the mounting features, and the connector openings are checked against the populated board rather than the bare outline. The lid and base are planned together so the board stays accessible during assembly and service.
-
-### Assembly and checks
-
-The build path runs from board fabrication and SMT assembly to housing preparation, board installation, connector fit and final closure. The checks cover lid closure, connector insertion, the assembly order and the functions agreed with the customer. Any environmental or functional test is defined before tooling is released.
+The production build uses the approved board revision, the same housing design and a documented assembly sequence. Any change to a connector, a standoff or a fastener is reviewed against the housing before the next batch.
 
 ### What the project shows
 
 A compact controller is a good example of why the board and housing should be reviewed together: the connector height, the mounting points and the lid clearance all affect each other. See the enclosure service, the process guide and the box build service for the same sequence.
+
+### Questions about a similar build
+
+A: Yes. The scope can include PCB fabrication and assembly, enclosure design or tooling, prototype housings and final assembly. The test scope is agreed before the build.
+
+**Q: Can you build a similar connected controller?**
+Yes. The scope can include PCB fabrication and assembly, enclosure design or tooling, prototype housings and final assembly. The test scope is agreed before the build.
+
+A: Yes. Send the board files or STEP, the housing model or drawings, the connector and cable details, and the target quantity. The review checks the interfaces before quoting.
+
+**Q: Can you work from our existing PCB and enclosure?**
+Yes. Send the board files or STEP, the housing model or drawings, the connector and cable details, and the target quantity. The review checks the interfaces before quoting.
+
+A: Gerbers and BOM for the board, a STEP model or drawing for the housing, connector and cable specifications, the quantity and the acceptance test. If the housing does not exist, a board STEP and the connector envelope are enough to start.
+
+**Q: What files are needed to quote?**
+Gerbers and BOM for the board, a STEP model or drawing for the housing, connector and cable specifications, the quantity and the acceptance test. If the housing does not exist, a board STEP and the connector envelope are enough to start.
 
 ### Planning a connected controller?
 
@@ -1552,36 +1588,92 @@ A compact USB fingerprint capture unit with a custom housing, sensor window, pop
 
 _Finished USB fingerprint reader with a compact housing and cable exit._
 
+### At a glance
+
+- One finished unit: sensor window, populated board, two-part housing and cable.
+- The window, cable exit and board standoffs are fixed before tooling.
+- Scope can include PCB, enclosure, assembly and the agreed functional check.
+
 ### Product overview
 
-This USB fingerprint reader combines a fingerprint sensor window, a populated control board and a compact two-part housing in one finished unit. The housing is shaped around the board and sensor opening, with the cable exiting from the side for simple desktop or embedded installation.
+This USB fingerprint reader combines a fingerprint sensor window, a populated control board and a compact two-part housing in one finished unit. The housing is shaped around the board and the sensor opening, with the cable exiting from the side for desktop or embedded installation.
 
-### Board and housing integration
+The build is a useful example of an interface-driven product: the sensor window, the board mounting and the cable exit all have to agree before the housing is released. The same review applies whether the unit is a standalone reader or part of a larger access-control product.
 
-- The PCB is mounted on internal standoffs with four corner fixing points.
-- The sensor window is aligned with the opening in the top housing.
-- The cable enters through a side opening and connects to the board with a plug connector.
-- The upper shell and base are planned together so the board stays accessible during assembly and service.
+### What the unit includes
+
+- Populated control board with the sensor and connector interface.
+- Sensor window and top housing with the matching opening.
+- Lower housing, standoffs and fasteners.
+- Cable assembly with a plug connector and a side exit.
+
+### Design points that decide the build
+
+These are the interfaces to settle before a prototype or a tool is released. The exact values depend on the sensor module and the housing design.
+
+| Interface | What to confirm | Why it matters |
+| --- | --- | --- |
+| Sensor window | Opening size, window material, flush or recessed fit, cleaning method | Capture area, alignment and wear at the finger contact point |
+| Top and bottom housing | Wall thickness, draft, split line, standoffs and fastener type | Closure, service access and repeatable assembly |
+| Cable exit | Connector type, bend radius, strain relief and cable length | Continuity, pull-out resistance and routing in the final product |
+| Board mounting | Hole pattern, component heights and connector access | Clearance, fit and the order of assembly |
+| Finish | Texture, color, logo and expected wear | Appearance, grip and how the unit reads in use |
 
 ### Assembly path
 
-The build path runs from PCB fabrication and component assembly to housing preparation, sensor placement, board installation, fastening and final check. The exploded view shows how the parts fit: top housing, sensor window, populated PCB and lower housing.
+The build path runs from PCB fabrication and component assembly to housing preparation, sensor placement, board installation, cable routing, fastening and the final check.
+
+1. Inspect the populated board and the housing parts against the approved revision.
+1. Fit the sensor window and check alignment with the opening.
+1. Install the board on the standoffs and route the cable through the side exit.
+1. Close the housing, check the split line and confirm the connector is fully seated.
+1. Run the agreed functional check and pack the finished unit.
+
+### Customization and tooling
+
+Changes are easiest before the housing design is frozen. The useful question is not only what can be changed, but what the change does to the tool, the fit and the assembly order.
+
+- Housing color, texture and logo treatment.
+- Cable length, connector and exit direction.
+- LED, button or opening for a user control.
+- Labeling, accessories and retail or bulk packing.
+Prototype housings can be printed or machined for a fit check. Production tooling is quoted after the design is stable; the final finish and tooling scope are confirmed in the quote.
+
+### Testing and acceptance
+
+The test scope follows the product. For a reader, the usual checks cover the interfaces that can fail in assembly, not only the electronics.
+
+- Sensor window alignment, cleanliness and seating.
+- Cable continuity and a pull check on the exit.
+- Housing closure, split line and fastener check.
+- Functional capture check to the customer's procedure.
+- Cosmetic and packing check before release.
 
 ### Supported project scope
 
 A project like this can include PCB layout support, board fabrication and SMT assembly, custom enclosure design, prototype fit checks, tooling, box build and finished unit delivery. If you already have approved files, manufacturing can start from those files directly.
 
-### Sensor window and housing
+### Questions about this build
 
-The sensor window is aligned with the opening in the top housing, and the board is held on internal standoffs with four corner fixing points. The two housing halves are designed together so the window, the board and the cable exit stay in the same relationship after assembly.
+A: Yes. Send the sensor module drawing, the board STEP or Gerbers, the connector and cable requirements, and the housing envelope. The review checks the window, mounting and cable exit before quoting.
 
-### Cable and assembly
+**Q: Can you build around our sensor module and board?**
+Yes. Send the sensor module drawing, the board STEP or Gerbers, the connector and cable requirements, and the housing envelope. The review checks the window, mounting and cable exit before quoting.
 
-The cable enters through a side opening and connects to the board with a plug connector. The assembly sequence covers board installation, sensor placement, cable routing and final closure. The connector and cable bend are checked on a physical sample before the housing design is released.
+A: Yes, subject to the tooling and the stage. Color, texture, logo, cable length, connector and packing are reviewed together because a change to one can affect the housing opening or the assembly order.
 
-### Checks before delivery
+**Q: Can you customize the housing, cable and logo?**
+Yes, subject to the tooling and the stage. Color, texture, logo, cable length, connector and packing are reviewed together because a change to one can affect the housing opening or the assembly order.
 
-The finished unit is checked for sensor alignment, cable continuity, housing closure and the functions agreed for the project. The enclosure checklist covers the fit points, and the PCB assembly service covers the board build.
+A: The build covers the hardware, housing, cable and agreed functional check. The sensor driver, SDK and host software normally come from the sensor module supplier; the interface and test method should be defined before the build starts.
+
+**Q: Do you provide the software or SDK?**
+The build covers the hardware, housing, cable and agreed functional check. The sensor driver, SDK and host software normally come from the sensor module supplier; the interface and test method should be defined before the build starts.
+
+A: Board files or a STEP model, the sensor module drawing, the connector and cable specification, the housing requirement, the target quantity and the acceptance test. If the housing does not exist yet, a board STEP and clear photos are enough for the first review.
+
+**Q: What files are needed to start?**
+Board files or a STEP model, the sensor module drawing, the connector and cable specification, the housing requirement, the target quantity and the acceptance test. If the housing does not exist yet, a board STEP and clear photos are enough for the first review.
 
 _Exploded view of the housing, sensor window, populated PCB and base._
 

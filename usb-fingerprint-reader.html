@@ -89,6 +89,47 @@
   <meta name="twitter:image" content="https://www.pcbmold.com/assets/images/og-image.png">
   <meta name="twitter:image:alt" content="USB fingerprint reader with compact housing, sensor window and cable">
   <link rel="alternate" type="text/markdown" href="md/usb-fingerprint-reader.md">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://www.pcbmold.com/usb-fingerprint-reader.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can you build around our sensor module and board?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Send the sensor module drawing, the board STEP or Gerbers, the connector and cable requirements, and the housing envelope. The review checks the window, mounting and cable exit before quoting."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you customize the housing, cable and logo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, subject to the tooling and the stage. Color, texture, logo, cable length, connector and packing are reviewed together because a change to one can affect the housing opening or the assembly order."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you provide the software or SDK?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The build covers the hardware, housing, cable and agreed functional check. The sensor driver, SDK and host software normally come from the sensor module supplier; the interface and test method should be defined before the build starts."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What files are needed to start?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Board files or a STEP model, the sensor module drawing, the connector and cable specification, the housing requirement, the target quantity and the acceptance test. If the housing does not exist yet, a board STEP and clear photos are enough for the first review."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body class="public-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -106,35 +147,85 @@
     <header class="article-header">
       <h1>USB Fingerprint Reader</h1>
       <p>A compact USB fingerprint capture unit with a custom housing, sensor window, populated PCB and cable assembly.</p>
-    <p class="article-meta">Last updated: December 2, 2026 · PCBMold</p></header>
+    <p class="article-meta">Last updated: December 8, 2026 · PCBMold</p></header>
     <figure class="article-media product-media">
       <img src="assets/images/usb-fingerprint-reader-480.webp" srcset="assets/images/usb-fingerprint-reader-320.webp 320w, assets/images/usb-fingerprint-reader-480.webp 480w, assets/images/usb-fingerprint-reader-598.webp 598w" sizes="(max-width: 720px) calc(100vw - 44px), 596px" alt="Finished USB fingerprint reader with a compact square housing and cable" width="596" height="480" fetchpriority="high">
       <figcaption>Finished USB fingerprint reader with a compact housing and cable exit.</figcaption>
     </figure>
     <div class="article-body">
+      <div class="key-takeaways"><h2>At a glance</h2><ul>
+        <li>One finished unit: sensor window, populated board, two-part housing and cable.</li>
+        <li>The window, cable exit and board standoffs are fixed before tooling.</li>
+        <li>Scope can include PCB, enclosure, assembly and the agreed functional check.</li>
+      </ul></div>
       <h2>Product overview</h2>
-      <p>This USB fingerprint reader combines a fingerprint sensor window, a populated control board and a compact two-part housing in one finished unit. The housing is shaped around the board and sensor opening, with the cable exiting from the side for simple desktop or embedded installation.</p>
+      <p>This USB fingerprint reader combines a fingerprint sensor window, a populated control board and a compact two-part housing in one finished unit. The housing is shaped around the board and the sensor opening, with the cable exiting from the side for desktop or embedded installation.</p>
+      <p>The build is a useful example of an interface-driven product: the sensor window, the board mounting and the cable exit all have to agree before the housing is released. The same review applies whether the unit is a standalone reader or part of a larger access-control product.</p>
 
-      <h2>Board and housing integration</h2>
+      <h2>What the unit includes</h2>
       <ul>
-        <li>The PCB is mounted on internal standoffs with four corner fixing points.</li>
-        <li>The sensor window is aligned with the opening in the top housing.</li>
-        <li>The cable enters through a side opening and connects to the board with a plug connector.</li>
-        <li>The upper shell and base are planned together so the board stays accessible during assembly and service.</li>
+        <li>Populated control board with the sensor and connector interface.</li>
+        <li>Sensor window and top housing with the matching opening.</li>
+        <li>Lower housing, standoffs and fasteners.</li>
+        <li>Cable assembly with a plug connector and a side exit.</li>
       </ul>
 
+      <h2>Design points that decide the build</h2>
+      <p>These are the interfaces to settle before a prototype or a tool is released. The exact values depend on the sensor module and the housing design.</p>
+      <div class="table-scroll data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Interface</th><th>What to confirm</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Interface">Sensor window</td><td data-label="What to confirm">Opening size, window material, flush or recessed fit, cleaning method</td><td data-label="Why it matters">Capture area, alignment and wear at the finger contact point</td></tr>
+            <tr><td data-label="Interface">Top and bottom housing</td><td data-label="What to confirm">Wall thickness, draft, split line, standoffs and fastener type</td><td data-label="Why it matters">Closure, service access and repeatable assembly</td></tr>
+            <tr><td data-label="Interface">Cable exit</td><td data-label="What to confirm">Connector type, bend radius, strain relief and cable length</td><td data-label="Why it matters">Continuity, pull-out resistance and routing in the final product</td></tr>
+            <tr><td data-label="Interface">Board mounting</td><td data-label="What to confirm">Hole pattern, component heights and connector access</td><td data-label="Why it matters">Clearance, fit and the order of assembly</td></tr>
+            <tr><td data-label="Interface">Finish</td><td data-label="What to confirm">Texture, color, logo and expected wear</td><td data-label="Why it matters">Appearance, grip and how the unit reads in use</td></tr>
+          </tbody>
+        </table>
+      </div>
+
       <h2>Assembly path</h2>
-      <p>The build path runs from PCB fabrication and component assembly to housing preparation, sensor placement, board installation, fastening and final check. The exploded view shows how the parts fit: top housing, sensor window, populated PCB and lower housing.</p>
+      <p>The build path runs from PCB fabrication and component assembly to housing preparation, sensor placement, board installation, cable routing, fastening and the final check.</p>
+      <ol>
+        <li>Inspect the populated board and the housing parts against the approved revision.</li>
+        <li>Fit the sensor window and check alignment with the opening.</li>
+        <li>Install the board on the standoffs and route the cable through the side exit.</li>
+        <li>Close the housing, check the split line and confirm the connector is fully seated.</li>
+        <li>Run the agreed functional check and pack the finished unit.</li>
+      </ol>
+
+      <h2>Customization and tooling</h2>
+      <p>Changes are easiest before the housing design is frozen. The useful question is not only what can be changed, but what the change does to the tool, the fit and the assembly order.</p>
+      <ul>
+        <li>Housing color, texture and logo treatment.</li>
+        <li>Cable length, connector and exit direction.</li>
+        <li>LED, button or opening for a user control.</li>
+        <li>Labeling, accessories and retail or bulk packing.</li>
+      </ul>
+      <p>Prototype housings can be printed or machined for a fit check. Production tooling is quoted after the design is stable; the final finish and tooling scope are confirmed in the quote.</p>
+
+      <h2>Testing and acceptance</h2>
+      <p>The test scope follows the product. For a reader, the usual checks cover the interfaces that can fail in assembly, not only the electronics.</p>
+      <ul>
+        <li>Sensor window alignment, cleanliness and seating.</li>
+        <li>Cable continuity and a pull check on the exit.</li>
+        <li>Housing closure, split line and fastener check.</li>
+        <li>Functional capture check to the customer's procedure.</li>
+        <li>Cosmetic and packing check before release.</li>
+      </ul>
 
       <h2>Supported project scope</h2>
       <p>A project like this can include PCB layout support, board fabrication and SMT assembly, custom enclosure design, prototype fit checks, tooling, box build and finished unit delivery. If you already have approved files, manufacturing can start from those files directly.</p>
-      <h2>Sensor window and housing</h2>
-      <p>The sensor window is aligned with the opening in the top housing, and the board is held on internal standoffs with four corner fixing points. The two housing halves are designed together so the window, the board and the cable exit stay in the same relationship after assembly.</p>
-      <h2>Cable and assembly</h2>
-      <p>The cable enters through a side opening and connects to the board with a plug connector. The assembly sequence covers board installation, sensor placement, cable routing and final closure. The connector and cable bend are checked on a physical sample before the housing design is released.</p>
-      <h2>Checks before delivery</h2>
-      <p>The finished unit is checked for sensor alignment, cable continuity, housing closure and the functions agreed for the project. The <a href="design-enclosure-for-existing-pcb.html">enclosure checklist</a> covers the fit points, and the <a href="pcb-assembly.html">PCB assembly service</a> covers the board build.</p>
-    </div>
+
+      <h2>Questions about this build</h2>
+      <div class="faq-list">
+        <details><summary>Can you build around our sensor module and board?</summary><p>Yes. Send the sensor module drawing, the board STEP or Gerbers, the connector and cable requirements, and the housing envelope. The review checks the window, mounting and cable exit before quoting.</p></details>
+        <details><summary>Can you customize the housing, cable and logo?</summary><p>Yes, subject to the tooling and the stage. Color, texture, logo, cable length, connector and packing are reviewed together because a change to one can affect the housing opening or the assembly order.</p></details>
+        <details><summary>Do you provide the software or SDK?</summary><p>The build covers the hardware, housing, cable and agreed functional check. The sensor driver, SDK and host software normally come from the sensor module supplier; the interface and test method should be defined before the build starts.</p></details>
+        <details><summary>What files are needed to start?</summary><p>Board files or a STEP model, the sensor module drawing, the connector and cable specification, the housing requirement, the target quantity and the acceptance test. If the housing does not exist yet, a board STEP and clear photos are enough for the first review.</p></details>
+      </div>
+</div>
     <figure class="article-media product-media">
       <picture><source type="image/webp" srcset="assets/images/usb-fingerprint-reader-exploded-480.webp 480w, assets/images/usb-fingerprint-reader-exploded-800.webp 800w, assets/images/usb-fingerprint-reader-exploded-1080.webp 1080w" sizes="(max-width: 900px) calc(100vw - 44px), 920px"><img src="assets/images/usb-fingerprint-reader-exploded-800.jpg" srcset="assets/images/usb-fingerprint-reader-exploded-800.jpg 800w, assets/images/usb-fingerprint-reader-exploded-1080.jpg 1080w" sizes="(max-width: 900px) calc(100vw - 44px), 920px" alt="Exploded view showing the USB fingerprint reader housing, sensor window, populated PCB and base" width="1080" height="810" loading="lazy" decoding="async"></picture>
       <figcaption>Exploded view of the housing, sensor window, populated PCB and base.</figcaption>
