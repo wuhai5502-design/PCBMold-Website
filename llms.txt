@@ -1,7 +1,7 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides PCB design and layout, fabrication and SMT assembly, enclosure design and mold tooling, and box build assembly, from prototype to production. The site is written in English and is based in Shenzhen, China.
-> Last updated: 2026-12-08
+> Last updated: 2026-12-11
 
 ## Start here
 
@@ -9,7 +9,7 @@
 - [Capabilities](https://www.pcbmold.com/#capabilities): PCB fabrication and assembly, custom enclosures and box build assembly.
 - [OEM / ODM support](https://www.pcbmold.com/#oem-odm): build to released files, or develop a product from a new requirement.
 - [Project cases](https://www.pcbmold.com/project-cases.html): three finished examples with board, housing and assembly.
-- [Engineering guides](https://www.pcbmold.com/engineering-guides.html): six articles on fabrication, assembly, tooling and enclosure fit.
+- [Engineering guides](https://www.pcbmold.com/engineering-guides.html): thirteen articles on fabrication, assembly, tooling and enclosure fit.
 
 ## Capabilities
 
@@ -54,6 +54,8 @@ Three parts that follow one board from fabrication to assembly and the tool.
 
 ## News
 
+- [Low-volume turnkey PCBA and enclosure: a pilot checklist](https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html): supply model, DFM, fit sample, tooling, test and quote inputs.
+- [PCB assembly test plan: AOI, X-ray, ICT and functional test](https://www.pcbmold.com/news-pcb-assembly-test-plan.html): matching test coverage to failure modes and product stage.
 - [Biometric tablets: the sensor window decision](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html): fingerprint, iris and face windows as an optical, sealing and board problem.
 - [Rugged biometric tablets: five decisions before tooling](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html): ingress, drop and mount, thermal path, sensor service and the test plan.
 - [New decision guides: cost, timing, materials and terms](https://www.pcbmold.com/news-decision-guides.html): four guides on cost, lead time and MOQ, materials, and the project vocabulary.

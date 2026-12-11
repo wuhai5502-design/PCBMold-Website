@@ -2,7 +2,7 @@
 title: "News"
 description: "Read PCBMold news on OEM and ODM electronics manufacturing, from schematic and PCB to enclosure, assembly and delivery."
 url: https://www.pcbmold.com/news.html
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # News
@@ -16,6 +16,10 @@ The notes fall into three groups: manufacturing decisions, project build notes, 
 - **Engineering decisions:** sensor windows, seals, thermal paths, materials and tooling.
 - **Build notes:** how a board, housing and assembly came together in a real project.
 - **Guide updates:** new comparisons for cost, lead time, MOQ and terms.
+
+[![Pilot build with a PCB, custom enclosure and assembled controller](https://www.pcbmold.com/assets/images/box-build-800.webp) 2026-12-11 Low-Volume Turnkey PCBA and Enclosure: A Pilot Build Checklist Supply model, DFM, a physical fit sample, tooling and the test scope for a pilot build. →](https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html)
+
+[![Populated PCB with connectors and test points](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp) 2026-12-11 PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test Match the test to the failure mode and the product stage, then write the limits and records. →](https://www.pcbmold.com/news-pcb-assembly-test-plan.html)
 
 [![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png) 2026-12-07 Biometric Tablets: The Sensor Window Is a System Decision Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out. →](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
 

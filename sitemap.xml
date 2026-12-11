@@ -16,7 +16,7 @@
   <url><loc>https://www.pcbmold.com/compact-iot-controller.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.pcbmold.com/contact-card-reader.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.pcbmold.com/usb-fingerprint-reader.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.pcbmold.com/news.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.pcbmold.com/news.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.pcbmold.com/news-dual-interface-reader.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.pcbmold.com/news-manufacturing-series.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.pcbmold.com/news-full-process-solution.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -35,4 +35,6 @@
   <url><loc>https://www.pcbmold.com/quality.html</loc><lastmod>2026-12-08</lastmod><priority>0.4</priority></url>
   <url><loc>https://www.pcbmold.com/contact.html</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
   <url><loc>https://www.pcbmold.com/privacy.html</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+<url><loc>https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://www.pcbmold.com/news-pcb-assembly-test-plan.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>

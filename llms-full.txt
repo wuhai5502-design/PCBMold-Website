@@ -1,5 +1,5 @@
 # PCBMold full content
-> Last updated: 2026-12-01
+> Last updated: 2026-12-11
 > Source: https://www.pcbmold.com/
 
 ## Custom PCBs, Enclosures and Assembly
@@ -1753,6 +1753,14 @@ The notes fall into three groups: manufacturing decisions, project build notes, 
 - Build notes: how a board, housing and assembly came together in a real project.
 - Guide updates: new comparisons for cost, lead time, MOQ and terms.
 
+### Low-Volume Turnkey PCBA and Enclosure: A Pilot Build Checklist
+
+Supply model, DFM, a physical fit sample, tooling and the test scope for a pilot build.
+
+### PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test
+
+Match the test to the failure mode and the product stage, then write the limits and records.
+
 ### Biometric Tablets: The Sensor Window Is a System Decision
 
 Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out.
@@ -1788,6 +1796,193 @@ The engineering guides cover the technical decisions behind these projects: encl
 - Fitting a housing to an existing board
 - Choosing a prototype or production process
 - Preparing fabrication and assembly files
+
+## Low-Volume Turnkey PCBA and Enclosure: A Pilot Build Checklist
+Source: https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html
+
+Build note
+
+A pilot-build checklist for low-volume turnkey PCBA with a custom enclosure: supply model, DFM, fit sample, tooling, test and quote inputs.
+
+_Assembled controller with its PCB and custom enclosure_
+
+### At a glance
+
+- Low-volume turnkey means one supplier for board, parts, housing, assembly and the agreed test.
+- The pilot should prove fit, assembly order and test coverage before tooling or volume.
+- Quote the supply model, tooling and test scope separately so quotes are comparable.
+Low-volume turnkey PCBA is not a smaller version of mass production. At 20, 50 or 200 units, the expensive decisions are setup decisions: who buys the parts, whether the housing is printed or molded, how the pilot is tested, and which revision is released.
+
+The build can be small and still be a real product. The goal of the pilot is not to hit a unit price; it is to prove that the board, the housing, the assembly order and the test can be repeated.
+
+### What “turnkey” includes at low volume
+
+Turnkey means one supplier buys the components and delivers the agreed build. The scope usually covers PCB fabrication, component sourcing, SMT and through-hole assembly, the housing, final assembly and the agreed test. Consigned means you supply some or all parts; mixed splits the two.
+
+- Turnkey: the supplier buys the parts and owns the sourcing path, subject to the approved manufacturer list.
+- Consigned: you supply the parts; the supplier checks them on arrival and assembles to the approved revision.
+- Mixed: critical or long-lead parts are consigned, the rest are sourced.
+At low volume the supply model matters more, not less. A missing part can stop a 50-unit pilot just as easily as a 5,000-unit run. The quote should state which parts are included, which are consigned, and who approves a substitute.
+
+### Start with what the pilot has to prove
+
+A pilot is a test of the whole build, not only the board. Before asking for a price, decide what the sample has to demonstrate:
+
+1. The board fits the housing with the real connectors and fasteners.
+1. The assembly order can be repeated by someone who did not design it.
+1. The test can find the failures the product is likely to have.
+1. The supply path can deliver the parts for the next batch.
+If the pilot does not answer those four questions, a lower unit price is not useful. It only moves the surprise to the next build.
+
+### The pilot build checklist
+
+| Stage | What to settle | Output |
+| --- | --- | --- |
+| Inputs | Gerbers, BOM, board STEP, housing model, quantity, target date, test requirement | A complete review package |
+| DFM | Stack-up, part availability, panel, connector and housing clearances | Released board revision |
+| Prototype housing | 3D print or CNC for fit, finish and assembly access | A physical fit sample |
+| Tooling | Mold only when the design is stable; T1 and correction path | Approved tool and first article |
+| Pilot | Assembly sequence, fixture, test procedure, packing | Pilot units and a build record |
+| Release | Revision, approved alternates, reorder point, carton marking | Production-ready package |
+
+### Where low-volume projects go wrong
+
+- Tooling before the fit: a mold is cut for a housing that has never held the real board, connector and cable.
+- Unapproved substitutes: a part is swapped to protect the schedule without checking the fit, the firmware or the test.
+- No test definition: the pilot is built, but the pass/fail criteria arrive after the units are assembled.
+- Two revisions: the board and the housing move independently, so the pilot is assembled from mismatched files.
+Each of these is cheaper to settle in review than in a second pilot. The checklist is deliberately front-loaded for that reason.
+
+### What to send for a quote
+
+- Gerbers, drill data and BOM with manufacturer part numbers.
+- Pick-and-place data and board STEP, if available.
+- Housing STEP or drawings, plus the connector and cable envelope.
+- Quantity for the pilot and the expected production volume.
+- The test requirement, target date and any approved alternates.
+- Whether parts are turnkey, consigned or mixed.
+If the housing does not exist yet, say so. A board STEP and the connector height are enough to start the enclosure review; the enclosure service covers the fit path, and the box build service covers the final assembly scope.
+
+### How to compare quotes
+
+Two quotes can look similar and include different things. Compare the supply model, the tooling, the test scope and the packing line by line. Ask whether the tool is included, who owns it, and what happens to the price if the quantity doubles. The lead time and MOQ guide explains why the same design can quote differently at different volumes.
+
+### Questions before you commit
+
+A: There is no fixed threshold. A pilot might be 10 units, 50 units or a few hundred; the right number is the one that proves the assembly, the test and the supply path without spending on tooling too early. The quote should state the quantity and the assumptions behind the unit price.
+
+**Q: What counts as low volume?**
+There is no fixed threshold. A pilot might be 10 units, 50 units or a few hundred; the right number is the one that proves the assembly, the test and the supply path without spending on tooling too early. The quote should state the quantity and the assumptions behind the unit price.
+
+A: Not necessarily. A printed or machined housing can prove the fit and support an early pilot. Move to injection tooling when the design is stable and the volume can carry the tool; the process guide compares the trade-offs.
+
+**Q: Do I need an injection mold for a low-volume build?**
+Not necessarily. A printed or machined housing can prove the fit and support an early pilot. Move to injection tooling when the design is stable and the volume can carry the tool; the process guide compares the trade-offs.
+
+A: Yes. The scope can cover PCB fabrication, component sourcing, housing, final assembly and the agreed test. The quote should state which parts are included and which are consigned.
+
+**Q: Can one supplier do the PCB, enclosure and assembly?**
+Yes. The scope can cover PCB fabrication, component sourcing, housing, final assembly and the agreed test. The quote should state which parts are included and which are consigned.
+
+A: Typical planning figures are about 15 days from custom design to a prototype sample and about 30 days from mold start to shipment. The actual dates depend on the files, parts and test scope; confirm them in the quote.
+
+**Q: What lead time should I plan for?**
+Typical planning figures are about 15 days from custom design to a prototype sample and about 30 days from mold start to shipment. The actual dates depend on the files, parts and test scope; confirm them in the quote.
+
+### Planning a low-volume pilot?
+
+### Related reading
+
+## PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test
+Source: https://www.pcbmold.com/news-pcb-assembly-test-plan.html
+
+Build note
+
+How to choose AOI, X-ray, ICT and functional test for a PCB assembly, and what to put in the test plan before the build.
+
+_Populated PCB with connectors and test points_
+
+### At a glance
+
+- A test plan allocates risk; not every board needs every test.
+- AOI and X-ray find process defects; ICT and functional test verify electrical behaviour.
+- Test access, pass/fail limits and records have to be defined before release.
+A PCB assembly test plan is not a list of machines. It is a decision about where a defect is most likely, where it is cheapest to catch, and what evidence the build needs to release. The right plan can be modest; the wrong plan can add cost without reducing risk.
+
+### Start with the failure modes
+
+List what can go wrong before choosing a test. For a typical SMT board, the list includes:
+
+- Missing, wrong or reversed components.
+- Open joints, bridges, insufficient solder or voids.
+- Placement offset, tombstoning or a part that is not seated.
+- Connector damage, contamination or a poor press-fit.
+- Firmware, programming or configuration errors.
+- A function that only fails when the board is powered and connected.
+The test plan should name which of these it is meant to catch, and which are left to the process or the supplier's own controls.
+
+### What each test catches
+
+| Test | What it catches | What it does not catch | Typical stage |
+| --- | --- | --- | --- |
+| Visual | Missing or wrong parts, polarity, gross solder defects, damage | Hidden joints, electrical values, firmware | All stages |
+| AOI | Placement, polarity, solder fillets, bridges and missing parts | Hidden joints under a package, electrical function | Prototype and production |
+| X-ray | Hidden joints, voids and bridges under BGA, QFN and similar packages | Electrical values or firmware behaviour | Pilot and production |
+| ICT | Opens, shorts and component values at test points | Functions that need firmware or a full assembly | Pilot and production |
+| Functional test | Behaviour under power, programming, connectors and the agreed procedure | Every possible field condition; coverage depends on the procedure | Prototype, pilot and production |
+
+### Match the test to the stage
+
+Prototype: visual and AOI checks, plus a functional test that proves the board can be powered, programmed and connected. The goal is learning, so the procedure can be manual and the fixture can be simple.
+
+Pilot: add X-ray where the package or the process makes hidden joints a real risk. If the volume and the test access justify it, add ICT to catch opens, shorts and values before the functional test. The pilot is also where the fixture and the pass/fail limits are proven.
+
+Production: keep the tests that found real defects in the pilot, and define sampling for the rest. A test that has never found a failure may still be worth keeping as a process check, but that should be a documented decision, not an accident.
+
+### Test access and fixtures
+
+A test can only do what the board allows. Test points need to be accessible, labelled and not covered by a component or a shield. Programming and debug access should survive the assembly, and the fixture should not flex the board in a way that damages a joint.
+
+For a functional test, define the harness, the firmware version, the configuration and the pass/fail limits. A test that depends on a particular cable or a manual step is not repeatable until those details are written down.
+
+### What to write in the test plan
+
+1. The failure modes the plan is meant to catch.
+1. The test method for each one, and the stage where it runs.
+1. Test access, fixture and programming requirements.
+1. Pass/fail limits and the revision they apply to.
+1. What happens to a failed unit: rework, retest or scrap.
+1. The records kept with the build, and who reviews them.
+
+### When a test is not worth it
+
+Not every low-risk board needs ICT. Not every prototype needs X-ray. Adding a test has a cost in fixture, time and engineering, and it can create false confidence if the limits are wrong. The honest approach is to state the risk, choose the coverage, and record why a test was left out. The quality process and the PCBA guide explain how the checks fit the build.
+
+### Questions about test scope
+
+A: X-ray is the usual way to inspect hidden joints under a BGA or QFN, but the decision should follow the risk: package, pitch, process and the cost of a field failure. A prototype may use X-ray on a sample; production may use it on a defined frequency.
+
+**Q: Do I need X-ray for a BGA assembly?**
+X-ray is the usual way to inspect hidden joints under a BGA or QFN, but the decision should follow the risk: package, pitch, process and the cost of a field failure. A prototype may use X-ray on a sample; production may use it on a defined frequency.
+
+A: ICT checks the board's electrical structure at test points: opens, shorts and values. Functional test powers the board and checks behaviour, often with firmware and connectors. They answer different questions and can be used together.
+
+**Q: What is the difference between ICT and functional test?**
+ICT checks the board's electrical structure at test points: opens, shorts and values. Functional test powers the board and checks behaviour, often with firmware and connectors. They answer different questions and can be used together.
+
+A: The procedure can come from your team, the firmware partner or the assembler. It should define the fixture, the firmware version, the limits and the failure disposition. The build review confirms that the procedure can be executed.
+
+**Q: Who writes the test procedure?**
+The procedure can come from your team, the firmware partner or the assembler. It should define the fixture, the firmware version, the limits and the failure disposition. The build review confirms that the procedure can be executed.
+
+A: Keep the test result, the board revision, the fixture or programme version and the pass/fail limits with the build. A result without those references cannot be compared with the next batch.
+
+**Q: What records should come with the build?**
+Keep the test result, the board revision, the fixture or programme version and the pass/fail limits with the build. A result without those references cannot be compared with the next batch.
+
+### Need a test plan for a build?
+
+### Related reading
 
 ## A Dual-Interface Card Reader, From PCB to Finished Unit
 Source: https://www.pcbmold.com/news-dual-interface-reader.html
