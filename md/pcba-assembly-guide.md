@@ -2,7 +2,7 @@
 title: "PCBA: What Changes When the Board Becomes an Assembly"
 description: "What changes when a bare PCB becomes an assembly: sourcing model, stencil and reflow, inspection, test coverage and the details that cause rework."
 url: https://www.pcbmold.com/pcba-assembly-guide.html
-updated: 2026-12-02
+updated: 2026-12-14
 ---
 
 # PCBA: What Changes When the Board Becomes an Assembly
@@ -11,11 +11,17 @@ Manufacturing series · Part 2 of 3
 
 Assembly is not only “solder the parts”. Sourcing, stencil, placement, reflow, inspection and test each add a decision that is hard to undo after the first build.
 
-Last updated: December 2, 2026 · PCBMold
+Last updated: December 14, 2026 · PCBMold
 
 ![Populated circuit board with connectors and components, ready for assembly](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)
 
 _A populated board: assembly adds the parts, the solder and the test that turn fabrication into a product._
+
+## At a glance
+
+- An assembly quote is driven by quantity, sides, part mix, test coverage and coating — not only the Gerber set.
+- Turnkey and consigned are different risk models; the quote should say who buys the parts and who approves a substitute.
+- Test points, pass/fail limits and the fixture are layout and process decisions, not an afterthought.
 
 A bare board becomes an assembly when components, solder and test are added. That changes the project more than the name. Sourcing, stencil design, placement, reflow, inspection and test each introduce decisions that are difficult to unwind after the first build.
 
@@ -30,6 +36,20 @@ An assembly quote depends on more than the Gerber set. The BOM, the placement fi
 - Placement: reference, X/Y, rotation, side and units.
 - Assembly drawing: polarity, connectors, test points and any coating or masking.
 - Test: what must be measured, at what limits, and with which fixture.
+
+## What changes an assembly quote
+
+Two assemblies can use the same board and still quote differently. These are the variables to compare line by line.
+
+| Variable | What changes | Why it matters |
+| --- | --- | --- |
+| Quantity | Setup, stencil and programming are spread over more units | A small pilot carries more setup per unit |
+| Sides | A second reflow, more handling and a second placement pass | Double-sided builds need an assembly order |
+| Part count and mix | Feeder positions, placement time and package variety | Many unique parts cost more to set up than many of one part |
+| Fine pitch and BGA | Stencil, AOI, X-ray and rework capability | Inspection and rework drive the process choice |
+| Test coverage | Fixture, programming, test time and records | ICT, flying probe and functional test answer different questions |
+| Coating or potting | Masking, cure, handling and rework difficulty | It is a process step, not a finish option |
+| Timing | Expedite, partial shipments and queue priority | The same scope can carry a different schedule cost |
 
 ## Decide who buys the parts
 
@@ -86,6 +106,12 @@ Test points are a layout decision. If they are not on the board, the test fixtur
 
 Conformal coating, potting and cleaning are process decisions with a cost and a rework penalty. Coating helps with moisture, chemicals and vibration, but it must be masked correctly and cured before test or packing. It is not a substitute for cleaning; residue under a coating can cause failures later.
 
+## An illustrative build
+
+Consider a four-layer control board with about 120 placements, one fine-pitch QFN, a connector and a programming step. The same board can be quoted as a prototype, a 50-unit pilot and a production run; the unit price moves because the setup is spread differently, not because the board changed.
+
+If the pilot adds X-ray on a sample, a functional test fixture and conformal coating, the test and process scope grows. If the production order keeps the same fixture and the same approved BOM, those one-time costs are already paid. This is an illustration, not a quotation: the actual scope is confirmed from the files, the parts and the test requirement.
+
 ## Common assembly mistakes
 
 - Component rotation that does not match the footprints.
@@ -121,6 +147,14 @@ Not always. In-circuit test pays off at volume and when the board has accessible
 ### How are BGAs inspected?
 
 X-ray is the usual method for solder joints under the package, supported by AOI for placement and visible joints. Agree whether the check is 100% or sampled before the build starts.
+
+### Why did the quote change when only the quantity changed?
+
+Setup, stencil, programming, fixture and inspection are partly fixed costs. At a lower quantity those costs are spread over fewer units, so the unit price rises even when the design is unchanged. Ask for the one-time and per-unit parts of the quote separately.
+
+### What is the minimum information for an assembly quote?
+
+Gerbers, BOM with manufacturer part numbers, pick-and-place data, the assembly drawing and the test requirement. The quantity, the supply model and any coating or packing requirement should be stated at the same time.
 
 ## Related capabilities and comparisons
 
