@@ -10,8 +10,8 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="assets/styles.css?v=20261201ab">
-  <script src="assets/site.js?v=20261201i" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261218a">
+  <script src="assets/site.js?v=20261218a" defer></script>
   <link rel="alternate" type="application/rss+xml" href="feed.xml" title="PCBMold Updates">
   <link rel="alternate" type="text/plain" href="llms.txt" title="PCBMold LLM Information">
   <link rel="canonical" href="https://www.pcbmold.com/request-a-quote.html">
@@ -144,7 +144,9 @@
       <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
       <fieldset><legend>Your project</legend>
         <div class="form-grid">
-          <label class="span-all">Project type <span class="optional">(optional)</span>
+          <label class="span-all">Starting point <span class="optional">(optional)</span>
+          <select name="stage"><option value="">Choose a starting point</option><option value="new">Product idea</option><option value="enclosure">Existing PCB</option><option value="files">Design files ready</option><option value="pilot">Working prototype</option></select></label>
+          <label class="span-all">Main project type <span class="optional">(optional)</span>
             <select name="project_type" id="project-type">
               <option value="">Select the closest match</option>
               <option value="PCB fabrication and assembly">PCB fabrication and assembly</option>
@@ -154,14 +156,24 @@
               <option value="Not sure yet">Not sure yet</option>
             </select>
           </label>
+          <details class="span-all scope"><summary>Specify individual services (optional)</summary>
+          <label class="checkbox"><input type="checkbox" data-scope name="scope_0" value="PCB design">PCB design</label>
+<label class="checkbox"><input type="checkbox" data-scope name="scope_1" value="PCB assembly">PCB assembly</label>
+<label class="checkbox"><input type="checkbox" data-scope name="scope_2" value="Enclosure design">Enclosure design</label>
+<label class="checkbox"><input type="checkbox" data-scope name="scope_3" value="Mold tooling">Mold tooling</label>
+<label class="checkbox"><input type="checkbox" data-scope name="scope_4" value="Box build">Box build</label>
+<label class="checkbox"><input type="checkbox" data-scope name="scope_5" value="Functional testing">Functional testing</label>
+          </details>
           <label class="span-all">Work email <span class="required" aria-label="required">*</span>
             <input name="email" type="email" maxlength="160" autocomplete="email" placeholder="you@company.com" required>
           </label>
+          <label>Name <span class="optional">(optional)</span><input name="contact_name" autocomplete="name" maxlength="80"></label>
+          <label>Country / region <span class="optional">(optional)</span><input name="country" autocomplete="country-name" maxlength="80"></label>
           <label>Company <span class="optional">(optional)</span>
             <input name="company" type="text" maxlength="120" autocomplete="organization" placeholder="Company name">
           </label>
           <label>Quantity <span class="optional">(optional)</span>
-            <input name="quantity" type="text" maxlength="40" placeholder="Prototype / 100 / 1,000">
+            <input name="quantity" list="quantities" maxlength="40" placeholder="Enter or select quantity"><datalist id="quantities"><option value="1–10"></option><option value="11–100"></option><option value="101–1,000"></option><option value="1,001–10,000"></option><option value="10,000+"></option><option value="Not sure yet"></option></datalist>
           </label>
           <label class="span-all">Target date <span class="optional">(optional)</span>
             <input name="target_date" type="date">
@@ -169,7 +181,7 @@
           <label class="span-all">Project summary <span class="required" aria-label="required">*</span>
             <textarea name="details" id="project-details" rows="7" required aria-describedby="details-hint" placeholder="A few sentences are enough: product type, PCB or enclosure needs, quantity and target date."></textarea>
           </label>
-          <p class="field-note span-all" id="details-hint">Include the product, the parts you need, the quantity and the date you are working towards. Files can follow after we reply.</p>
+          <p class="field-note span-all" id="details-hint">Include the product, the parts you need, the quantity and the date you are working towards. Mention any Gerbers, BOM, placement data, STEP models or PDF drawings you have. Keep confidential details out of this form. We’ll agree how to share files after we reply.</p>
           <label class="checkbox span-all"><input type="checkbox" name="nda" value="yes"> NDA required before files are shared</label>
         </div>
       </fieldset>

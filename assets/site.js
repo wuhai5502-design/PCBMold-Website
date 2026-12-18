@@ -52,6 +52,10 @@ if (briefForm) {
   const summary = () => {
     const lines = [
       'Project type: ' + (fieldValue('project_type') || 'Not specified'),
+      'Starting point: ' + fieldValue('stage'),
+      'Scope: ' + scope(),
+      'Name: ' + fieldValue('contact_name'),
+      'Country: ' + fieldValue('country'),
       'Email: ' + fieldValue('email'),
       'Company: ' + (fieldValue('company') || 'Not specified'),
       'Quantity: ' + (fieldValue('quantity') || 'Not specified'),
@@ -59,7 +63,7 @@ if (briefForm) {
       '',
       fieldValue('details')
     ];
-    if (fieldValue('nda')) lines.push('', 'NDA required before files are shared.');
+    if (briefForm.elements.nda.checked) lines.push('', 'NDA required before files are shared.');
     return lines.join('\n');
   };
 
@@ -98,6 +102,8 @@ if (briefForm) {
       if (errorPanel) errorPanel.hidden = true;
       briefForm.hidden = false;
       briefForm.reset();
+      started = false;
+      typeField.dispatchEvent(new Event('change'));
       if (button) {
         button.disabled = false;
         button.innerHTML = originalButton;
@@ -113,14 +119,22 @@ if (briefForm) {
   const modeMap = {
     enclosure: 'Enclosure design or molding',
     pcb: 'PCB fabrication and assembly',
-    files: 'PCB fabrication and assembly',
+    box: 'Box build assembly',
     assembly: 'Box build assembly',
     boxbuild: 'Box build assembly',
     new: 'Full product: PCB, enclosure and assembly',
     full: 'Full product: PCB, enclosure and assembly'
   };
   const params = new URLSearchParams(location.search);
-  const requestedType = modeMap[params.get('mode')] || modeMap[params.get('service')];
+  const mode = params.get('mode');
+  const requestedType = mode === 'files' ? '' : modeMap[mode] || modeMap[params.get('service')];
+  if (['files','new','enclosure'].includes(mode)) briefForm.elements.stage.value = mode;
+  const scope = () => Array.from(briefForm.querySelectorAll('[data-scope]:checked'), input => input.value).join(', ');
+  let started = false;
+  briefForm.addEventListener('input', () => {
+    if (!started) window.dataLayer.push({event:'quote_start'});
+    started = true;
+  });
 
   if (typeField && requestedType) {
     typeField.value = requestedType;
@@ -152,6 +166,7 @@ if (briefForm) {
     try {
       const data = new FormData(briefForm);
       data.delete('redirect');
+      if (scope()) data.set('requested_services', scope());
       const response = await fetch(briefForm.action, {
         method: 'POST',
         body: data,
@@ -177,9 +192,19 @@ if (briefForm) {
 document.addEventListener('click', event => {
   const link = event.target.closest('a');
   if (!link) return;
-  if (link.href.startsWith('https://wa.me/')) {
+  if (link.pathname.endsWith('/request-a-quote.html')) {
+    window.dataLayer.push({event:'quote_click', page:location.pathname});
+  } else if (link.href.startsWith('https://wa.me/')) {
     window.dataLayer.push({ event: 'whatsapp_click', page: location.pathname });
   } else if (link.href.startsWith('mailto:')) {
     window.dataLayer.push({ event: 'email_click', page: location.pathname });
   }
 });
+
+const slug = location.pathname.split('/').pop();
+if (['compact-iot-controller.html','contact-card-reader.html','usb-fingerprint-reader.html'].includes(slug)) {
+  window.dataLayer.push({event:'case_view',page:location.pathname});
+}
+if (['pcb-assembly.html','box-build-assembly.html','custom-electronics-enclosures.html','prototype-pcb-assembly.html'].includes(slug)) {
+  window.dataLayer.push({event:'service_view',page:location.pathname});
+}

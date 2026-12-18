@@ -1,13 +1,13 @@
 ---
-title: "PCB Design, Tooling & Assembly."
+title: "Turnkey PCB Assembly & Custom Enclosures"
 description: "Turnkey PCB design, fabrication and SMT assembly, custom enclosure design and mold tooling, and box build assembly from prototype to production."
 url: https://www.pcbmold.com/
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
-# PCB Design, Tooling & Assembly.
+# Turnkey PCB Assembly & Custom Enclosures
 
-Get your circuit board and enclosure made to fit. Start with a prototype and carry the same design through tooling, assembly and production.
+One Shenzhen team for PCB design, component sourcing, injection molding and final assembly. Check the board and housing together before committing to tooling.
 
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
 

@@ -135,3 +135,7 @@ Two reads: the tooling decisions behind a mold, and how to choose the process fo
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
 
 [Project cases →](https://www.pcbmold.com/project-cases.html)
+
+## Injection molding for electronics
+
+Before quoting steel, identify the parting line, cosmetic faces and connector openings that may change after testing. Ask which features can use replaceable inserts. Compare the cost of a revision with one more fit sample.

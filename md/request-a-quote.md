@@ -2,34 +2,14 @@
 title: "Request a Quote"
 description: "Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development."
 url: https://www.pcbmold.com/request-a-quote.html
-updated: 2026-12-02
+updated: 2026-12-18
 ---
 
 # Request a Quote
 
 Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.
 
-**We could not send the form automatically.** Please send it directly:
-
-[Email the inquiry](mailto:sales@pcbmold.com)
-
-[Send on WhatsApp](https://wa.me/8613927498231)
-
-The message is filled in from your form; review it before sending.
-
-✓
-
-Inquiry received
-
-## Thank you!
-
-Your inquiry has been received. We will reply within 24 hours.
-
-Your project summary is with our engineering team. If you need to add files, reply to the email from sales@pcbmold.com.
-
-[Back to home →](https://www.pcbmold.com/index.html)
-
-Send another inquiry
+Provide an email and project summary. Optionally include your starting point, services, quantity, timeline and NDA preference.
 
 ## Typical timing
 

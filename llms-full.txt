@@ -1,11 +1,11 @@
 # PCBMold full content
-> Last updated: 2026-12-11
+> Last updated: 2026-12-18
 > Source: https://www.pcbmold.com/
 
 ## Custom PCBs, Enclosures and Assembly
 Source: https://www.pcbmold.com/
 
-Get your circuit board and enclosure made to fit. Start with a prototype and carry the same design through tooling, assembly and production.
+One Shenzhen team for PCB design, component sourcing, injection molding and final assembly. Check the board and housing together before committing to tooling.
 
 _Controller assemblyPCB · Gasket · Housing_
 
@@ -2163,17 +2163,7 @@ Engineer reviewNDA on requestReply within 24 hours
 
 We will reply within 24 hours after receiving your inquiry.
 
-We could not send the form automatically. Please send it directly:
-
-The message is filled in from your form; review it before sending.
-
-Inquiry received
-
-### Thank you!
-
-Your inquiry has been received. We will reply within 24 hours.
-
-Your project summary is with our engineering team. If you need to add files, reply to the email from sales@pcbmold.com.
+Provide an email and project summary. Optionally include your starting point, services, quantity, timeline and NDA preference.
 
 ### Typical timing
 
@@ -3541,7 +3531,7 @@ We use your email address and short project summary to review your inquiry and r
 
 ### How the form works
 
-The quote form sends your email address and project summary to our team through a form delivery service. We aim to reply within 24 hours. The website itself does not store the message. Please do not include confidential engineering files in a first message.
+The quote form sends your email address, project summary and optional responses to our team through Web3Forms. We aim to reply within 24 hours. The website itself does not store the message. Please do not include confidential engineering files in a first message.
 
 ### Engineering files
 
@@ -3554,3 +3544,84 @@ This static website does not set cookies or provide administrator sign-in.
 ### Contact
 
 Send a project summary, email sales@pcbmold.com or call +86 139 2749 8231.
+
+## Prototype PCB Assembly for Small Batches
+Source: https://www.pcbmold.com/prototype-pcb-assembly.html
+
+
+
+Plan a first PCB build in Shenzhen with component sourcing, board bring-up and enclosure fit checks before you release a pilot batch.
+
+## What should the first boards prove?
+
+For a firmware trial, prioritize power rails, programming access and diagnostic connectors. For a fit trial, populate the tallest parts and the actual sockets. Mark every omitted part on the assembly drawing so both teams know which tests apply.
+
+## Choose who supplies the parts
+
+For turnkey assembly, list manufacturer part numbers and approved alternates. For customer-supplied parts, list the quantity and packaging for each item. If a sensor is scarce, ask for separate prices with and without that sensor and reserve a set for rework.
+
+## Prepare the release package
+
+Use the same revision for Gerbers, drill data, BOM and pick-and-place files. Include the pin-one mark and polarity for parts that can be installed backwards. If the board fits a housing, add a dimensioned drawing or STEP model and identify the mating cable.
+
+## Separate the first article from the pilot
+
+Ask for a first-unit checkpoint before the rest of the batch. Specify the firmware version, expected readings and who can approve a change. Record any wire fixes in the next drawing revision before increasing quantity.
+
+## What to send for pricing
+
+Provide the prototype quantity, expected pilot volume and target date. Ask for stencil and setup charges on separate lines so the repeat price is clear. Mention files in your inquiry and arrange an NDA before sharing sensitive designs.
+
+## How to Estimate Electronics Manufacturing Costs
+Source: https://www.pcbmold.com/electronics-project-cost.html
+
+
+
+Compare quotes for a finished electronic product by separating engineering, tooling, per-unit assembly, testing and freight.
+
+## Start with the same finished product
+
+A board price leaves out the housing, cables, programming, final test and packaging. Give each supplier the same revision and a list of what must be inside the shipped carton. Ask which items you must supply.
+
+## Separate setup from repeat costs
+
+List design work, sample rounds, mold, stencil and test fixture as separate upfront costs. For each repeat batch, request component, housing, assembly, test and packaging costs. Show freight separately for the same destination and shipping terms.
+
+## Worked example in USD
+
+Suppose option A costs $600 to set up and $24 per unit. Option B costs $3,600 to set up and $14 per unit. At 100 units A totals $3,000 and B totals $5,000. At 500 units A totals $12,600 and B totals $10,600. These are illustrative numbers, excluding tax and freight.
+
+## Find the crossover quantity
+
+Divide the extra setup cost by the saving per unit. In this example $3,000 divided by $10 gives 300 units. Both routes cost $7,800 at that volume. If demand is uncertain, calculate again using only confirmed orders.
+
+## Check the cost of a revision
+
+Ask what happens if the USB opening moves after the pilot. A printed housing may need a new file and sample, while a production mold may need an insert change. Include one likely revision when comparing routes.
+
+## How to Evaluate an Electronics Manufacturer in China
+Source: https://www.pcbmold.com/electronics-supplier-checklist.html
+
+
+
+Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
+
+## Map the work to named sites
+
+Ask who fabricates the board, populates components, cuts the tool and performs final assembly. Record the site and responsible contact for each step. If a certificate matters, compare its scope and address with the operation you plan to order.
+
+## Request a redacted example
+
+Ask for a sample inspection report with the product revision, test limits, measured results and disposition. Trace one failed unit through rework and retest. A blank template alone cannot show how a supplier handles a failure.
+
+## Test change control
+
+Ask what happens if the specified connector goes out of stock. A useful response identifies the proposed part, footprint, mating cable, enclosure clearance and approval owner. Agree who can authorize a substitution in writing.
+
+## Agree on tools and files
+
+Before tooling, record the mold identifier, ownership, storage and maintenance arrangements. Clarify what drawings, firmware and fixture files you will receive. Start with a non-confidential brief and agree on file access before sharing designs.
+
+## Run a pilot with written acceptance criteria
+
+Pick one mechanical check and one functional test that matter to your product. For a handheld reader, check cable insertion with the lid closed and confirm the expected USB device identity. Agree who signs off the sample and how changes reach the next batch.

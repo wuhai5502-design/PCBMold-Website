@@ -1,11 +1,11 @@
 # PCBMold
 
 > Shenzhen Xinjiahong Technology Co., Ltd. (PCBMold) provides PCB design and layout, fabrication and SMT assembly, enclosure design and mold tooling, and box build assembly, from prototype to production. The site is written in English and is based in Shenzhen, China.
-> Last updated: 2026-12-14
+> Last updated: 2026-12-18
 
 ## Start here
 
-- [Request a quote](https://www.pcbmold.com/request-a-quote.html): send a project summary; the form asks for an email, project type and summary, with an optional NDA request.
+- [Request a quote](https://www.pcbmold.com/request-a-quote.html): send a project summary; the form asks for an email, summary and optional project type, with an optional NDA request.
 - [Capabilities](https://www.pcbmold.com/#capabilities): PCB fabrication and assembly, custom enclosures and box build assembly.
 - [OEM / ODM support](https://www.pcbmold.com/#oem-odm): build to released files, or develop a product from a new requirement.
 - [Project cases](https://www.pcbmold.com/project-cases.html): three finished examples with board, housing and assembly.
@@ -98,3 +98,9 @@ Three parts that follow one board from fabrication to assembly and the tool.
 - Phone / WhatsApp: +86 139 2749 8231
 - Address: No. 38 Tian'an Road, Bantian Community, Bantian Subdistrict, Longgang District, Shenzhen, China
 - Website: https://www.pcbmold.com/
+
+- [Prototype PCB Assembly for Small Batches](https://www.pcbmold.com/prototype-pcb-assembly.html) — Plan a first PCB build in Shenzhen with component sourcing, board bring-up and enclosure fit checks before you release a pilot batch.
+
+- [How to Estimate Electronics Manufacturing Costs](https://www.pcbmold.com/electronics-project-cost.html) — Compare quotes for a finished electronic product by separating engineering, tooling, per-unit assembly, testing and freight.
+
+- [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/electronics-supplier-checklist.html) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.

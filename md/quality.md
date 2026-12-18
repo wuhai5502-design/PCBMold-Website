@@ -65,3 +65,7 @@ Send the product requirement and the standard it has to meet. We will confirm th
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
 
 [Contact the team →](https://www.pcbmold.com/contact.html)
+
+## Sample acceptance record
+
+For a connector check, record the unit ID, board revision, enclosure revision and mating plug. Specify how to confirm full seating, record pass or fail and identify the reviewer. After rework, retain both the original result and the retest.

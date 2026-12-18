@@ -108,3 +108,7 @@ _Exploded view of the housing, sensor window, populated PCB and base._
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
 
 [See OEM / ODM support →](https://www.pcbmold.com/index.html#oem-odm)
+
+## USB reader — example acceptance check
+
+Record the expected USB device identity and firmware revision. Connect the assembled unit, check detection, then reconnect after closing the housing. If detection changes, inspect the cable route and strain relief.

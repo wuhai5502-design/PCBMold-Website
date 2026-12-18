@@ -2,7 +2,7 @@
 title: "Privacy & File Handling"
 description: "Learn how PCBMold handles project details and files you share after using the quote form."
 url: https://www.pcbmold.com/privacy.html
-updated: 2026-12-02
+updated: 2026-12-18
 ---
 
 # Privacy & File Handling
@@ -13,7 +13,7 @@ We use your email address and short project summary to review your inquiry and r
 
 ## How the form works
 
-The quote form sends your email address and project summary to our team through a form delivery service. We aim to reply within 24 hours. The website itself does not store the message. Please do not include confidential engineering files in a first message.
+The quote form sends your email address, project summary and optional responses to our team through Web3Forms. We aim to reply within 24 hours. The website itself does not store the message. Please do not include confidential engineering files in a first message.
 
 ## Engineering files
 

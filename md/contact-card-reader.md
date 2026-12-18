@@ -141,3 +141,7 @@ The number of openings, the wall and draft, the finish, and whether the housing 
 [Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
 
 [Read the build note →](https://www.pcbmold.com/news-dual-interface-reader.html)
+
+## Dual-interface reader — example acceptance check
+
+Use approved test cards for both interfaces. Check insertion and removal with the cover fastened, then measure contactless operation at the agreed positions. Repeat after any change to nearby metalwork.

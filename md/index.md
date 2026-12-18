@@ -2,7 +2,7 @@
 
 > Clean Markdown versions of the PCBMold site for AI agents and LLM crawlers. Every page below is the same content as its HTML counterpart, without navigation or scripts.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-18
 
 ## Pages
 
@@ -51,3 +51,9 @@ Last updated: 2026-12-02
 - [ai-agents.md](https://www.pcbmold.com/ai-agents.md)
 - [sitemap.xml](https://www.pcbmold.com/sitemap.xml)
 - [feed.xml](https://www.pcbmold.com/feed.xml)
+
+- [Prototype PCB Assembly for Small Batches](https://www.pcbmold.com/md/prototype-pcb-assembly.md) — Plan a first PCB build in Shenzhen with component sourcing, board bring-up and enclosure fit checks before you release a pilot batch.
+
+- [How to Estimate Electronics Manufacturing Costs](https://www.pcbmold.com/md/electronics-project-cost.md) — Compare quotes for a finished electronic product by separating engineering, tooling, per-unit assembly, testing and freight.
+
+- [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.

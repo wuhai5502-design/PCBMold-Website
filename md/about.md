@@ -57,3 +57,7 @@ Send the files you have, or describe the product if the files do not exist yet. 
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
 
 [Contact the team →](https://www.pcbmold.com/contact.html)
+
+## Supplier review
+
+Tell us which operations need a named production site, a specific certificate or a sample report. Ask for confirmation of the responsible party for PCB assembly, mold storage and final inspection before placing the order.

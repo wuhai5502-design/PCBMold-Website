@@ -81,3 +81,7 @@ Gerbers and BOM for the board, a STEP model or drawing for the housing, connecto
 [Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
 
 [See enclosure services →](https://www.pcbmold.com/custom-electronics-enclosures.html)
+
+## Controller fit — example acceptance check
+
+Insert the intended cable with the lid secured. Check that the plug seats fully without forcing the PCB against the standoffs. If it binds, compare the socket position with the housing datum before widening the opening.
