@@ -57,3 +57,5 @@ Last updated: 2026-12-18
 - [How to Estimate Electronics Manufacturing Costs](https://www.pcbmold.com/md/electronics-project-cost.md) — Compare quotes for a finished electronic product by separating engineering, tooling, per-unit assembly, testing and freight.
 
 - [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
+
+- [TH-01 Temperature and Humidity Logger](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept

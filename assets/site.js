@@ -126,6 +126,10 @@ if (briefForm) {
     full: 'Full product: PCB, enclosure and assembly'
   };
   const params = new URLSearchParams(location.search);
+  if (params.get('product') === 'th01') {
+    const details = briefForm.elements.details;
+    if (!details.value) details.value = 'TH-01 customization request — ';
+  }
   const mode = params.get('mode');
   const requestedType = mode === 'files' ? '' : modeMap[mode] || modeMap[params.get('service')];
   if (['files','new','enclosure'].includes(mode)) briefForm.elements.stage.value = mode;
@@ -202,7 +206,7 @@ document.addEventListener('click', event => {
 });
 
 const slug = location.pathname.split('/').pop();
-if (['compact-iot-controller.html','contact-card-reader.html','usb-fingerprint-reader.html'].includes(slug)) {
+if (['th-01-temperature-humidity-logger.html','compact-iot-controller.html','contact-card-reader.html','usb-fingerprint-reader.html'].includes(slug)) {
   window.dataLayer.push({event:'case_view',page:location.pathname});
 }
 if (['pcb-assembly.html','box-build-assembly.html','custom-electronics-enclosures.html','prototype-pcb-assembly.html'].includes(slug)) {
