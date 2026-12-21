@@ -2,7 +2,7 @@
 title: "News"
 description: "Read PCBMold news on OEM and ODM electronics manufacturing, from schematic and PCB to enclosure, assembly and delivery."
 url: https://www.pcbmold.com/news.html
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 # News
@@ -16,6 +16,9 @@ The notes fall into three groups: manufacturing decisions, project build notes, 
 - **Engineering decisions:** sensor windows, seals, thermal paths, materials and tooling.
 - **Build notes:** how a board, housing and assembly came together in a real project.
 - **Guide updates:** new comparisons for cost, lead time, MOQ and terms.
+
+- [TH-01 Concept Adds Oxygen, CO and H₂S to the Display](https://www.pcbmold.com/news-th-01-five-readings.html) — PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen.
+- [TH-01 Design Note: How to Tell a Missing Reading from Zero](https://www.pcbmold.com/news-th-01-missing-readings.html) — A proposed USB-C export for the TH-01 pairs each reading with a status field so a gap in the record stays visible.
 
 [![Pilot build with a PCB, custom enclosure and assembled controller](https://www.pcbmold.com/assets/images/box-build-800.webp) 2026-12-11 Low-Volume Turnkey PCBA and Enclosure: A Pilot Build Checklist Supply model, DFM, a physical fit sample, tooling and the test scope for a pilot build. →](https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html)
 

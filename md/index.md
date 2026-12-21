@@ -59,3 +59,6 @@ Last updated: 2026-12-18
 - [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
 
 - [TH-01 Multi-Gas and Climate Monitor](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept
+
+- [TH-01 Concept Adds Oxygen, CO and H₂S to the Display](https://www.pcbmold.com/news-th-01-five-readings.html) — PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen.
+- [TH-01 Design Note: How to Tell a Missing Reading from Zero](https://www.pcbmold.com/news-th-01-missing-readings.html) — A proposed USB-C export for the TH-01 pairs each reading with a status field so a gap in the record stays visible.

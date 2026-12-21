@@ -3647,3 +3647,58 @@ The proposed logger would export timestamped CSV files with a column for each me
 ## Plan an OEM prototype
 
 Tell us where you intend to place the monitor, the target range for each gas, the logging interval and the number of prototypes. Include any required performance standards so we can review feasibility before quoting.
+
+
+Source: https://www.pcbmold.com/news-th-01-five-readings.html
+# TH-01 Concept Adds Oxygen, CO and H₂S to the Display
+
+2026-12-21 · PCBMold
+
+PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen.
+
+## What changed on the screen
+
+The original TH-01 sketch gave most of the display to temperature and humidity, with a small trend line underneath. In the new rendering, those two readings share the top row. Oxygen concentration occupies the center, and the bottom row has separate fields for carbon monoxide (CO) and hydrogen sulfide (H₂S).
+
+## Why the units stay visible
+
+Oxygen appears as a percentage by volume. The two other gases use parts per million (ppm). Keeping the unit beside each number means a reader can identify the scale without opening a menu. The trade-off is space for history. The proposed USB-C export would let a user review a longer record on a computer.
+
+## What the front vents leave open
+
+The ivory face, green stand and front vents carry over from the original design. Behind that familiar exterior, the proposed board would need room for three gas sensing channels. Before freezing the housing design, the team would compare the response of the exposed sensors with their response inside a closed prototype. One question is whether the stand, board or internal supports obstruct the path from the vents to a sensor.
+
+## What an OEM can specify now
+
+A useful brief starts with where the unit would sit, which gases matter and how often the customer needs a record. Those details would guide sensor selection and the first enclosure sample. Measurement ranges, calibration procedures and response times remain open.
+
+The TH-01 is a design concept. All readings shown are simulated. Do not rely on it for personal protection or safety decisions.
+
+[TH-01 concept](https://www.pcbmold.com/th-01-temperature-humidity-logger.html)
+
+Source: https://www.pcbmold.com/news-th-01-missing-readings.html
+# TH-01 Design Note: How to Tell a Missing Reading from Zero
+
+2026-12-21 · PCBMold
+
+A proposed USB-C export for the TH-01 pairs each reading with a status field so a gap in the record stays visible.
+
+## One minute, two different records
+
+Imagine opening a CSV file and seeing 0 ppm in the carbon monoxide column at 09:00. At 09:01 the sensor returns no sample. If the software writes another zero, the two rows look identical. A reviewer can no longer tell which minute produced a measurement.
+
+## A proposed format for the export
+
+The TH-01 design already calls for separate columns for temperature, humidity, oxygen, carbon monoxide and hydrogen sulfide. Our proposed change gives each channel a matching status field. A valid zero stays numeric. A missing sample leaves the number blank and records “missing” in the adjacent field. The other four channels can keep their own readings and status.
+
+## What should appear on the device?
+
+In the same example, the display would replace the CO value with a dash and a short “No data” label. The previous value would still be available in the log with its original timestamp. The proposed screen would show a new number only when the channel delivers a fresh, valid sample.
+
+## A check for the first prototype
+
+A bench test could replay three simulated inputs in sequence: a valid zero, a missing sample and a valid nonzero value. The reviewer would compare the screen with the corresponding CSV rows, then open the file in the customer’s spreadsheet software to see whether the empty field survives import. This is a proposed software test. It does not establish sensor accuracy or alarm performance.
+
+The TH-01 is a design concept. All readings shown are simulated. Do not rely on it for personal protection or safety decisions.
+
+[TH-01 concept](https://www.pcbmold.com/th-01-temperature-humidity-logger.html)
