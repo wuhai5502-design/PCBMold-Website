@@ -58,4 +58,4 @@ Last updated: 2026-12-18
 
 - [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
 
-- [TH-01 Temperature and Humidity Logger](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept
+- [TH-01 Multi-Gas and Climate Monitor](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept

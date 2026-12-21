@@ -128,7 +128,7 @@ if (briefForm) {
   const params = new URLSearchParams(location.search);
   if (params.get('product') === 'th01') {
     const details = briefForm.elements.details;
-    if (!details.value) details.value = 'TH-01 customization request — ';
+    if (!details.value) details.value = 'TH-01 prototype inquiry (temperature, humidity, O₂, CO and H₂S) — ';
   }
   const mode = params.get('mode');
   const requestedType = mode === 'files' ? '' : modeMap[mode] || modeMap[params.get('service')];

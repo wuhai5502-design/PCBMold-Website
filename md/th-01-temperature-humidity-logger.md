@@ -1,21 +1,21 @@
-# TH-01 Temperature and Humidity Logger
+# TH-01 Multi-Gas and Climate Monitor
 
-A desktop logger concept for offices and storage rooms, with an e-paper display, a vented sensor compartment and USB-C data export.
+A desktop concept for temperature, relative humidity, oxygen (O₂), carbon monoxide (CO) and hydrogen sulfide (H₂S) monitoring.
 
-Concept only. Specifications require prototype testing.
+Design concept only. Display values are simulated. The TH-01 has no validated gas detection or alarm performance. Do not use it for personal protection, confined-space entry or other safety decisions.
 
-## Read the room at a glance
+## Five readings on one screen
 
-The proposed e-paper screen pairs current temperature and relative humidity with a trend line. A single front button would switch the graph between the last hour and the last day.
+The proposed e-paper display places oxygen concentration (% by volume) in the center. Temperature (°C) and relative humidity (% RH) appear above it. Separate fields show carbon monoxide (CO) and hydrogen sulfide (H₂S) in parts per million (ppm).
 
-## Keep heat away from the sensor
+## Sensor layout and verification
 
-The front vents expose the sensor to room air. The board layout would separate it from the power circuitry. Before tooling, compare readings against a reference instrument with USB power connected and disconnected.
+The design calls for dedicated O₂, CO and H₂S sensing channels behind the front vents. Prototype testing would check airflow, response time, cross-sensitivity and the effect of temperature and humidity. Sensor selection, calibration procedures and measurement ranges remain open.
 
-## Take readings offline
+## USB-C data logging
 
-The proposed firmware would store timestamped measurements locally and export CSV files over USB-C. For example, a five-minute interval produces 288 records per day, or 8,640 records in 30 days. Storage capacity and battery life depend on the final configuration.
+The proposed logger would export timestamped CSV files with a column for each measurement. Missing or invalid readings would be marked separately from zero readings.
 
-## Plan your OEM version
+## Plan an OEM prototype
 
-Specify the operating range, accuracy target, recording interval and order quantity. Options to review include a wall mount, branded faceplate, custom display units and a different enclosure finish.
+Tell us where you intend to place the monitor, the target range for each gas, the logging interval and the number of prototypes. Include any required performance standards so we can review feasibility before quoting.

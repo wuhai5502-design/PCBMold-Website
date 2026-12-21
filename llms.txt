@@ -105,4 +105,4 @@ Three parts that follow one board from fabrication to assembly and the tool.
 
 - [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/electronics-supplier-checklist.html) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
 
-- [TH-01 Temperature and Humidity Logger](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept
+- [TH-01 Multi-Gas and Climate Monitor](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept
