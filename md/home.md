@@ -1,21 +1,19 @@
 ---
-title: "Turnkey PCB Assembly & Custom Enclosures"
+title: "Turnkey PCB Assembly, Custom Enclosures & Box Build"
 description: "Turnkey PCB design, fabrication and SMT assembly, custom enclosure design and mold tooling, and box build assembly from prototype to production."
 url: https://www.pcbmold.com/
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # Turnkey PCB Assembly & Custom Enclosures
 
 One Shenzhen team for PCB design, component sourcing, injection molding and final assembly. Check the board and housing together before committing to tooling.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [Explore Capabilities](https://www.pcbmold.com/#capabilities)
 
-Explore Capabilities →
+Prototype to production · NDA on request · 24-hour reply
 
-![Exploded view of a controller showing a lid, populated PCB, gasket and housing base](https://www.pcbmold.com/assets/images/exploded-controller-800.webp)
-
-_Controller assembly PCB · Gasket · Housing_
+Controller assembly PCB · Gasket · Housing
 
 ## Where are you starting?
 
@@ -25,47 +23,63 @@ Get an engineering review from the information you already have.
 
 Share your board model, dimensions or a photo. We'll start with fit, mounting and access.
 
-[Start here](https://www.pcbmold.com/request-a-quote.html?mode=enclosure&service=enclosure)
+[Read more](https://www.pcbmold.com/request-a-quote.html?mode=enclosure&service=enclosure)
 
 ### Build from my files
 
 Send your PCB and housing files for a quote covering the parts, assembly and testing you need.
 
-[Start here](https://www.pcbmold.com/request-a-quote.html?mode=files&service=pcb)
+[Read more](https://www.pcbmold.com/request-a-quote.html?mode=files)
 
 ### Plan a product from scratch
 
 Describe how the device should work and where it will be used to scope the design and prototype.
 
-[Start here](https://www.pcbmold.com/request-a-quote.html?mode=new&service=full)
+[Read more](https://www.pcbmold.com/request-a-quote.html?mode=new&service=full)
 
 ## PCB design, tooling and assembly, in one project
 
 PCB design and layout, board fabrication and SMT, enclosure design and mold tooling, then final assembly — reviewed as one chain.
 
-[![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)](https://www.pcbmold.com/pcb-assembly.html)
-
 ### PCB Design, Fabrication & SMT
 
 Schematic and layout support, bare-board fabrication, component sourcing and SMT or through-hole assembly.
 
-[Explore service →](https://www.pcbmold.com/pcb-assembly.html)
-
-[![Two halves of a molded electronics enclosure with standoffs and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)](https://www.pcbmold.com/custom-electronics-enclosures.html)
+[Explore service](https://www.pcbmold.com/pcb-assembly.html)
 
 ### Enclosure Design & Tooling
 
 Housing design around the real board, prototype fit checks, 3D printing or CNC, and injection mold tooling.
 
-[Explore service →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)](https://www.pcbmold.com/box-build-assembly.html)
+[Explore service](https://www.pcbmold.com/custom-electronics-enclosures.html)
 
 ### Assembly & Finished Unit
 
 Board, housing, wiring, controls, labeling and agreed tests integrated into one finished unit.
 
-[Explore service →](https://www.pcbmold.com/box-build-assembly.html)
+[Explore service](https://www.pcbmold.com/box-build-assembly.html)
+
+Manufacturing capabilities
+
+## What we confirm before quoting
+
+### PCB & assembly
+
+Confirm the layer stack, component availability and test coverage. Flag any parts that require approval before substitution.
+
+[Check typical board ranges →](https://www.pcbmold.com/pcb-assembly.html#range)
+
+### Housing & mold
+
+Check connector clearance and the lid fit on a sample. Compare CNC and printed parts with molded parts at your target volume.
+
+[Compare processes →](https://www.pcbmold.com/enclosure-manufacturing-process.html)
+
+### Finished units
+
+Agree on firmware, wiring, labeling and pass criteria. Separate setup costs from unit prices for the pilot and repeat orders.
+
+[Estimate project costs →](https://www.pcbmold.com/electronics-project-cost.html)
 
 How we work
 
@@ -93,53 +107,89 @@ A good fit when the product still needs engineering decisions before files exist
 
 The board and housing are developed in parallel, then checked together before either goes to production.
 
-1. 01 Design Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.
-2. 02 Validate Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
-3. 03 Produce Pilot build, agreed tests, then production units packed and ready for the next step.
+- 01
 
-15 days
+#### Design
 
-Custom design to prototype sample
+Schematic, PCB layout and housing design, reviewed against the connectors, mounting and assembly sequence.
 
-30 days
+- 02
 
-Mold start to shipment
+#### Validate
+
+Prototype the housing, fit it to the real board, and settle material, finish and tooling before release.
+
+- 03
+
+#### Produce
+
+Pilot build, agreed tests, then production units packed and ready for the next step.
+
+15 days Custom design to prototype sample
+
+30 days Mold start to shipment
 
 Typical for a standard project. Tooling complexity, testing and quantity can change the schedule; confirm the dates in the quote.
 
-### See the full 12-step process +
+### See the full 12-step process
+
+### From plan to finished unit
+
+One engineering path. The board and housing are developed in parallel, then brought together for assembly and final checks.
+
+01 Requirements Function, interfaces, size, volume
+
+02 Schematic Circuit direction and key parts
+
+03 PCB layout Routing, mounting and connectors
+
+#### PCB track
+
+04 PCB fabrication Board outline, stack-up and fabrication files
+
+05 Component sourcing BOM check, availability and assembly plan
+
+06 SMT assembly Placement, soldering and board checks
+
+#### Enclosure track
+
+07 Enclosure design Fit, wall thickness and access openings
+
+08 Sample fit check Standoffs, fasteners and connector clearance
+
+09 Tooling and housing build Production-ready housing process
+
+10 Box build Board, housing, wiring and labeling together
+
+11 Test and verification Agreed checks on the finished unit
+
+12 Finished unit delivery Packed and ready for the next step
 
 Tell us what you already have and where the project is stuck. We will reply with the next practical step.
 
-[Talk through your project →](https://www.pcbmold.com/request-a-quote.html)
+[Talk through your project](https://www.pcbmold.com/request-a-quote.html)
 
 ## Featured products & news
 
 Recent work and notes from our PCB, enclosure and assembly projects.
 
-[![Contact and contactless card reader with display, card slot, contactless area and USB-C port](https://www.pcbmold.com/assets/images/contact-card-reader-800.webp)](https://www.pcbmold.com/contact-card-reader.html)
-
 ### Contact & Contactless Card Reader
 
 A dual-interface reader with display, contact slot and contactless area, built as one complete unit.
 
-[View product →](https://www.pcbmold.com/contact-card-reader.html)
-
-[![Finished USB fingerprint reader with a compact housing and cable](https://www.pcbmold.com/assets/images/usb-fingerprint-reader-480.webp)](https://www.pcbmold.com/usb-fingerprint-reader.html)
+[View product](https://www.pcbmold.com/contact-card-reader.html)
 
 ### USB Fingerprint Reader
 
 A compact USB capture unit with a custom housing, sensor window and populated PCB.
 
-[View product →](https://www.pcbmold.com/usb-fingerprint-reader.html)
-
-[![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png)](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
+[View product](https://www.pcbmold.com/usb-fingerprint-reader.html)
 
 ### Biometric Tablets: The Sensor Window Is a System Decision
 
 Fingerprint, iris and face windows are an optical, sealing and board decision, not a cut-out.
 
-[Read news →](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
+[Read news](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
 
 Compare
 
@@ -147,32 +197,47 @@ Compare
 
 Two sourcing models or two assembly processes? Start with the trade-off, not the unit price.
 
-- **Comparison** — [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html)
-
-- **Comparison** — [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
-
-- **Comparison** — [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+[ Comparison China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html) [ Comparison Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [ Comparison SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
 
 ## From files to the finished build
 
 Review the circuit board and housing together before committing to tooling and production.
 
-[Start Your Project →](https://www.pcbmold.com/request-a-quote.html)
+[Start Your Project](https://www.pcbmold.com/request-a-quote.html)
 
-1. Share the scope Send your files, sample or brief with quantities and a target date.
-2. Review the fit Check board clearance, ports, mounting and the planned assembly sequence.
-3. Approve a sample Verify assembly fit and agreed checks on the sample before tooling or a pilot run.
-4. Move to production Confirm the released files, test requirements and production quote.
+### Share the scope
+
+Send your files, sample or brief with quantities and a target date.
+
+### Review the fit
+
+Check board clearance, ports, mounting and the planned assembly sequence.
+
+### Approve a sample
+
+Verify assembly fit and agreed checks on the sample before tooling or a pilot run.
+
+### Move to production
+
+Confirm the released files, test requirements and production quote.
+
+New design concept
+
+## TH-01 Multi-Gas and Climate Monitor
+
+A desktop concept for temperature, relative humidity, oxygen (O₂), carbon monoxide (CO) and hydrogen sulfide (H₂S) monitoring.
+
+[Explore TH-01 →](https://www.pcbmold.com/th-01-temperature-humidity-logger.html)
 
 ## Compact IoT Controller
 
 A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together.
 
-[View Project →](https://www.pcbmold.com/compact-iot-controller.html)
+[View Project](https://www.pcbmold.com/compact-iot-controller.html)
 
 ## Project questions
 
-[Read the engineering guide →](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
+[Read the engineering guide](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
 
 ### Can you quote an enclosure for an existing PCB?
 
@@ -189,3 +254,9 @@ The quote can show design, samples, tooling and production unit pricing as appli
 ### Can we arrange an NDA before sharing files?
 
 Yes. Select the NDA option and submit your contact details and a brief project summary. You can leave the attachment field empty.
+
+## Can one supplier take a PCB through to a finished unit?
+
+Yes. PCBMold coordinates PCB assembly, custom enclosures, injection mold tooling and box build in Shenzhen, China. Start with a design brief, a working board or production files.
+
+[Browse buyer questions →](https://www.pcbmold.com/electronics-manufacturing-faq.html)

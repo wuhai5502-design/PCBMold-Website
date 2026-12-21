@@ -1,22 +1,22 @@
 ---
-title: "PCB Design, Fabrication & Assembly"
+title: "PCB Design, Fabrication & Turnkey Assembly"
 description: "PCB design and layout, bare-board fabrication, component sourcing and SMT assembly for prototypes, pilots and production."
 url: https://www.pcbmold.com/pcb-assembly.html
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 # PCB Design, Fabrication & Assembly
 
 Take a schematic or a product requirement through layout, fabrication and SMT assembly, with the board outline and connectors reviewed against the enclosure.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=pcb)
-
-![Close-up of a populated green circuit board with connectors and gold test pads](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
 ## At a glance
 
 - PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
+
 - Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
+
 - About 15 days from custom design to prototype sample; dates confirmed in the quote.
 
 ## From schematic to populated board
@@ -25,7 +25,7 @@ PCBMold supports PCB design and layout, bare-board fabrication, component sourci
 
 Start from a schematic or a product requirement; if the design already exists, send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting.
 
-**Typical timing:** about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
+Typical timing: about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
 
 ## Typical range for the first review
 
@@ -61,23 +61,52 @@ Stencil, paste, SMT and through-hole assembly, inspection and functional test to
 
 Five stages, reviewed as one build.
 
-1. **Design and layout** — Schematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.
-2. **DFM and file review** — Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
-3. **Fabrication and sourcing** — Release the approved board and review part availability, alternates and the assembly plan.
-4. **Assembly** — Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
-5. **Inspection and test** — AOI and X-ray where needed, then functional test to the agreed procedure and packing.
+- 01
+
+### Design and layout
+
+Schematic, stack-up, placement and routing, with the enclosure interfaces fixed before release.
+
+- 02
+
+### DFM and file review
+
+Check the Gerbers, drill data, stack-up, outline, panel and BOM against the assembly plan.
+
+- 03
+
+### Fabrication and sourcing
+
+Release the approved board and review part availability, alternates and the assembly plan.
+
+- 04
+
+### Assembly
+
+Stencil, paste, SMT and through-hole placement, reflow and any cleaning the assembly requires.
+
+- 05
+
+### Inspection and test
+
+AOI and X-ray where needed, then functional test to the agreed procedure and packing.
 
 ## What we check before release
 
 The file review is where most expensive surprises are removed: an outline that ignores the housing, a panel that will not assemble, or a BOM that cannot be sourced.
 
-[PCB assembly files checklist →](https://www.pcbmold.com/pcb-assembly-files.html)
+[PCB assembly files checklist](https://www.pcbmold.com/pcb-assembly-files.html)
 
 - Stack-up, drill data, solder mask, silkscreen and board outline
+
 - Trace, space, annular ring and copper balance
+
 - Panel, fiducials, tooling holes and breakaway method
+
 - BOM, reference designators, DNP lines and approved alternates
+
 - Connector positions and board outline against the housing
+
 - Test points, programming access and the agreed test scope
 
 ## Process and materials
@@ -85,36 +114,51 @@ The file review is where most expensive surprises are removed: an outline that i
 Confirmed against the files and the product stage before quoting.
 
 - Schematic, stack-up, placement and routing review
+
 - Rigid PCBs from single-sided to multilayer, reviewed against the files
+
 - FR-4 and higher-Tg laminates; ENIG, HASL or OSP finish as specified
+
 - SMT and through-hole assembly; turnkey or consigned parts
+
 - Board outline and panel reviewed against the enclosure and assembly
+
 - AOI, X-ray for hidden joints and functional test where the project requires it
 
 ## How the build is inspected
 
 Inspection follows the risk. A simple board may need visual and AOI checks; a fine-pitch or BGA assembly may add X-ray and functional test.
 
-[Quality and inspection process →](https://www.pcbmold.com/quality.html)
+[Quality and inspection process](https://www.pcbmold.com/quality.html)
 
 - Incoming bare board and component checks against the approved revision
+
 - Paste, placement and reflow checks; AOI after assembly
+
 - X-ray for BGA, QFN and other hidden joints where required
+
 - ICT or functional test to a written procedure, with pass/fail limits
+
 - Visual and packing checks before release
+
 - Test records kept with the build revision
 
 ## Files for a PCB quote
 
 Send the files you have; we will confirm what is missing before the quote.
 
-[Send your project details →](https://www.pcbmold.com/request-a-quote.html?service=pcb)
+[Send your project details](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
 - Schematic or source files, if design support is needed
+
 - Gerber and drill files
+
 - BOM with manufacturer part numbers
+
 - Pick-and-place or centroid file
+
 - Board STEP model and assembly drawings, if available
+
 - Test requirements and acceptable alternates
 
 ## Questions about this service
@@ -159,22 +203,16 @@ Read next
 
 Fabrication and assembly are two steps in the same build. These guides go deeper into each.
 
-- **Part 1** — [PCB fabrication: stack-up, materials and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html)
-
-- **Part 2** — [PCBA: sourcing, stencil and test coverage](https://www.pcbmold.com/pcba-assembly-guide.html)
+[ Part 1 PCB fabrication: stack-up, materials and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html) [ Part 2 PCBA: sourcing, stencil and test coverage](https://www.pcbmold.com/pcba-assembly-guide.html)
 
 ## Next steps in the build
 
-[PCB and enclosure cost drivers →](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+[PCB and enclosure cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [Material selection guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Project cases](https://www.pcbmold.com/project-cases.html)
 
-[Material selection guide →](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+[Prototype PCB Assembly for Small Batches →](https://www.pcbmold.com/prototype-pcb-assembly.html)
 
-[SMT vs through-hole assembly →](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
+## From a working PCB to a finished product
 
-[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+Start with the populated board, the mating plugs and a list of user actions. Check the tallest components under the lid and keep programming access open until firmware verification is complete. Approve the closed sample against the same drawing revision before tooling.
 
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
-
-[Project cases →](https://www.pcbmold.com/project-cases.html)
+[Plan a combined order →](https://www.pcbmold.com/pcb-assembly-and-injection-molding.html)

@@ -1,7 +1,8 @@
 ---
 title: "How to Evaluate an Electronics Manufacturer in China"
+description: "Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner."
 url: https://www.pcbmold.com/electronics-supplier-checklist.html
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # How to Evaluate an Electronics Manufacturer in China
@@ -27,3 +28,13 @@ Before tooling, record the mold identifier, ownership, storage and maintenance a
 ## Run a pilot with written acceptance criteria
 
 Pick one mechanical check and one functional test that matter to your product. For a handheld reader, check cable insertion with the lid closed and confirm the expected USB device identity. Agree who signs off the sample and how changes reach the next batch.
+
+[Review our quality process →](https://www.pcbmold.com/quality.html)
+
+[Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=full)
+
+## Choosing a Shenzhen OEM partner
+
+Ask for the company name that will appear on the order and the address responsible for each process. During a review, trace a board revision through incoming inspection, housing fit and final test. Ask which team will approve changes when the board and tool are at different sites.
+
+[Review our company profile →](https://www.pcbmold.com/about.html)

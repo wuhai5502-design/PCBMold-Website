@@ -1,64 +1,71 @@
 # PCBMold Markdown index
 
-> Clean Markdown versions of the PCBMold site for AI agents and LLM crawlers. Every page below is the same content as its HTML counterpart, without navigation or scripts.
+Last updated: 2026-12-21
 
-Last updated: 2026-12-18
+## Company and buyer support
 
-## Pages
+- [Turnkey PCB Assembly, Custom Enclosures & Box Build](https://www.pcbmold.com/md/home.md) ([HTML](https://www.pcbmold.com/))
+- [Turnkey Electronics Manufacturer in Shenzhen](https://www.pcbmold.com/md/about.md) ([HTML](https://www.pcbmold.com/about.html))
+- [Contact PCBMold in Shenzhen | PCB & Enclosure Manufacturing](https://www.pcbmold.com/md/contact.md) ([HTML](https://www.pcbmold.com/contact.html))
+- [Electronics Manufacturing FAQ](https://www.pcbmold.com/md/electronics-manufacturing-faq.md) ([HTML](https://www.pcbmold.com/electronics-manufacturing-faq.html))
+- [Electronics Manufacturing Capabilities](https://www.pcbmold.com/md/manufacturing-capabilities.md) ([HTML](https://www.pcbmold.com/manufacturing-capabilities.html))
+- [Privacy & File Handling](https://www.pcbmold.com/md/privacy.md) ([HTML](https://www.pcbmold.com/privacy.html))
+- [Quality and Inspection Process](https://www.pcbmold.com/md/quality.md) ([HTML](https://www.pcbmold.com/quality.html))
+- [Request a Quote: PCB, Enclosure & Assembly](https://www.pcbmold.com/md/request-a-quote.md) ([HTML](https://www.pcbmold.com/request-a-quote.html))
 
-- [Turnkey Electronics Manufacturer in Shenzhen | PCBMold](https://www.pcbmold.com/md/about.md) — PCBMold is the manufacturing brand of Shenzhen Xinjiahong Technology Co., Ltd., building custom PCBs, enclosures and finished electronics assemblies. (HTML: https://www.pcbmold.com/about.html)
-- [Box Build Assembly Services | PCBMold](https://www.pcbmold.com/md/box-build-assembly.md) — Box build assembly that integrates the board, housing, wiring, controls and labeling into one tested unit with an agreed acceptance plan. (HTML: https://www.pcbmold.com/box-build-assembly.html)
-- [China vs Local Manufacturing: Which Fits Your Build | PCBMold](https://www.pcbmold.com/md/china-vs-local-manufacturing.md) — A practical comparison of local and China-based manufacturing for custom PCBs, enclosures and assembly: tooling, freight, communication, IP and volume. (HTML: https://www.pcbmold.com/china-vs-local-manufacturing.html)
-- [Compact IoT Controller: PCB and Enclosure Case | PCBMold](https://www.pcbmold.com/md/compact-iot-controller.md) — A controller assembly showing how PCB mounting, connector openings and a two-part housing are planned together. (HTML: https://www.pcbmold.com/compact-iot-controller.html)
-- [Contact & Contactless Card Reader | PCBMold](https://www.pcbmold.com/md/contact-card-reader.md) — A dual-interface card reader built as one project: PCB design, custom enclosure, assembly and test for access control, kiosk and identification devices. (HTML: https://www.pcbmold.com/contact-card-reader.html)
-- [Contact PCBMold in Shenzhen | PCB & Enclosure Manufacturing](https://www.pcbmold.com/md/contact.md) — Contact PCBMold in Shenzhen by email, phone or WhatsApp for PCB, enclosure and assembly projects. Send a short project summary to start. (HTML: https://www.pcbmold.com/contact.html)
-- [Enclosure Design & Tooling Services | PCBMold](https://www.pcbmold.com/md/custom-electronics-enclosures.md) — Enclosure design around your PCB, prototype fit checks, 3D printing, CNC machining and injection mold tooling for production. (HTML: https://www.pcbmold.com/custom-electronics-enclosures.html)
-- [How to Design a Custom Enclosure for an Existing PCB | PCBMold](https://www.pcbmold.com/md/design-enclosure-for-existing-pcb.md) — A practical checklist for designing an enclosure around an existing PCB: board geometry, connector clearance, mounting, materials and the first fit check. (HTML: https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
-- [Enclosure Process: 3D Printing vs CNC vs Molding | PCBMold](https://www.pcbmold.com/md/enclosure-manufacturing-process.md) — Compare 3D printing, CNC machining and injection molding for custom electronics enclosures: when each process fits, design rules, tooling and cost drivers. (HTML: https://www.pcbmold.com/enclosure-manufacturing-process.html)
-- [Engineering Guides: PCB, Enclosure & Assembly | PCBMold](https://www.pcbmold.com/md/engineering-guides.md) — Engineering guides for PCB, enclosure and assembly projects: board-to-housing fit, process choice, fabrication and assembly files. (HTML: https://www.pcbmold.com/engineering-guides.html)
-- [Turnkey PCB Assembly, Custom Enclosures & Box Build | PCBMold](https://www.pcbmold.com/md/home.md) — Turnkey PCB design, fabrication and SMT assembly, custom enclosure design and mold tooling, and box build assembly from prototype to production. (HTML: https://www.pcbmold.com/)
-- [Injection Molding Tooling: Before the Steel Is Cut | PCBMold](https://www.pcbmold.com/md/injection-molding-tooling-guide.md) — The tooling decisions that are expensive to change later: draft, wall thickness, gates, cooling, cavitation, steel choice and the T1 first article. (HTML: https://www.pcbmold.com/injection-molding-tooling-guide.html)
-- [Lead Time and MOQ for PCB, Enclosure and Assembly | PCBMold](https://www.pcbmold.com/md/lead-time-moq-guide.md) — How lead time and MOQ are set for custom PCB, enclosure and assembly projects, where the 15-day prototype and 30-day mold-to-shipment timelines come from. (HTML: https://www.pcbmold.com/lead-time-moq-guide.html)
-- [Biometric Tablets: The Sensor Window Decision | PCBMold](https://www.pcbmold.com/md/news-biometric-tablet-sensor-window.md) — Why the fingerprint, iris or face window on a biometric tablet is an optical, mechanical and sealing decision, not a cut-out in the housing. (HTML: https://www.pcbmold.com/news-biometric-tablet-sensor-window.html)
-- [New Decision Guides: Cost, Timing, Materials and Terms | PCBMold](https://www.pcbmold.com/md/news-decision-guides.md) — Four new guides explain what drives cost, how lead time and MOQ work, how to choose materials, and the terms a custom project uses. (HTML: https://www.pcbmold.com/news-decision-guides.html)
-- [Dual-Interface Card Reader: PCB to Finished Unit | PCBMold](https://www.pcbmold.com/md/news-dual-interface-reader.md) — A contact and contactless card reader built as one project: PCB, custom housing, assembly and test, now documented on the PCBMold site. (HTML: https://www.pcbmold.com/news-dual-interface-reader.html)
-- [From Idea to Finished Unit | PCBMold News](https://www.pcbmold.com/md/news-full-process-solution.md) — PCBMold supports the full electronics manufacturing path, from idea and schematic to PCB, custom enclosure, assembly and finished unit delivery. (HTML: https://www.pcbmold.com/news-full-process-solution.html)
-- [Low-Volume Turnkey PCBA & Enclosure Checklist | PCBMold](https://www.pcbmold.com/md/news-low-volume-turnkey-pcba-pilot.md) — A pilot-build checklist for low-volume turnkey PCBA with a custom enclosure: supply model, DFM, fit sample, tooling, test and quote inputs. (HTML: https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html)
-- [New Manufacturing Series: PCB, PCBA and Tooling | PCBMold](https://www.pcbmold.com/md/news-manufacturing-series.md) — Three new guides follow one board from fabrication to assembly and into the tooling: stack-up, PCBA process and injection molding decisions. (HTML: https://www.pcbmold.com/news-manufacturing-series.html)
-- [PCB Assembly Test Plan: AOI, X-Ray, ICT & FCT | PCBMold](https://www.pcbmold.com/md/news-pcb-assembly-test-plan.md) — How to choose AOI, X-ray, ICT and functional test for a PCB assembly, and what to put in the test plan before the build. (HTML: https://www.pcbmold.com/news-pcb-assembly-test-plan.html)
-- [What Happens After You Send a Quote Request | PCBMold](https://www.pcbmold.com/md/news-quote-process.md) — A confirmation on the page, a reply within 24 hours, and the two dates that matter: 15 days to prototype and 30 days from mold to shipment. (HTML: https://www.pcbmold.com/news-quote-process.html)
-- [Rugged Biometric Tablets: Five Decisions Before Tooling | PCBMold](https://www.pcbmold.com/md/news-rugged-biometric-tablet-guide.md) — Five decisions for a field biometric tablet: ingress and cleaning, drop and mount, thermal path, sensor service and the test plan before tooling. (HTML: https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html)
-- [PCBMold News: PCB, Enclosure & Assembly Projects | PCBMold](https://www.pcbmold.com/md/news.md) — Read PCBMold news on OEM and ODM electronics manufacturing, from schematic and PCB to enclosure, assembly and delivery. (HTML: https://www.pcbmold.com/news.html)
-- [PCB Assembly Files: Gerber, BOM & Pick-and-Place | PCBMold](https://www.pcbmold.com/md/pcb-assembly-files.md) — A checklist for PCB assembly files: Gerber and drill data, BOM details, pick-and-place data, assembly drawings, revision control and common mistakes. (HTML: https://www.pcbmold.com/pcb-assembly-files.html)
-- [PCB Design, Fabrication & Turnkey Assembly | PCBMold](https://www.pcbmold.com/md/pcb-assembly.md) — PCB design and layout, bare-board fabrication, component sourcing and SMT assembly for prototypes, pilots and production. (HTML: https://www.pcbmold.com/pcb-assembly.html)
-- [What Drives PCB, Enclosure and Assembly Cost | PCBMold](https://www.pcbmold.com/md/pcb-enclosure-cost-guide.md) — How PCB fabrication, component sourcing, tooling, assembly and testing drive custom electronics cost, and what to settle before requesting a quote. (HTML: https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
-- [PCB and Enclosure Materials: A Selection Guide | PCBMold](https://www.pcbmold.com/md/pcb-enclosure-materials-guide.md) — How to choose PCB laminate, copper, surface finish, solder mask and enclosure plastics for a custom electronics product, with the trade-offs that matter. (HTML: https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
-- [PCB Fabrication: Stack-Up, Materials and DFM | PCBMold](https://www.pcbmold.com/md/pcb-fabrication-guide.md) — How layer count, base material, copper weight, surface finish and panelisation affect PCB fabrication, and the DFM checks to run before release. (HTML: https://www.pcbmold.com/pcb-fabrication-guide.html)
-- [PCB, PCBA and Injection Molding Glossary | PCBMold](https://www.pcbmold.com/md/pcb-manufacturing-glossary.md) — A practical glossary of PCB, PCBA, enclosure and injection molding terms used in custom electronics manufacturing, from Gerber and BOM to T1 and DFM. (HTML: https://www.pcbmold.com/pcb-manufacturing-glossary.html)
-- [PCBA Assembly: Sourcing, SMT and Test | PCBMold](https://www.pcbmold.com/md/pcba-assembly-guide.md) — What changes when a bare PCB becomes an assembly: sourcing model, stencil and reflow, inspection, test coverage and the details that cause rework. (HTML: https://www.pcbmold.com/pcba-assembly-guide.html)
-- [Privacy & File Handling | PCBMold](https://www.pcbmold.com/md/privacy.md) — Learn how PCBMold handles project details and files you share after using the quote form. (HTML: https://www.pcbmold.com/privacy.html)
-- [PCB, Enclosure and Assembly Project Cases | PCBMold](https://www.pcbmold.com/md/project-cases.md) — Three electronics project cases showing how a PCB, housing, connectors and assembly sequence are planned together. (HTML: https://www.pcbmold.com/project-cases.html)
-- [Quality and Inspection Process | PCBMold](https://www.pcbmold.com/md/quality.md) — How PCBMold reviews files, checks boards and housings, and records the checks and revisions that a production build depends on. (HTML: https://www.pcbmold.com/quality.html)
-- [Request a Quote: PCB, Enclosure & Assembly | PCBMold](https://www.pcbmold.com/md/request-a-quote.md) — Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development. (HTML: https://www.pcbmold.com/request-a-quote.html)
-- [SMT vs Through-Hole Assembly: Choosing the Process | PCBMold](https://www.pcbmold.com/md/smt-vs-through-hole-assembly.md) — How SMT and through-hole assembly differ in density, cost, thermal and mechanical requirements, and why most boards use both. (HTML: https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
-- [Turnkey vs Consigned PCB Assembly: Who Buys the Parts | PCBMold](https://www.pcbmold.com/md/turnkey-vs-consigned-assembly.md) — How turnkey and consigned PCB assembly differ in sourcing risk, cost control, lead time, traceability and substitution approval. (HTML: https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
-- [USB Fingerprint Reader: Custom Housing & PCB | PCBMold](https://www.pcbmold.com/md/usb-fingerprint-reader.md) — USB fingerprint reader with a custom compact housing, sensor window and PCB assembly, developed from board layout to finished unit. (HTML: https://www.pcbmold.com/usb-fingerprint-reader.html)
+## Manufacturing services
 
-## Machine-readable files
+- [Box Build Assembly Services](https://www.pcbmold.com/md/box-build-assembly.md) ([HTML](https://www.pcbmold.com/box-build-assembly.html))
+- [Enclosure Design & Tooling Services](https://www.pcbmold.com/md/custom-electronics-enclosures.md) ([HTML](https://www.pcbmold.com/custom-electronics-enclosures.html))
+- [PCB Design, Fabrication & Turnkey Assembly](https://www.pcbmold.com/md/pcb-assembly.md) ([HTML](https://www.pcbmold.com/pcb-assembly.html))
+- [Prototype PCB Assembly for Small Batches](https://www.pcbmold.com/md/prototype-pcb-assembly.md) ([HTML](https://www.pcbmold.com/prototype-pcb-assembly.html))
 
-- [llms.txt](https://www.pcbmold.com/llms.txt)
-- [llms-full.txt](https://www.pcbmold.com/llms-full.txt)
-- [ai-agents.md](https://www.pcbmold.com/ai-agents.md)
-- [sitemap.xml](https://www.pcbmold.com/sitemap.xml)
-- [feed.xml](https://www.pcbmold.com/feed.xml)
+## Project examples
 
-- [Prototype PCB Assembly for Small Batches](https://www.pcbmold.com/md/prototype-pcb-assembly.md) — Plan a first PCB build in Shenzhen with component sourcing, board bring-up and enclosure fit checks before you release a pilot batch.
+- [Compact IoT Controller: PCB and Enclosure Case](https://www.pcbmold.com/md/compact-iot-controller.md) ([HTML](https://www.pcbmold.com/compact-iot-controller.html))
+- [Contact & Contactless Card Reader](https://www.pcbmold.com/md/contact-card-reader.md) ([HTML](https://www.pcbmold.com/contact-card-reader.html))
+- [PCB, Enclosure and Assembly Project Cases](https://www.pcbmold.com/md/project-cases.md) ([HTML](https://www.pcbmold.com/project-cases.html))
+- [USB Fingerprint Reader: Custom Housing & PCB](https://www.pcbmold.com/md/usb-fingerprint-reader.md) ([HTML](https://www.pcbmold.com/usb-fingerprint-reader.html))
 
-- [How to Estimate Electronics Manufacturing Costs](https://www.pcbmold.com/md/electronics-project-cost.md) — Compare quotes for a finished electronic product by separating engineering, tooling, per-unit assembly, testing and freight.
+## Design concepts
 
-- [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) — Use a sample order to check sourcing, tooling ownership, revision control and test records before choosing an OEM manufacturing partner.
+- [TH-01 Multi-Gas and Climate Monitor](https://www.pcbmold.com/md/th-01-temperature-humidity-logger.md) ([HTML](https://www.pcbmold.com/th-01-temperature-humidity-logger.html))
 
-- [TH-01 Multi-Gas and Climate Monitor](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) — OEM design concept
+## Engineering and purchasing guides
 
-- [TH-01 Concept Adds Oxygen, CO and H₂S to the Display](https://www.pcbmold.com/news-th-01-five-readings.html) — PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen.
-- [TH-01 Design Note: How to Tell a Missing Reading from Zero](https://www.pcbmold.com/news-th-01-missing-readings.html) — A proposed USB-C export for the TH-01 pairs each reading with a status field so a gap in the record stays visible.
+- [China vs Local Manufacturing: Which Fits Your Build](https://www.pcbmold.com/md/china-vs-local-manufacturing.md) ([HTML](https://www.pcbmold.com/china-vs-local-manufacturing.html))
+- [How to Design a Custom Enclosure for an Existing PCB](https://www.pcbmold.com/md/design-enclosure-for-existing-pcb.md) ([HTML](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html))
+- [Building 100, 1,000 or 10,000 Electronic Devices](https://www.pcbmold.com/md/electronics-batch-sizes.md) ([HTML](https://www.pcbmold.com/electronics-batch-sizes.html))
+- [Manufacturing a Complete Electronic Product in China](https://www.pcbmold.com/md/electronics-manufacturing-china.md) ([HTML](https://www.pcbmold.com/electronics-manufacturing-china.html))
+- [How to Estimate Electronics Manufacturing Costs](https://www.pcbmold.com/md/electronics-project-cost.md) ([HTML](https://www.pcbmold.com/electronics-project-cost.html))
+- [How to Evaluate an Electronics Manufacturer in China](https://www.pcbmold.com/md/electronics-supplier-checklist.md) ([HTML](https://www.pcbmold.com/electronics-supplier-checklist.html))
+- [Enclosure Process: 3D Printing vs CNC vs Molding](https://www.pcbmold.com/md/enclosure-manufacturing-process.md) ([HTML](https://www.pcbmold.com/enclosure-manufacturing-process.html))
+- [Engineering Guides: PCB, Enclosure & Assembly](https://www.pcbmold.com/md/engineering-guides.md) ([HTML](https://www.pcbmold.com/engineering-guides.html))
+- [Injection Molding Tooling: Before the Steel Is Cut](https://www.pcbmold.com/md/injection-molding-tooling-guide.md) ([HTML](https://www.pcbmold.com/injection-molding-tooling-guide.html))
+- [Developing a Custom IoT Device for Production](https://www.pcbmold.com/md/iot-device-development.md) ([HTML](https://www.pcbmold.com/iot-device-development.html))
+- [Lead Time and MOQ for PCB, Enclosure and Assembly](https://www.pcbmold.com/md/lead-time-moq-guide.md) ([HTML](https://www.pcbmold.com/lead-time-moq-guide.html))
+- [PCB Assembly and Injection Molding Under One Order](https://www.pcbmold.com/md/pcb-assembly-and-injection-molding.md) ([HTML](https://www.pcbmold.com/pcb-assembly-and-injection-molding.html))
+- [PCB Assembly Files: Gerber, BOM & Pick-and-Place](https://www.pcbmold.com/md/pcb-assembly-files.md) ([HTML](https://www.pcbmold.com/pcb-assembly-files.html))
+- [What Drives PCB, Enclosure and Assembly Cost](https://www.pcbmold.com/md/pcb-enclosure-cost-guide.md) ([HTML](https://www.pcbmold.com/pcb-enclosure-cost-guide.html))
+- [PCB and Enclosure Materials: A Selection Guide](https://www.pcbmold.com/md/pcb-enclosure-materials-guide.md) ([HTML](https://www.pcbmold.com/pcb-enclosure-materials-guide.html))
+- [PCB Fabrication: Stack-Up, Materials and DFM](https://www.pcbmold.com/md/pcb-fabrication-guide.md) ([HTML](https://www.pcbmold.com/pcb-fabrication-guide.html))
+- [PCB, PCBA and Injection Molding Glossary](https://www.pcbmold.com/md/pcb-manufacturing-glossary.md) ([HTML](https://www.pcbmold.com/pcb-manufacturing-glossary.html))
+- [PCBA Assembly: Sourcing, SMT and Test](https://www.pcbmold.com/md/pcba-assembly-guide.md) ([HTML](https://www.pcbmold.com/pcba-assembly-guide.html))
+- [SMT vs Through-Hole Assembly: Choosing the Process](https://www.pcbmold.com/md/smt-vs-through-hole-assembly.md) ([HTML](https://www.pcbmold.com/smt-vs-through-hole-assembly.html))
+- [A First Manufacturing Brief for Electronics Startups](https://www.pcbmold.com/md/startup-electronics-brief.md) ([HTML](https://www.pcbmold.com/startup-electronics-brief.html))
+- [Turnkey vs Consigned PCB Assembly: Who Buys the Parts](https://www.pcbmold.com/md/turnkey-vs-consigned-assembly.md) ([HTML](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html))
+
+## News
+
+- [Biometric Tablets: The Sensor Window Decision](https://www.pcbmold.com/md/news-biometric-tablet-sensor-window.md) ([HTML](https://www.pcbmold.com/news-biometric-tablet-sensor-window.html))
+- [New Decision Guides: Cost, Timing, Materials and Terms](https://www.pcbmold.com/md/news-decision-guides.md) ([HTML](https://www.pcbmold.com/news-decision-guides.html))
+- [Dual-Interface Card Reader: PCB to Finished Unit](https://www.pcbmold.com/md/news-dual-interface-reader.md) ([HTML](https://www.pcbmold.com/news-dual-interface-reader.html))
+- [From Idea to Finished Unit](https://www.pcbmold.com/md/news-full-process-solution.md) ([HTML](https://www.pcbmold.com/news-full-process-solution.html))
+- [Low-Volume Turnkey PCBA & Enclosure Checklist](https://www.pcbmold.com/md/news-low-volume-turnkey-pcba-pilot.md) ([HTML](https://www.pcbmold.com/news-low-volume-turnkey-pcba-pilot.html))
+- [New Manufacturing Series: PCB, PCBA and Tooling](https://www.pcbmold.com/md/news-manufacturing-series.md) ([HTML](https://www.pcbmold.com/news-manufacturing-series.html))
+- [PCB Assembly Test Plan: AOI, X-Ray, ICT & FCT](https://www.pcbmold.com/md/news-pcb-assembly-test-plan.md) ([HTML](https://www.pcbmold.com/news-pcb-assembly-test-plan.html))
+- [What Happens After You Send a Quote Request](https://www.pcbmold.com/md/news-quote-process.md) ([HTML](https://www.pcbmold.com/news-quote-process.html))
+- [Rugged Biometric Tablets: Five Decisions Before Tooling](https://www.pcbmold.com/md/news-rugged-biometric-tablet-guide.md) ([HTML](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html))
+- [TH-01 Concept Adds Oxygen, CO and H₂S to the Display](https://www.pcbmold.com/md/news-th-01-five-readings.md) ([HTML](https://www.pcbmold.com/news-th-01-five-readings.html))
+- [TH-01 Design Note: How to Tell a Missing Reading from Zero](https://www.pcbmold.com/md/news-th-01-missing-readings.md) ([HTML](https://www.pcbmold.com/news-th-01-missing-readings.html))
+- [PCBMold News: PCB, Enclosure & Assembly Projects](https://www.pcbmold.com/md/news.md) ([HTML](https://www.pcbmold.com/news.html))

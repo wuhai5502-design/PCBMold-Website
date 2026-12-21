@@ -1,26 +1,26 @@
 ---
-title: "PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test"
+title: "PCB Assembly Test Plan: AOI, X-Ray, ICT & FCT"
 description: "How to choose AOI, X-ray, ICT and functional test for a PCB assembly, and what to put in the test plan before the build."
 url: https://www.pcbmold.com/news-pcb-assembly-test-plan.html
 updated: 2026-12-11
 ---
 
-# PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test
-
 Build note
+
+# PCB Assembly Test Plan: AOI, X-Ray, ICT and Functional Test
 
 How to choose AOI, X-ray, ICT and functional test for a PCB assembly, and what to put in the test plan before the build.
 
 December 11, 2026 · PCBMold
 
-![Populated PCB with connectors and test points](https://www.pcbmold.com/assets/images/pcb-assembly-800.webp)
-
-_Populated PCB with connectors and test points_
+Populated PCB with connectors and test points
 
 ## At a glance
 
 - A test plan allocates risk; not every board needs every test.
+
 - AOI and X-ray find process defects; ICT and functional test verify electrical behaviour.
+
 - Test access, pass/fail limits and records have to be defined before release.
 
 A PCB assembly test plan is not a list of machines. It is a decision about where a defect is most likely, where it is cheapest to catch, and what evidence the build needs to release. The right plan can be modest; the wrong plan can add cost without reducing risk.
@@ -30,10 +30,15 @@ A PCB assembly test plan is not a list of machines. It is a decision about where
 List what can go wrong before choosing a test. For a typical SMT board, the list includes:
 
 - Missing, wrong or reversed components.
+
 - Open joints, bridges, insufficient solder or voids.
+
 - Placement offset, tombstoning or a part that is not seated.
+
 - Connector damage, contamination or a poor press-fit.
+
 - Firmware, programming or configuration errors.
+
 - A function that only fails when the board is powered and connected.
 
 The test plan should name which of these it is meant to catch, and which are left to the process or the supplier's own controls.
@@ -50,11 +55,11 @@ The test plan should name which of these it is meant to catch, and which are lef
 
 ## Match the test to the stage
 
-**Prototype:** visual and AOI checks, plus a functional test that proves the board can be powered, programmed and connected. The goal is learning, so the procedure can be manual and the fixture can be simple.
+Prototype: visual and AOI checks, plus a functional test that proves the board can be powered, programmed and connected. The goal is learning, so the procedure can be manual and the fixture can be simple.
 
-**Pilot:** add X-ray where the package or the process makes hidden joints a real risk. If the volume and the test access justify it, add ICT to catch opens, shorts and values before the functional test. The pilot is also where the fixture and the pass/fail limits are proven.
+Pilot: add X-ray where the package or the process makes hidden joints a real risk. If the volume and the test access justify it, add ICT to catch opens, shorts and values before the functional test. The pilot is also where the fixture and the pass/fail limits are proven.
 
-**Production:** keep the tests that found real defects in the pilot, and define sampling for the rest. A test that has never found a failure may still be worth keeping as a process check, but that should be a documented decision, not an accident.
+Production: keep the tests that found real defects in the pilot, and define sampling for the rest. A test that has never found a failure may still be worth keeping as a process check, but that should be a documented decision, not an accident.
 
 ## Test access and fixtures
 
@@ -64,12 +69,17 @@ For a functional test, define the harness, the firmware version, the configurati
 
 ## What to write in the test plan
 
-1. The failure modes the plan is meant to catch.
-2. The test method for each one, and the stage where it runs.
-3. Test access, fixture and programming requirements.
-4. Pass/fail limits and the revision they apply to.
-5. What happens to a failed unit: rework, retest or scrap.
-6. The records kept with the build, and who reviews them.
+- The failure modes the plan is meant to catch.
+
+- The test method for each one, and the stage where it runs.
+
+- Test access, fixture and programming requirements.
+
+- Pass/fail limits and the revision they apply to.
+
+- What happens to a failed unit: rework, retest or scrap.
+
+- The records kept with the build, and who reviews them.
 
 ## When a test is not worth it
 
@@ -97,16 +107,8 @@ Keep the test result, the board revision, the fixture or programme version and t
 
 Send the board, the failure risks and the test requirement. We will review the coverage before the pilot.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All news →](https://www.pcbmold.com/news.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All news](https://www.pcbmold.com/news.html)
 
 ## Related reading
 
-[PCBA assembly guide →](https://www.pcbmold.com/pcba-assembly-guide.html)
-
-[Quality and inspection process →](https://www.pcbmold.com/quality.html)
-
-[SMT vs through-hole assembly →](https://www.pcbmold.com/smt-vs-through-hole-assembly.html)
-
-[PCB design and assembly services →](https://www.pcbmold.com/pcb-assembly.html)
+[PCBA assembly guide](https://www.pcbmold.com/pcba-assembly-guide.html) [Quality and inspection process](https://www.pcbmold.com/quality.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [PCB design and assembly services](https://www.pcbmold.com/pcb-assembly.html)

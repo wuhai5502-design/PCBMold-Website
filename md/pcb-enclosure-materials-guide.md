@@ -1,37 +1,41 @@
 ---
-title: "PCB and Enclosure Materials: Choosing for the Product, Not the Catalogue"
+title: "PCB and Enclosure Materials: A Selection Guide"
 description: "How to choose PCB laminate, copper, surface finish, solder mask and enclosure plastics for a custom electronics product, with the trade-offs that matter."
 url: https://www.pcbmold.com/pcb-enclosure-materials-guide.html
 updated: 2026-12-02
 ---
 
-# PCB and Enclosure Materials: Choosing for the Product, Not the Catalogue
-
 Decision guide · Materials
+
+# PCB and Enclosure Materials: Choosing for the Product, Not the Catalogue
 
 A material is a set of behaviours, not a label. The right choice depends on the environment, the assembly process and how the product will be used.
 
 Last updated: December 2, 2026 · PCBMold
 
-![Material swatches for FR-4, ABS, PC, PA66 and ENIG](https://www.pcbmold.com/assets/images/guide-materials.png)
-
-_Board, finish, plastic and gasket are one system; changing one can change the others._
+Board, finish, plastic and gasket are one system; changing one can change the others.
 
 ## Key takeaways
 
 - Start with the environment: temperature, humidity, UV, chemicals, impact and ingress.
+
 - FR-4 covers most indoor boards; higher Tg, CTI, Dk and Df matter only when the application needs them.
+
 - Surface finish is an assembly decision as much as a corrosion decision: flatness and shelf life matter.
+
 - Enclosure plastics trade impact strength, heat resistance, UV stability, cost and appearance; specify the grade, not only the family.
 
 ## Start with the environment
 
 Material selection starts with the conditions the product will see, not with a preferred supplier catalogue. Four questions narrow the field quickly:
 
-- **Temperature:** operating temperature, reflow exposure and any thermal cycling.
-- **Environment:** indoor, outdoor, humidity, UV, salt, chemicals or cleaning agents.
-- **Mechanical:** drop, impact, vibration, mounting torque and connector insertion force.
-- **Compliance:** flammability, RoHS or REACH declarations, and any customer-specific material restrictions.
+- Temperature: operating temperature, reflow exposure and any thermal cycling.
+
+- Environment: indoor, outdoor, humidity, UV, salt, chemicals or cleaning agents.
+
+- Mechanical: drop, impact, vibration, mounting torque and connector insertion force.
+
+- Compliance: flammability, RoHS or REACH declarations, and any customer-specific material restrictions.
 
 Write the answers down before comparing materials. A material that is better on one axis can be worse on another, and the trade-off should be visible.
 
@@ -42,7 +46,9 @@ Standard FR-4 is the default for most indoor electronics because it is widely av
 For high-voltage spacing, compare CTI rather than only the Tg. For RF or high-speed designs, compare Dk and Df, and treat the stack-up as part of the electrical design. For a product that will be stored or shipped in humid conditions, check moisture absorption and the surface finish together, not separately.
 
 - Ask for the laminate datasheet and compare Tg, Td, CTE and moisture absorption.
+
 - Check the assembly temperature and the number of reflow passes, not only the operating temperature.
+
 - For outdoor or humid products, plan conformal coating or another protection method as well.
 
 ## Copper and surface finish
@@ -86,19 +92,22 @@ Finish is both functional and cosmetic. A texture can hide flow marks and finger
 ## How to specify a material
 
 - Name the family and the grade, not only “ABS” or “PC”.
+
 - State the environment, the expected life and any cleaning or sterilization exposure.
+
 - Give the flammability, RoHS or REACH requirement and who provides the declaration.
+
 - For plastics, state the colour, texture, gloss and the cosmetic acceptance standard.
+
 - For the PCB, state the laminate, Tg or CTI requirement, copper weight and finish on the fabrication drawing.
+
 - Ask for a sample or a T1 part before approving a production finish.
 
 ## Need help choosing a material?
 
 Send the environment, the process and the cosmetic requirement. We will narrow the options and flag the trade-offs before the design is frozen.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## Material questions
 
@@ -130,14 +139,8 @@ Read next
 
 The material decision is only useful if the process and the tool can hold it.
 
-- **Guide** — [PCB fabrication: stack-up, laminate and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html)
-
-- **Guide** — [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html)
+[ Guide PCB fabrication: stack-up, laminate and DFM](https://www.pcbmold.com/pcb-fabrication-guide.html) [ Guide 3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html)
 
 ## Related capabilities
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
-
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[Injection molding tooling →](https://www.pcbmold.com/injection-molding-tooling-guide.html)
+[PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Injection molding tooling](https://www.pcbmold.com/injection-molding-tooling-guide.html)

@@ -1,39 +1,47 @@
 ---
-title: "Request a Quote"
+title: "Request a Quote: PCB, Enclosure & Assembly"
 description: "Send your project summary and get a quote for PCB fabrication, custom enclosures, box build assembly or full OEM / ODM development."
 url: https://www.pcbmold.com/request-a-quote.html
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # Request a Quote
 
 Send a short project summary and we will reply within 24 hours with the next steps. If you already have files, mention them in the summary and we will confirm the safest way to share them.
 
-Provide an email and project summary. Optionally include your starting point, services, quantity, timeline and NDA preference.
-
 ## Typical timing
 
-- **Custom design to prototype:** about 15 days
-- **Mold start to shipment:** about 30 days
+Custom design to prototype
+
+about 15 days
+
+Mold start to shipment
+
+about 30 days
 
 Typical for a standard project; tooling, testing and quantity can change the schedule.
 
 ## What happens next
 
-1. We read the summary and check the scope against the services you need.
-2. We reply within 24 hours, with questions or a request for drawings if something is missing.
-3. The quote sets out the applicable parts: design, prototypes, tooling, assembly and production units.
+- We read the summary and check the scope against the services you need.
+
+- We reply within 24 hours, with questions or a request for drawings if something is missing.
+
+- The quote sets out the applicable parts: design, prototypes, tooling, assembly and production units.
 
 ## What to include
 
 - Product type and how it will be used
+
 - PCB, enclosure or assembly scope
+
 - Prototype and production quantity
+
 - Target date and any fixed interfaces
 
 ## Prefer email or chat?
 
-Email [sales@pcbmold.com](mailto:sales@pcbmold.com) or [chat on WhatsApp](https://wa.me/8613927498231). Both reach the same project team.
+Email [sales@pcbmold.com](mailto:sales@pcbmold.com) or [chat on WhatsApp](https://wa.me/8613927498231) . Both reach the same project team.
 
 ## Quote questions
 

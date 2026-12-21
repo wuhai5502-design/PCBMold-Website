@@ -1,5 +1,6 @@
 ---
 title: "Prototype PCB Assembly for Small Batches"
+description: "Plan a first PCB build in Shenzhen with component sourcing, board bring-up and enclosure fit checks before you release a pilot batch."
 url: https://www.pcbmold.com/prototype-pcb-assembly.html
 updated: 2026-12-18
 ---
@@ -27,3 +28,7 @@ Ask for a first-unit checkpoint before the rest of the batch. Specify the firmwa
 ## What to send for pricing
 
 Provide the prototype quantity, expected pilot volume and target date. Ask for stencil and setup charges on separate lines so the repeat price is clear. Mention files in your inquiry and arrange an NDA before sharing sensitive designs.
+
+[Review PCB assembly capabilities →](https://www.pcbmold.com/pcb-assembly.html)
+
+[Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=pcb)

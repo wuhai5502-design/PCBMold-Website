@@ -1,27 +1,28 @@
 ---
-title: "Lead Time and MOQ: What Sets the Date and the Minimum"
+title: "Lead Time and MOQ for PCB, Enclosure and Assembly"
 description: "How lead time and MOQ are set for custom PCB, enclosure and assembly projects, where the 15-day prototype and 30-day mold-to-shipment timelines come from."
 url: https://www.pcbmold.com/lead-time-moq-guide.html
 updated: 2026-12-02
 ---
 
-# Lead Time and MOQ: What Sets the Date and the Minimum
-
 Decision guide · Timing
+
+# Lead Time and MOQ: What Sets the Date and the Minimum
 
 A date is a chain of decisions, not a single promise. The two dates buyers ask about most are the prototype sample and the shipment after tooling.
 
 Last updated: December 2, 2026 · PCBMold
 
-![15 days from custom design to prototype and 30 days from mold start to shipment](https://www.pcbmold.com/assets/images/guide-lead-time.png)
-
-_Typical timing for a standard project; tooling, testing and quantity can change the schedule._
+Typical timing for a standard project; tooling, testing and quantity can change the schedule.
 
 ## Key takeaways
 
 - Two clocks matter: custom design to prototype sample (about 15 days) and mold start to shipment (about 30 days).
+
 - Both are typical for a standard project. A new tool, a difficult part or an added test can move the date.
+
 - MOQ is set by panel size, component reels, tool cavitation, setup and material minimums, not by a single company rule.
+
 - The fastest way to a reliable date is a frozen design, approved parts and a test plan agreed before the build.
 
 ## Two clocks, not one
@@ -37,29 +38,78 @@ Both numbers are typical for a standard project. They are not a guarantee: a too
 
 ## Where the 15 days go
 
-1. **Scope and interface review** — Confirm the board outline, connectors, display, mounting points and the functions the sample has to demonstrate.
-2. **Design and DFM** — Fix the schematic, layout, stack-up, housing model and the fabrication and assembly files.
-3. **Parts and build** — Release the board, confirm the BOM and build the sample with the intended connectors and hardware.
-4. **Fit and function check** — Assemble the sample, check the interfaces and record what has to change before tooling or production.
+- 01
+
+### Scope and interface review
+
+Confirm the board outline, connectors, display, mounting points and the functions the sample has to demonstrate.
+
+- 02
+
+### Design and DFM
+
+Fix the schematic, layout, stack-up, housing model and the fabrication and assembly files.
+
+- 03
+
+### Parts and build
+
+Release the board, confirm the BOM and build the sample with the intended connectors and hardware.
+
+- 04
+
+### Fit and function check
+
+Assemble the sample, check the interfaces and record what has to change before tooling or production.
 
 The 15 days assumes the design inputs are ready and the decisions are made in the first review. If the product definition is still moving, the clock restarts with each change.
 
 ## Where the 30 days go
 
-1. **Tool design and steel** — Finalise the parting line, gates, cooling, ejection and any slide or insert, then cut the tool.
-2. **T1 first article** — Mold the first parts, check dimensions, fit and cosmetics, and record the corrections.
-3. **Correction and T2 if needed** — Adjust steel or process, then re-check the parts that changed. Some tools need more than one round.
-4. **Production and assembly** — Run the production parts, assemble the units and complete the agreed tests.
-5. **Packing and shipment** — Label, pack and release the shipment against the agreed documents and Incoterm.
+- 01
+
+### Tool design and steel
+
+Finalise the parting line, gates, cooling, ejection and any slide or insert, then cut the tool.
+
+- 02
+
+### T1 first article
+
+Mold the first parts, check dimensions, fit and cosmetics, and record the corrections.
+
+- 03
+
+### Correction and T2 if needed
+
+Adjust steel or process, then re-check the parts that changed. Some tools need more than one round.
+
+- 04
+
+### Production and assembly
+
+Run the production parts, assemble the units and complete the agreed tests.
+
+- 05
+
+### Packing and shipment
+
+Label, pack and release the shipment against the agreed documents and Incoterm.
 
 ## What can move the date
 
 - A design change after the tool or the board is released.
+
 - A part on allocation, a long lead time or a missing approved alternate.
+
 - A tool with a slide, an insert or a cosmetic texture that needs more trial rounds.
+
 - An unresolved test plan, a missing fixture or a firmware version that is not ready.
+
 - A first article that needs a steel change rather than a process adjustment.
+
 - Material shortage, a public holiday or a shipping booking that closes earlier than expected.
+
 - Documentation, compliance or labeling that is completed after production instead of before it.
 
 ## What MOQ means
@@ -70,12 +120,17 @@ That is why MOQ changes with the project. A simple board with common parts can r
 
 ## What sets MOQ
 
-- **Panel:** the number of boards that fit a standard panel, and how much of the panel is used.
-- **Components:** reel or cut-tape minimums, and parts that are only sold in full reels.
-- **Tool:** cavitation, setup and the number of parts needed to justify the tool.
-- **Material:** plastic or sheet minimum purchases, and color or grade changes.
-- **Setup:** stencil, programming, test fixture and line changeover time.
-- **Yield:** the number of units needed to deliver the accepted quantity after scrap.
+- Panel: the number of boards that fit a standard panel, and how much of the panel is used.
+
+- Components: reel or cut-tape minimums, and parts that are only sold in full reels.
+
+- Tool: cavitation, setup and the number of parts needed to justify the tool.
+
+- Material: plastic or sheet minimum purchases, and color or grade changes.
+
+- Setup: stencil, programming, test fixture and line changeover time.
+
+- Yield: the number of units needed to deliver the accepted quantity after scrap.
 
 ## Can you order less than the MOQ?
 
@@ -84,26 +139,32 @@ Often yes, through a prototype or pilot path rather than a production order. The
 ## How to shorten the schedule
 
 - Freeze the interfaces early: board outline, connector positions, display window and mounting points.
+
 - Approve alternates for long-lead parts before the BOM is released.
+
 - Use a prototype process for the first fit check instead of waiting for production tooling.
+
 - Agree the test plan and fixtures while the board is being built, not after it arrives.
+
 - Keep one revision owner; parallel edits to the same files cost more time than they save.
 
 ## What to send to confirm a date
 
 - The current files and a clear revision number.
+
 - Prototype and production quantities, and the date you need the units.
+
 - Which parts are consigned and which are sourced.
+
 - The test, packing and compliance requirements.
+
 - Any hard deadline, such as a trade show, installation or regulatory submission.
 
 ## Need a date you can plan around?
 
 Send the scope, quantity and target date. We will confirm the prototype and tooling path before committing to a schedule.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## Lead time and MOQ questions
 
@@ -139,18 +200,8 @@ Read next
 
 A date is easier to hold when the cost drivers and the materials are settled at the same time.
 
-- **Guide** — [What actually drives PCB and enclosure cost](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
-
-- **Guide** — [Choosing PCB and enclosure materials](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+[ Guide What actually drives PCB and enclosure cost](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [ Guide Choosing PCB and enclosure materials](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
 
 ## Related capabilities and comparisons
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
-
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
-
-[China vs local manufacturing →](https://www.pcbmold.com/china-vs-local-manufacturing.html)
-
-[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+[PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html) [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

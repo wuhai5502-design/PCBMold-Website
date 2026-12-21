@@ -5,17 +5,15 @@ url: https://www.pcbmold.com/news-decision-guides.html
 updated: 2026-12-04
 ---
 
-# New Decision Guides: Cost, Timing, Materials and Terms
-
 News
+
+# New Decision Guides: Cost, Timing, Materials and Terms
 
 Four guides for the questions that arrive before a quote: what it costs, how long it takes, what it is made of, and what the words mean.
 
 December 4, 2026 · PCBMold
 
-![Four decision guides covering cost, lead time, materials and a glossary](https://www.pcbmold.com/assets/images/guide-cost.png)
-
-_The new guides sit together on the engineering guides page, under Cost, timing and materials._
+The new guides sit together on the engineering guides page, under Cost, timing and materials.
 
 We have published four decision guides for the questions that come before a quote. They are written for buyers and engineers who need to make a choice, not read a catalogue: what drives cost, how the schedule is set, how to choose a material, and what the terms in a file package or a tooling review actually mean.
 
@@ -51,7 +49,7 @@ A shared vocabulary shortens the review. The same word should mean the same thin
 
 ## Where to find them
 
-The four guides are collected under [Cost, timing and materials](https://www.pcbmold.com/engineering-guides.html#decision-guides) on the engineering guides page. They are also linked from the [PCB and PCBA service page](https://www.pcbmold.com/pcb-assembly.html), the [enclosure service page](https://www.pcbmold.com/custom-electronics-enclosures.html) and the [quote form](https://www.pcbmold.com/request-a-quote.html).
+The four guides are collected under [Cost, timing and materials](https://www.pcbmold.com/engineering-guides.html#decision-guides) on the engineering guides page. They are also linked from the [PCB and PCBA service page](https://www.pcbmold.com/pcb-assembly.html) , the [enclosure service page](https://www.pcbmold.com/custom-electronics-enclosures.html) and the [quote form](https://www.pcbmold.com/request-a-quote.html) .
 
 If you want the process view instead, the [manufacturing series announcement](https://www.pcbmold.com/news-manufacturing-series.html) explains the three fabrication, assembly and tooling guides.
 
@@ -59,14 +57,8 @@ If you want the process view instead, the [manufacturing series announcement](ht
 
 Send the files or the question. We will use the same vocabulary in the review and the quote.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All news →](https://www.pcbmold.com/news.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All news](https://www.pcbmold.com/news.html)
 
 ## Related news
 
-[What happens after you send a quote request →](https://www.pcbmold.com/news-quote-process.html)
-
-[New manufacturing series: PCB, PCBA and tooling →](https://www.pcbmold.com/news-manufacturing-series.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[What happens after you send a quote request](https://www.pcbmold.com/news-quote-process.html) [New manufacturing series: PCB, PCBA and tooling](https://www.pcbmold.com/news-manufacturing-series.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)

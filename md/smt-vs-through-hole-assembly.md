@@ -5,23 +5,24 @@ url: https://www.pcbmold.com/smt-vs-through-hole-assembly.html
 updated: 2026-12-04
 ---
 
-# SMT vs Through-Hole Assembly: Choosing the Process
-
 Comparison guide · Assembly
+
+# SMT vs Through-Hole Assembly: Choosing the Process
 
 The choice is usually made per part, not per board. Density, current, mechanical load and rework decide which process fits.
 
 Last updated: December 4, 2026 · PCBMold
 
-![PCB cross-section showing an SMT part on pads and a through-hole part with leads](https://www.pcbmold.com/assets/images/compare-smt-tht.png)
-
-_The process decision is per part; the board usually needs both._
+The process decision is per part; the board usually needs both.
 
 ## Key takeaways
 
 - SMT places parts on pads and reflows them; through-hole parts have leads that pass through the board.
+
 - SMT suits dense, small, fine-pitch parts; through-hole suits connectors, transformers, high-power and mechanically loaded parts.
+
 - Most production boards are mixed, and the cost of hand or selective soldering belongs in the comparison.
+
 - The layout decision affects pads, apertures, hole size, annular ring, panel design and test access.
 
 ## Two processes, one board
@@ -46,8 +47,11 @@ The useful question is not “SMT or THT?” but “which process does this part
 SMT is the default for dense digital and mixed-signal boards. It allows small packages, fine pitch, double-sided assembly and a compact outline. A reflow oven handles many parts in one pass, which is why SMT is usually the lower-cost process at volume for the parts it can place.
 
 - Fine-pitch ICs, passives, sensors and modules.
+
 - Double-sided assemblies where one side must stay clear.
+
 - Thermal pads and exposed pads that need a controlled reflow profile.
+
 - Products where board area is the constraint.
 
 SMT is not automatically right for a large connector. A heavy part can be damaged by a cable pull or a drop; a through-hole or a reinforced mounting may be the better choice.
@@ -57,8 +61,11 @@ SMT is not automatically right for a large connector. A heavy part can be damage
 Through-hole is still the right process for parts that carry mechanical load, high current or a lot of heat. A connector that is plugged and unplugged repeatedly, a transformer, a relay or a terminal block often benefits from a lead that passes through the board and a solder joint with a visible barrel fill.
 
 - Connectors, terminals and parts under cable or drop load.
+
 - Power components and parts that need a strong thermal path.
+
 - Parts that are easier to service or replace with a soldering iron.
+
 - Designs where the mechanical interface matters more than density.
 
 Through-hole does not mean “old”. A modern mixed board uses SMT for the dense logic and through-hole for the interfaces that must survive handling.
@@ -71,33 +78,57 @@ The cost is not only the solder joint. It is the stencil, the paste, the placeme
 
 ## Design implications
 
-- **Pads and apertures:** SMT pads need the right stencil aperture; too much paste causes bridging, too little causes opens.
-- **Holes and annular rings:** through-hole parts need a finished hole, a lead clearance and enough annular ring for a reliable joint.
-- **Clearance:** a through-hole barrel and a nearby SMT pad can compete for space; check the assembly drawing, not only the schematic.
-- **Panel design:** wave solder and selective solder need rails, clearance and sometimes a pallet.
-- **Test access:** leave test points that both processes can reach after assembly.
+- Pads and apertures: SMT pads need the right stencil aperture; too much paste causes bridging, too little causes opens.
+
+- Holes and annular rings: through-hole parts need a finished hole, a lead clearance and enough annular ring for a reliable joint.
+
+- Clearance: a through-hole barrel and a nearby SMT pad can compete for space; check the assembly drawing, not only the schematic.
+
+- Panel design: wave solder and selective solder need rails, clearance and sometimes a pallet.
+
+- Test access: leave test points that both processes can reach after assembly.
 
 ## How to choose
 
-1. **Start with the part** — Package, current, thermal load, mechanical load and serviceability decide the process more than a board-level preference.
-2. **Check the assembly sequence** — If the board is double-sided or has tall parts, the order of SMT and through-hole changes the fixture and the handling.
-3. **Count the exceptions** — A few through-hole parts may be hand-soldered; many may justify wave or selective equipment.
-4. **Design the test** — Decide how each joint will be inspected and how the assembly will be tested before the layout is frozen.
+- 01
+
+### Start with the part
+
+Package, current, thermal load, mechanical load and serviceability decide the process more than a board-level preference.
+
+- 02
+
+### Check the assembly sequence
+
+If the board is double-sided or has tall parts, the order of SMT and through-hole changes the fixture and the handling.
+
+- 03
+
+### Count the exceptions
+
+A few through-hole parts may be hand-soldered; many may justify wave or selective equipment.
+
+- 04
+
+### Design the test
+
+Decide how each joint will be inspected and how the assembly will be tested before the layout is frozen.
 
 ## What to send
 
 - Gerber, drill, BOM and pick-and-place files.
+
 - Assembly drawing with connector and polarity marks.
+
 - Which parts are through-hole, and any hand-solder or selective-solder requirement.
+
 - Test plan and any keep-out or coating requirement.
 
 ## Have a mixed-technology board?
 
 Send the files and the assembly drawing. We will review the through-hole content, the soldering method and the test access before quoting.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## SMT and through-hole questions
 
@@ -129,14 +160,8 @@ Read next
 
 The sourcing model and the process choice both affect the build.
 
-- **Guide** — [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
-
-- **Guide** — [PCBA: from bare board to tested assembly](https://www.pcbmold.com/pcba-assembly-guide.html)
+[ Guide Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [ Guide PCBA: from bare board to tested assembly](https://www.pcbmold.com/pcba-assembly-guide.html)
 
 ## Related capabilities
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
-
-[PCB assembly files →](https://www.pcbmold.com/pcb-assembly-files.html)
-
-[Request a quote →](https://www.pcbmold.com/request-a-quote.html)
+[PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [PCB assembly files](https://www.pcbmold.com/pcb-assembly-files.html) [Request a quote](https://www.pcbmold.com/request-a-quote.html)

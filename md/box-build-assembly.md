@@ -1,22 +1,22 @@
 ---
-title: "Box Build Assembly"
+title: "Box Build Assembly Services"
 description: "Box build assembly that integrates the board, housing, wiring, controls and labeling into one tested unit with an agreed acceptance plan."
 url: https://www.pcbmold.com/box-build-assembly.html
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 # Box Build Assembly
 
 Bring the board, enclosure, connectors and cables together with a defined assembly sequence and acceptance checks for the finished unit.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html?service=box)
-
-![An assembled controller next to an open enclosure with its installed circuit board](https://www.pcbmold.com/assets/images/box-build-800.webp)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=box)
 
 ## At a glance
 
 - One supplier for board, housing, wiring, labels and the agreed test.
+
 - Turnkey or consigned parts; the scope is fixed before the pilot build.
+
 - A documented pilot sets the assembly sequence for repeatable production.
 
 ## One unit, not a box of parts
@@ -25,7 +25,7 @@ Box build brings the board, housing, wiring and controls together. The assembly 
 
 Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
 
-**Typical timing:** mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
+Typical timing: mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
 
 ## Review points
 
@@ -45,10 +45,29 @@ Use the approved pilot build and documented assembly instructions to define repe
 
 Four stages, reviewed as one build.
 
-1. **Scope and BOM** — Confirm which parts are supplied by you, which are sourced, and how the unit is configured.
-2. **Pilot build** — Assemble the first units to the drawing, record the sequence and fix any access or fit issues.
-3. **Test** — Run the agreed functional and safety checks, record the results and identify the firmware or configuration.
-4. **Production and packing** — Repeat the approved build, label and pack to the agreed requirement.
+- 01
+
+### Scope and BOM
+
+Confirm which parts are supplied by you, which are sourced, and how the unit is configured.
+
+- 02
+
+### Pilot build
+
+Assemble the first units to the drawing, record the sequence and fix any access or fit issues.
+
+- 03
+
+### Test
+
+Run the agreed functional and safety checks, record the results and identify the firmware or configuration.
+
+- 04
+
+### Production and packing
+
+Repeat the approved build, label and pack to the agreed requirement.
 
 ## What changes from pilot to production
 
@@ -73,20 +92,27 @@ The quote states which parts are included, the approved alternates, and who owns
 Confirmed against the files and the product stage before quoting.
 
 - Board, housing, cables, connectors, panel hardware and labels
+
 - Turnkey sourcing or consigned parts, with substitution approval defined
+
 - Firmware programming and configuration records
+
 - Functional test fixtures and written pass/fail limits
+
 - Packing, accessories and carton marking
 
 ## Details for a box build quote
 
 Send the files you have; we will confirm what is missing before the quote.
 
-[Send your project details →](https://www.pcbmold.com/request-a-quote.html?service=box)
+[Send your project details](https://www.pcbmold.com/request-a-quote.html?service=box)
 
 - PCB and enclosure files, or supply details for each part
+
 - Assembly drawing and wiring diagram
+
 - Firmware and test instructions if required
+
 - Packing, labeling and acceptance requirements
 
 ## Questions about this service
@@ -123,16 +149,16 @@ Read next
 
 Assembly brings two tracks together. These guides cover the board build and the housing tooling on either side.
 
-- **Part 2** — [PCBA: sourcing, stencil and test coverage](https://www.pcbmold.com/pcba-assembly-guide.html)
-
-- **Part 3** — [Injection molding tooling: before the steel is cut](https://www.pcbmold.com/injection-molding-tooling-guide.html)
+[ Part 2 PCBA: sourcing, stencil and test coverage](https://www.pcbmold.com/pcba-assembly-guide.html) [ Part 3 Injection molding tooling: before the steel is cut](https://www.pcbmold.com/injection-molding-tooling-guide.html)
 
 ## Connected services
 
-[Lead time and MOQ →](https://www.pcbmold.com/lead-time-moq-guide.html)
+[Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html) [PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Project cases](https://www.pcbmold.com/project-cases.html)
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
+[How to Estimate Electronics Manufacturing Costs →](https://www.pcbmold.com/electronics-project-cost.html)
 
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
+## From an idea to a production release
 
-[Project cases →](https://www.pcbmold.com/project-cases.html)
+Define the product behavior first. Approve a functional board, then a housing fit sample, then a complete pilot unit. Record the drawing revisions, firmware version and inspection result at each step. A repeat order should reference the approved pilot and any signed changes.
+
+[Plan a complete order →](https://www.pcbmold.com/electronics-manufacturing-china.html)

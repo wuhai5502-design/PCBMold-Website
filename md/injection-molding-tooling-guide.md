@@ -1,21 +1,19 @@
 ---
-title: "Injection Molding Tooling: What to Settle Before the Steel Is Cut"
+title: "Injection Molding Tooling: Before the Steel Is Cut"
 description: "The tooling decisions that are expensive to change later: draft, wall thickness, gates, cooling, cavitation, steel choice and the T1 first article."
 url: https://www.pcbmold.com/injection-molding-tooling-guide.html
 updated: 2026-12-02
 ---
 
-# Injection Molding Tooling: What to Settle Before the Steel Is Cut
-
 Manufacturing series · Part 3 of 3
+
+# Injection Molding Tooling: What to Settle Before the Steel Is Cut
 
 A mold is a set of hardened decisions. The review before the tool is the cheapest part of the project, and the last chance to treat the housing as a design.
 
 Last updated: December 2, 2026 · PCBMold
 
-![Molded electronics enclosure halves with standoffs, screw bosses and connector openings](https://www.pcbmold.com/assets/images/custom-enclosure-800.webp)
-
-_Molded housing halves: draft, wall thickness, gates and cooling are settled before the steel is cut._
+Molded housing halves: draft, wall thickness, gates and cooling are settled before the steel is cut.
 
 A mold is a set of hardened decisions. Once the steel is cut, changing a wall, a gate or an ejector position costs time and money. The review before the tool is the cheapest part of the project, and it is also the last chance to treat the housing as a design rather than a drawing.
 
@@ -26,9 +24,13 @@ Tooling is not only a manufacturing purchase. It is the point where the part, th
 Most tooling problems are visible in the part before the tool exists. A wall that is too thick sinks; a wall that is too thin short-shots; an undercut without a slide cannot be ejected. Review the part against the basic rules before the tool layout is fixed.
 
 - Keep walls as uniform as the design allows, typically 1.5–3 mm depending on material and part size.
+
 - Add 1–2° of draft on walls in the direction of pull.
+
 - Use ribs for stiffness instead of thick sections, and keep rib bases thin enough to avoid sink.
+
 - Give internal corners a radius; sharp corners concentrate stress and are harder to fill.
+
 - Identify every undercut and decide between a slide, a lifter or a design change.
 
 ## Cavitation and layout
@@ -60,9 +62,13 @@ Every polymer shrinks as it cools, and the tool is cut slightly larger to compen
 T1 is the first article from the tool, not a production release. Check dimensions against the drawing, fit it to the real board or mating part, inspect cosmetic surfaces, and record gate, ejector and weld-line marks. Measure warp on a flat surface after the part has cooled. T1 usually leads to a correction list; T2 confirms it.
 
 - Dimensional report on the critical features.
+
 - Fit check with the PCB, gasket, connectors and fasteners.
+
 - Cosmetic check under the agreed lighting and texture.
+
 - Warp and shrinkage measurement after cooling.
+
 - Written approval before the tool is modified.
 
 ## Handover and maintenance
@@ -72,18 +78,20 @@ A tool is an asset that outlives the first order. Ask for the tool drawings, the
 ## Common tooling mistakes
 
 - Cutting the tool before the draft and wall thickness are reviewed.
+
 - Putting the gate on a visible surface and discovering the mark at T1.
+
 - Leaving an undercut in the design and adding a slide after the quote.
+
 - Specifying texture or gloss after the steel is polished.
+
 - Approving T1 without a dimensional report or a fit check.
 
 ## Before the steel is cut
 
 Send the 3D part, the material and the planned volume. We will review draft, gates, cooling and the T1 plan before the tool is quoted.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## Questions from this part
 
@@ -107,8 +115,4 @@ P20 for moderate volumes, H13 for higher volume or abrasive material, S136 where
 
 ## Related capabilities
 
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[3D printing, CNC or injection molding →](https://www.pcbmold.com/enclosure-manufacturing-process.html)
-
-[Enclosure for an existing PCB →](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
+[Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [3D printing, CNC or injection molding](https://www.pcbmold.com/enclosure-manufacturing-process.html) [Enclosure for an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)

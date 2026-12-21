@@ -2,6 +2,29 @@
 
 window.dataLayer = window.dataLayer || [];
 
+// Carry only a recognized source label between local pages. No cookies or storage.
+const sources = new Map(Object.entries({
+  'chatgpt.com':'ChatGPT', 'chat.openai.com':'ChatGPT', 'perplexity.ai':'Perplexity',
+  'copilot.microsoft.com':'Copilot', 'gemini.google.com':'Gemini', 'claude.ai':'Claude',
+  'google.com':'Google', 'bing.com':'Bing'
+}));
+const incoming = new URLSearchParams(location.search);
+const refHost = document.referrer ? new URL(document.referrer).hostname : '';
+const sourceLabel = [incoming.get('utm_source'), incoming.get('via'), refHost]
+  .map(v => sources.get((v || '').toLowerCase().replace(/^www\./,'')))
+  .find(Boolean);
+if (sourceLabel && /^https?:$/.test(location.protocol)) {
+  window.dataLayer.push({ event:'discovery_source', source_label:sourceLabel });
+  const key = [...sources].find(pair => pair[1] === sourceLabel)[0];
+  document.querySelectorAll('a[href]').forEach(a => {
+    if (a.origin !== location.origin || !a.pathname.endsWith('.html') || a.pathname === location.pathname) return;
+    const url = new URL(a.href);
+    url.searchParams.set('via', key);
+    a.href = url.href;
+  });
+}
+
+
 if (location.hostname === 'pcbmold.com') {
   location.replace('https://www.pcbmold.com' + location.pathname + location.search + location.hash);
 }
@@ -31,6 +54,8 @@ if (menu && navigation) {
 const briefForm = document.querySelector('[data-project-brief]');
 
 if (briefForm) {
+  const sourceField = briefForm.querySelector('[name="discovery_source"]');
+  if (sourceField && sourceLabel) sourceField.value = sourceLabel;
   const typeField = briefForm.querySelector('[name="project_type"]');
   const subjectField = briefForm.querySelector('[name="subject"]');
   const emailField = briefForm.querySelector('[name="email"]');
@@ -63,6 +88,7 @@ if (briefForm) {
       '',
       fieldValue('details')
     ];
+    if (fieldValue('discovery_source')) lines.push('Source: ' + fieldValue('discovery_source'));
     if (briefForm.elements.nda.checked) lines.push('', 'NDA required before files are shared.');
     return lines.join('\n');
   };
@@ -74,7 +100,7 @@ if (briefForm) {
     successPanel.hidden = false;
     successPanel.focus({ preventScroll: true });
     successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    window.dataLayer.push({ event: 'quote_success' });
+    window.dataLayer.push({ event: 'quote_success', source_label: sourceField?.value || 'Unspecified' });
   };
 
   const showError = () => {
@@ -125,7 +151,7 @@ if (briefForm) {
     new: 'Full product: PCB, enclosure and assembly',
     full: 'Full product: PCB, enclosure and assembly'
   };
-  const params = new URLSearchParams(location.search);
+  const params = incoming;
   if (params.get('product') === 'th01') {
     const details = briefForm.elements.details;
     if (!details.value) details.value = 'TH-01 prototype inquiry (temperature, humidity, O₂, CO and H₂S) — ';
@@ -170,6 +196,7 @@ if (briefForm) {
     try {
       const data = new FormData(briefForm);
       data.delete('redirect');
+      if (!sourceField?.value) data.delete('discovery_source');
       if (scope()) data.set('requested_services', scope());
       const response = await fetch(briefForm.action, {
         method: 'POST',

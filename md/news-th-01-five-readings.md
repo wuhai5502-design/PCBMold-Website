@@ -1,14 +1,19 @@
 ---
 title: "TH-01 Concept Adds Oxygen, CO and H₂S to the Display"
+description: "PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen."
 url: https://www.pcbmold.com/news-th-01-five-readings.html
 updated: 2026-12-21
 ---
 
 # TH-01 Concept Adds Oxygen, CO and H₂S to the Display
 
-2026-12-21 · PCBMold
-
 PCBMold has updated its desktop temperature and humidity logger concept to show five readings on one screen.
+
+December 21, 2026
+
+· PCBMold
+
+TH-01 design rendering with simulated values.
 
 ## What changed on the screen
 
@@ -28,4 +33,10 @@ A useful brief starts with where the unit would sit, which gases matter and how 
 
 The TH-01 is a design concept. All readings shown are simulated. Do not rely on it for personal protection or safety decisions.
 
-[TH-01 concept](https://www.pcbmold.com/th-01-temperature-humidity-logger.html)
+## Planning a custom monitor?
+
+[Explore the TH-01 →](https://www.pcbmold.com/th-01-temperature-humidity-logger.html) [Discuss a prototype →](https://www.pcbmold.com/request-a-quote.html?service=full&product=th01)
+
+## Related news
+
+[TH-01 Design Note: How to Tell a Missing Reading from Zero](https://www.pcbmold.com/news-th-01-missing-readings.html) [All news →](https://www.pcbmold.com/news.html)

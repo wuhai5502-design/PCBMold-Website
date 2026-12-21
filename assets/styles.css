@@ -696,3 +696,18 @@ input[readonly] { background: var(--paper); }
 .scope input[type=checkbox] {width:18px;height:18px;min-height:0;padding:0}
 @media(max-width:760px){.review-grid{grid-template-columns:1fr}.hero-content h1{font-size:clamp(1.85rem,9.2vw,3.55rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.buyer-nav{display:flex;flex-wrap:wrap;gap:.65rem;margin:2rem 0}
+.buyer-nav a{background:var(--soft);color:var(--green-deep);border-radius:9px;font-weight:600;padding:.55rem .9rem;text-decoration:none}
+.buyer-nav a:hover{background:var(--lime)}
+.buyer-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:3rem;margin:3rem 0}
+.buyer-section h2{font-size:clamp(1.45rem,2.5vw,2rem)}
+.guide-links li{margin:.7rem 0}
+.footer-links{flex-wrap:wrap}
+@media(max-width:760px){.buyer-section{grid-template-columns:1fr;gap:1rem;margin:2.5rem 0}}
+
+@media(max-width:720px){
+  .whatsapp-pill{width:48px;height:48px;padding:4px;right:10px;gap:0;animation:none}
+  .whatsapp-pill .wa-label{display:none}
+  .buyer-section summary{scroll-margin-bottom:82px}
+}

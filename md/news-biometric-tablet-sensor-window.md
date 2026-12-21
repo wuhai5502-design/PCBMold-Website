@@ -1,21 +1,19 @@
 ---
-title: "Biometric Tablets: The Sensor Window Is a System Decision"
+title: "Biometric Tablets: The Sensor Window Decision"
 description: "Why the fingerprint, iris or face window on a biometric tablet is an optical, mechanical and sealing decision, not a cut-out in the housing."
 url: https://www.pcbmold.com/news-biometric-tablet-sensor-window.html
 updated: 2026-12-07
 ---
 
-# Biometric Tablets: The Sensor Window Is a System Decision
-
 News
+
+# Biometric Tablets: The Sensor Window Is a System Decision
 
 A biometric tablet is not a tablet with a hole cut in the bezel. The sensor, the window, the seal and the board have to be designed as one optical path.
 
 December 7, 2026 · PCBMold
 
-![Biometric tablet with fingerprint, iris and face sensor options](https://www.pcbmold.com/assets/images/cover-biometric-sensors.png)
-
-_The sensor window sits where optics, mechanics, sealing and privacy meet._
+The sensor window sits where optics, mechanics, sealing and privacy meet.
 
 Biometric tablets are appearing in access control, identity enrollment, field service and kiosk applications. The temptation is to treat the biometric sensor as a module that can be dropped into an existing tablet design. In practice, the sensor window is one of the first decisions that affects the housing, the seal and the test plan.
 
@@ -23,9 +21,11 @@ Biometric tablets are appearing in access control, identity enrollment, field se
 
 Fingerprint, iris and face recognition place different demands on the device. A fingerprint sensor needs contact and a defined platen. An iris camera needs a controlled distance, illumination and an infrared-transparent window. A face camera needs a field of view and may need near-infrared illumination for liveness checks.
 
-- **Fingerprint:** platen material, coating, scratch resistance and cleaning.
-- **Iris:** IR transmission, camera angle, working distance and visible feedback.
-- **Face:** field of view, NIR illumination, display brightness and privacy.
+- Fingerprint: platen material, coating, scratch resistance and cleaning.
+
+- Iris: IR transmission, camera angle, working distance and visible feedback.
+
+- Face: field of view, NIR illumination, display brightness and privacy.
 
 The choice is not only recognition performance. It decides where the user stands, how the device is held, how the window is cleaned and how the housing is sealed.
 
@@ -56,9 +56,13 @@ A biometric device needs visible feedback: where to look, where to place a finge
 ## What to settle before tooling
 
 - The biometric modality and the sensor's optical or contact requirements.
+
 - The window material, coating, thickness and transmission target.
+
 - The seal method, service access and cleaning procedure.
+
 - The sensor position, flex route, shielding and thermal environment.
+
 - The test plan for capture quality, sealing and drop or field handling.
 
 If you already have a sensor or a board, the [USB fingerprint reader](https://www.pcbmold.com/usb-fingerprint-reader.html) shows how a sensor window and housing are reviewed together. The [enclosure fit guide](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html) covers the board-to-window dimensions, and the [materials guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) covers window and plastic selection.
@@ -67,14 +71,8 @@ If you already have a sensor or a board, the [USB fingerprint reader](https://ww
 
 Send the sensor, the board and the intended use. We will review the window, seal, board and test plan as one design.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All news →](https://www.pcbmold.com/news.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All news](https://www.pcbmold.com/news.html)
 
 ## Related news
 
-[Rugged biometric tablets: five decisions before tooling →](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html)
-
-[USB fingerprint reader: housing and PCB →](https://www.pcbmold.com/usb-fingerprint-reader.html)
-
-[Designing an enclosure around an existing PCB →](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)
+[Rugged biometric tablets: five decisions before tooling](https://www.pcbmold.com/news-rugged-biometric-tablet-guide.html) [USB fingerprint reader: housing and PCB](https://www.pcbmold.com/usb-fingerprint-reader.html) [Designing an enclosure around an existing PCB](https://www.pcbmold.com/design-enclosure-for-existing-pcb.html)

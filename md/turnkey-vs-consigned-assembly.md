@@ -5,23 +5,24 @@ url: https://www.pcbmold.com/turnkey-vs-consigned-assembly.html
 updated: 2026-12-04
 ---
 
-# Turnkey vs Consigned PCB Assembly: Who Buys the Parts
-
 Comparison guide · Sourcing
+
+# Turnkey vs Consigned PCB Assembly: Who Buys the Parts
 
 The assembly process can be the same; the difference is who buys the components, who carries the shortage and who approves the substitute.
 
 Last updated: December 4, 2026 · PCBMold
 
-![Turnkey and consigned assembly flows showing who buys the parts](https://www.pcbmold.com/assets/images/compare-turnkey-consigned.png)
-
-_The BOM stays the same; the party carrying the purchase changes._
+The BOM stays the same; the party carrying the purchase changes.
 
 ## Key takeaways
 
 - Turnkey means the assembler buys the parts; consigned means the customer supplies them.
+
 - Turnkey is simpler to administer; consigned gives more control when you already have an approved vendor list or inventory.
+
 - The hidden costs sit in inbound inspection, kitting, shortage risk, scrap and the time spent chasing parts.
+
 - Whichever model you choose, the BOM needs approved alternates and one person accountable for substitution.
 
 ## The process is the same; the risk is not
@@ -48,7 +49,9 @@ Turnkey is the simpler model to administer. You send the BOM and the assembly fi
 The trade-off is visibility. The parts may be bundled into a unit price, so it is harder to see the component cost, the markup and the effect of a substitute. Ask for the sourcing assumptions: which parts are quoted, which are approved alternates, and what happens if a part is not available.
 
 - Good fit when the team is small or the BOM is still being consolidated.
+
 - Good fit when the assembler already has a reliable supply base for those parts.
+
 - Less fit when you have negotiated prices or an approved vendor list you must use.
 
 ## Consigned: you keep control of the parts
@@ -58,17 +61,24 @@ Consigned assembly keeps the component decision with you. That can be valuable w
 The trade-off is work. You have to buy, inspect, kit and deliver the parts, and you carry the shortage risk. If a reel is short or a part is damaged, the line can stop while you replace it. The assembler should still check what arrives and tell you what is missing before the build starts.
 
 - Good fit when you have an approved vendor list or existing stock.
+
 - Good fit when the customer requires traceability to their own purchase.
+
 - Less fit when the team cannot manage kitting, shipping and shortages.
 
 ## The costs that do not appear on the BOM
 
-- **Inbound inspection:** checking part numbers, packaging, moisture sensitivity and damage.
-- **Kitting:** counting, bagging, labelling and matching the kit to the work order.
-- **Shortage risk:** the cost of a line stop when one part is missing.
-- **Scrap:** who pays for a part damaged during assembly.
-- **Handling and markup:** the difference between the part price and the price in the quote.
-- **Administration:** purchase orders, freight, customs and returns.
+- Inbound inspection: checking part numbers, packaging, moisture sensitivity and damage.
+
+- Kitting: counting, bagging, labelling and matching the kit to the work order.
+
+- Shortage risk: the cost of a line stop when one part is missing.
+
+- Scrap: who pays for a part damaged during assembly.
+
+- Handling and markup: the difference between the part price and the price in the quote.
+
+- Administration: purchase orders, freight, customs and returns.
 
 ## Who approves a substitute
 
@@ -78,26 +88,47 @@ The [assembly files checklist](https://www.pcbmold.com/pcb-assembly-files.html) 
 
 ## Which model fits?
 
-1. **Choose turnkey when speed matters** — You want one supplier to own sourcing, kitting and the build, and you do not need to see the part-level cost.
-2. **Choose consigned when control matters** — You have an approved vendor list, existing inventory or a traceability requirement that stays with your purchase.
-3. **Use a mixed model** — Consign the critical or long-lead parts and let the assembler source the rest. State clearly which is which.
-4. **Write the rules down** — Substitution approval, incoming inspection, scrap, shortage and payment terms should be in the quote, not discovered later.
+- 01
+
+### Choose turnkey when speed matters
+
+You want one supplier to own sourcing, kitting and the build, and you do not need to see the part-level cost.
+
+- 02
+
+### Choose consigned when control matters
+
+You have an approved vendor list, existing inventory or a traceability requirement that stays with your purchase.
+
+- 03
+
+### Use a mixed model
+
+Consign the critical or long-lead parts and let the assembler source the rest. State clearly which is which.
+
+- 04
+
+### Write the rules down
+
+Substitution approval, incoming inspection, scrap, shortage and payment terms should be in the quote, not discovered later.
 
 ## What to send
 
 - BOM with manufacturer part numbers, reference designators and DNP lines.
+
 - Approved alternates, or the rule for approving them.
+
 - Which parts are consigned, the kit list and the delivery date.
+
 - Assembly drawing, test plan and packing requirement.
+
 - Traceability or compliance requirements.
 
 ## Not sure which sourcing model fits?
 
 Send the BOM and the quantities. We will show which parts are easier to source and where consigning gives you more control.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## Turnkey vs consigned questions
 
@@ -129,14 +160,8 @@ Read next
 
 Where the parts come from and where the build happens are linked.
 
-- **Guide** — [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html)
-
-- **Guide** — [What actually drives PCB and enclosure cost](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
+[ Guide China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html) [ Guide What actually drives PCB and enclosure cost](https://www.pcbmold.com/pcb-enclosure-cost-guide.html)
 
 ## Related capabilities
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
-
-[Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
-
-[Request a quote →](https://www.pcbmold.com/request-a-quote.html)
+[PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Request a quote](https://www.pcbmold.com/request-a-quote.html)

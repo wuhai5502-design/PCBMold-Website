@@ -1,27 +1,28 @@
 ---
-title: "PCB, Enclosure and Assembly Cost: What Actually Drives the Number"
+title: "What Drives PCB, Enclosure and Assembly Cost"
 description: "How PCB fabrication, component sourcing, tooling, assembly and testing drive custom electronics cost, and what to settle before requesting a quote."
 url: https://www.pcbmold.com/pcb-enclosure-cost-guide.html
 updated: 2026-12-02
 ---
 
-# PCB, Enclosure and Assembly Cost: What Actually Drives the Number
-
 Decision guide · Cost
+
+# PCB, Enclosure and Assembly Cost: What Actually Drives the Number
 
 A quote is not a price list. It is the sum of a board, a bill of materials, a tool, an assembly sequence and a test plan. Change one and the number moves.
 
 Last updated: December 2, 2026 · PCBMold
 
-![Diagram of cost drivers for a custom electronics project](https://www.pcbmold.com/assets/images/guide-cost.png)
-
-_The useful question is not only what a part costs, but what the next stage will cost because of it._
+The useful question is not only what a part costs, but what the next stage will cost because of it.
 
 ## Key takeaways
 
 - Most of the cost is fixed by choices made before the quote: stack-up, part selection, tooling approach and test scope.
+
 - Tooling is a one-time cost; the unit price depends on quantity, material, cycle time and yield.
+
 - A lower unit price can come from a higher quantity, a simpler design or a narrower test scope. Those are different trade-offs.
+
 - The most useful inquiry includes files, quantity, target date and the tests the product must pass.
 
 ## Why the same product can quote differently
@@ -44,18 +45,24 @@ For a custom electronics project, cost usually sits in five pools. Breaking the 
 
 The board is usually the smallest part of a finished unit, but it sets the yield of everything after it. Layer count is the biggest lever: a four-layer board can solve return-path and routing problems that a two-layer board cannot, and the extra fabrication cost may be smaller than the cost of a respin.
 
-- **Size and panel:** the price follows the panel, not only the board. A small change in outline can improve the number of boards per panel.
-- **Copper and finish:** two-ounce copper or ENIG can be justified by current, thermal or pad flatness; if not, a standard finish is usually enough.
-- **Tolerance and inspection:** fine line, small annular ring, via-in-pad or a tight impedance target add process steps and review time.
-- **Quantity:** fabrication has setup costs; a prototype panel and a production panel are not priced the same way per board.
+- Size and panel: the price follows the panel, not only the board. A small change in outline can improve the number of boards per panel.
+
+- Copper and finish: two-ounce copper or ENIG can be justified by current, thermal or pad flatness; if not, a standard finish is usually enough.
+
+- Tolerance and inspection: fine line, small annular ring, via-in-pad or a tight impedance target add process steps and review time.
+
+- Quantity: fabrication has setup costs; a prototype panel and a production panel are not priced the same way per board.
 
 ## Components and assembly
 
 On a populated board, the BOM often carries more cost uncertainty than the bare board. A part that is available in a reel, with an approved alternate, is easier to build than a part that must be sourced from one broker. The assembly process also matters: a board with fine-pitch parts, a press-fit connector and a selective conformal coat needs more process control than a single-sided board with a few through-hole parts.
 
 - Check the approved manufacturer part number, the package and the temperature grade, not only the value.
+
 - Ask for alternates before the build, not after a part is short.
+
 - Keep test points and programming access on the board; test time is a recurring cost.
+
 - Decide whether parts are consigned or sourced; the two models carry different risk and administration.
 
 ## Enclosure and tooling
@@ -63,8 +70,11 @@ On a populated board, the BOM often carries more cost uncertainty than the bare 
 Tooling is where a small design change can become a large cost. The process decides the tool: 3D printing and CNC need no steel, while injection molding needs a tool whose size, cavitation, steel and finish are matched to the volume. A tool with a slide or an insert costs more than a simple open-and-close tool, and a tool built for a short pilot run is not the same as one built for years of production.
 
 - Prototype the housing before committing to steel; a fit check is cheaper than a tool change.
+
 - Right-size cavitation to the forecast, not to the largest number anyone mentioned.
+
 - Keep draft, wall thickness and gate position in the design review; they affect cycle time and scrap.
+
 - Agree the cosmetic standard: a texture or high-gloss finish may need a different tool finish and inspection.
 
 ## Test, packing and freight
@@ -79,18 +89,46 @@ But quantity is not the only variable. A larger order may move to a different pr
 
 ## How to reduce cost without hurting the build
 
-1. **Simplify before you negotiate** — Remove unnecessary layers, finishes, part variants and cosmetic requirements. A simpler design is cheaper at every stage.
-2. **Approve alternates early** — An approved alternate can avoid a broker premium and a schedule slip. Approve the part, not only the value.
-3. **Prototype the fit** — A printed or machined housing can settle connector access and mounting before a tool is cut.
-4. **Test by risk** — Spend test time where a failure would be expensive. Not every unit needs every test.
-5. **Give a real forecast** — Tool cavitation, material ordering and assembly setup all depend on the quantity you expect to buy.
+- 01
+
+### Simplify before you negotiate
+
+Remove unnecessary layers, finishes, part variants and cosmetic requirements. A simpler design is cheaper at every stage.
+
+- 02
+
+### Approve alternates early
+
+An approved alternate can avoid a broker premium and a schedule slip. Approve the part, not only the value.
+
+- 03
+
+### Prototype the fit
+
+A printed or machined housing can settle connector access and mounting before a tool is cut.
+
+- 04
+
+### Test by risk
+
+Spend test time where a failure would be expensive. Not every unit needs every test.
+
+- 05
+
+### Give a real forecast
+
+Tool cavitation, material ordering and assembly setup all depend on the quantity you expect to buy.
 
 ## What to send for a useful quote
 
 - Gerber, drill, BOM and pick-and-place files, or a clear statement of what is still missing.
+
 - Board and housing models, or measured photos with the interfaces marked.
+
 - Prototype and production quantities, and the target date.
+
 - Test, packing, labeling and compliance requirements.
+
 - Which parts you will supply and which should be sourced.
 
 With those inputs, a quote can separate the one-time and recurring costs instead of hiding them in a single number.
@@ -99,9 +137,7 @@ With those inputs, a quote can separate the one-time and recurring costs instead
 
 Send the files, quantity and test requirements. We will separate one-time and recurring costs and show what is driving the number.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
-
-[All engineering guides →](https://www.pcbmold.com/engineering-guides.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [All engineering guides](https://www.pcbmold.com/engineering-guides.html)
 
 ## Cost questions
 
@@ -133,18 +169,8 @@ Read next
 
 Schedule and material choice are not separate from cost. They are the same decision seen from another side.
 
-- **Guide** — [Lead time and MOQ without the guesswork](https://www.pcbmold.com/lead-time-moq-guide.html)
-
-- **Guide** — [PCB and enclosure materials that fit the product](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
+[ Guide Lead time and MOQ without the guesswork](https://www.pcbmold.com/lead-time-moq-guide.html) [ Guide PCB and enclosure materials that fit the product](https://www.pcbmold.com/pcb-enclosure-materials-guide.html)
 
 ## Related capabilities and comparisons
 
-[PCB fabrication & assembly →](https://www.pcbmold.com/pcb-assembly.html)
-
-[Custom electronics enclosures →](https://www.pcbmold.com/custom-electronics-enclosures.html)
-
-[Box build assembly →](https://www.pcbmold.com/box-build-assembly.html)
-
-[China vs local manufacturing →](https://www.pcbmold.com/china-vs-local-manufacturing.html)
-
-[Turnkey vs consigned assembly →](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)
+[PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [China vs local manufacturing](https://www.pcbmold.com/china-vs-local-manufacturing.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html)

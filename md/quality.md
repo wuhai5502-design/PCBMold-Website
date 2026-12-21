@@ -1,13 +1,13 @@
 ---
-title: "Quality and Inspection"
+title: "Quality and Inspection Process"
 description: "How PCBMold reviews files, checks boards and housings, and records the checks and revisions that a production build depends on."
 url: https://www.pcbmold.com/quality.html
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
-# Quality and Inspection
-
 Company
+
+# Quality and Inspection
 
 Quality starts at the file review, continues through assembly and the housing first article, and ends with an agreed check of the finished unit.
 
@@ -19,10 +19,13 @@ The review checks that the Gerbers, BOM and placement data agree, that the housi
 
 ## Checks by stage
 
-- **Incoming:** bare boards and components checked against the approved revision, part numbers and packaging.
-- **Assembly:** paste and placement checks, AOI after reflow, and X-ray where hidden joints need it.
-- **Housing:** fit check on the real board, dimensional and cosmetic checks, and a T1 review before tooling changes.
-- **Finished unit:** functional checks to the agreed procedure, labeling and packing requirements.
+- Incoming: bare boards and components checked against the approved revision, part numbers and packaging.
+
+- Assembly: paste and placement checks, AOI after reflow, and X-ray where hidden joints need it.
+
+- Housing: fit check on the real board, dimensional and cosmetic checks, and a T1 review before tooling changes.
+
+- Finished unit: functional checks to the agreed procedure, labeling and packing requirements.
 
 ## What a check looks like
 
@@ -62,10 +65,18 @@ The affected units are contained, the revision and scope are identified, and the
 
 Send the product requirement and the standard it has to meet. We will confirm the checks and the documents that apply before quoting.
 
-[Request a Quote →](https://www.pcbmold.com/request-a-quote.html)
+[Request a Quote](https://www.pcbmold.com/request-a-quote.html) [Contact the team](https://www.pcbmold.com/contact.html)
 
-[Contact the team →](https://www.pcbmold.com/contact.html)
+[How to Evaluate an Electronics Manufacturer in China →](https://www.pcbmold.com/electronics-supplier-checklist.html)
 
 ## Sample acceptance record
 
 For a connector check, record the unit ID, board revision, enclosure revision and mating plug. Specify how to confirm full seating, record pass or fail and identify the reviewer. After rework, retain both the original result and the retest.
+
+[Discuss your project →](https://www.pcbmold.com/request-a-quote.html?service=full)
+
+## Planning a factory review?
+
+List the production steps you want to see, the certificate scope you require and any equipment records needed to qualify a supplier. Confirm availability with the project contact.
+
+[Plan your review →](https://www.pcbmold.com/manufacturing-capabilities.html#review)
