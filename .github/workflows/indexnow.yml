@@ -1,0 +1,25 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - sitemap.xml
+      - .github/scripts/indexnow.py
+      - .github/workflows/indexnow.yml
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 .github/scripts/indexnow.py "$BEFORE" --submit
+        env:
+          BEFORE: ${{ github.event.before }}
