@@ -11,14 +11,6 @@ Take a schematic or a product requirement through layout, fabrication and SMT as
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
-## At a glance
-
-- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
-
-- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
-
-- About 15 days from custom design to prototype sample; dates confirmed in the quote.
-
 ## From schematic to populated board
 
 PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.
@@ -26,6 +18,14 @@ PCBMold supports PCB design and layout, bare-board fabrication, component sourci
 Start from a schematic or a product requirement; if the design already exists, send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting.
 
 Typical timing: about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
+
+## At a glance
+
+- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
+
+- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
+
+- About 15 days from custom design to prototype sample; dates confirmed in the quote.
 
 ## Typical range for the first review
 
@@ -207,9 +207,7 @@ Fabrication and assembly are two steps in the same build. These guides go deeper
 
 ## Next steps in the build
 
-[PCB and enclosure cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [Material selection guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Project cases](https://www.pcbmold.com/project-cases.html)
-
-[Prototype PCB Assembly for Small Batches →](https://www.pcbmold.com/prototype-pcb-assembly.html)
+[PCB and enclosure cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [Material selection guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Project cases](https://www.pcbmold.com/project-cases.html) [Prototype PCB Assembly for Small Batches →](https://www.pcbmold.com/prototype-pcb-assembly.html)
 
 ## From a working PCB to a finished product
 

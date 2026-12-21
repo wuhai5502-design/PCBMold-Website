@@ -11,14 +11,6 @@ Bring the board, enclosure, connectors and cables together with a defined assemb
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=box)
 
-## At a glance
-
-- One supplier for board, housing, wiring, labels and the agreed test.
-
-- Turnkey or consigned parts; the scope is fixed before the pilot build.
-
-- A documented pilot sets the assembly sequence for repeatable production.
-
 ## One unit, not a box of parts
 
 Box build brings the board, housing, wiring and controls together. The assembly sequence, fasteners, cable routing, labels and test plan are defined before the pilot, so the finished unit can be built the same way again.
@@ -26,6 +18,14 @@ Box build brings the board, housing, wiring and controls together. The assembly 
 Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
 
 Typical timing: mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
+
+## At a glance
+
+- One supplier for board, housing, wiring, labels and the agreed test.
+
+- Turnkey or consigned parts; the scope is fixed before the pilot build.
+
+- A documented pilot sets the assembly sequence for repeatable production.
 
 ## Review points
 
@@ -153,9 +153,7 @@ Assembly brings two tracks together. These guides cover the board build and the 
 
 ## Connected services
 
-[Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html) [PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Project cases](https://www.pcbmold.com/project-cases.html)
-
-[How to Estimate Electronics Manufacturing Costs →](https://www.pcbmold.com/electronics-project-cost.html)
+[Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html) [PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Project cases](https://www.pcbmold.com/project-cases.html) [How to Estimate Electronics Manufacturing Costs →](https://www.pcbmold.com/electronics-project-cost.html)
 
 ## From an idea to a production release
 

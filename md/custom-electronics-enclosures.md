@@ -11,14 +11,6 @@ Start with your PCB or a housing concept. Work through design, fit, prototype an
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=enclosure&mode=enclosure)
 
-## At a glance
-
-- Enclosure design, prototype fit and production tooling are handled by one team.
-
-- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
-
-- About 15 days to prototype and 30 days from mold start to shipment.
-
 ## From housing design to production tool
 
 We design the enclosure around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
@@ -26,6 +18,14 @@ We design the enclosure around the populated PCB, not the bare outline. Mounting
 The same review chooses the process: 3D printing or CNC for a fit check and low volume, then injection mold tooling when the design is stable and the volume can carry it.
 
 Typical timing: about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
+
+## At a glance
+
+- Enclosure design, prototype fit and production tooling are handled by one team.
+
+- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
+
+- About 15 days to prototype and 30 days from mold start to shipment.
 
 ## Design and tooling review points
 

@@ -900,14 +900,6 @@ Bring the board, enclosure, connectors and cables together with a defined assemb
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=box)
 
-## At a glance
-
-- One supplier for board, housing, wiring, labels and the agreed test.
-
-- Turnkey or consigned parts; the scope is fixed before the pilot build.
-
-- A documented pilot sets the assembly sequence for repeatable production.
-
 ## One unit, not a box of parts
 
 Box build brings the board, housing, wiring and controls together. The assembly sequence, fasteners, cable routing, labels and test plan are defined before the pilot, so the finished unit can be built the same way again.
@@ -915,6 +907,14 @@ Box build brings the board, housing, wiring and controls together. The assembly 
 Use it when you want one supplier to deliver a complete assembly rather than separate boards and housings that meet for the first time at your line.
 
 Typical timing: mold-to-shipment projects usually run about 30 days. Pilot and production dates are confirmed with the test scope. Confirm the dates in the quote.
+
+## At a glance
+
+- One supplier for board, housing, wiring, labels and the agreed test.
+
+- Turnkey or consigned parts; the scope is fixed before the pilot build.
+
+- A documented pilot sets the assembly sequence for repeatable production.
 
 ## Review points
 
@@ -1042,9 +1042,7 @@ Assembly brings two tracks together. These guides cover the board build and the 
 
 ## Connected services
 
-[Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html) [PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Project cases](https://www.pcbmold.com/project-cases.html)
-
-[How to Estimate Electronics Manufacturing Costs →](https://www.pcbmold.com/electronics-project-cost.html)
+[Lead time and MOQ](https://www.pcbmold.com/lead-time-moq-guide.html) [PCB fabrication & assembly](https://www.pcbmold.com/pcb-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Project cases](https://www.pcbmold.com/project-cases.html) [How to Estimate Electronics Manufacturing Costs →](https://www.pcbmold.com/electronics-project-cost.html)
 
 ## From an idea to a production release
 
@@ -1062,14 +1060,6 @@ Start with your PCB or a housing concept. Work through design, fit, prototype an
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=enclosure&mode=enclosure)
 
-## At a glance
-
-- Enclosure design, prototype fit and production tooling are handled by one team.
-
-- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
-
-- About 15 days to prototype and 30 days from mold start to shipment.
-
 ## From housing design to production tool
 
 We design the enclosure around the populated PCB, not the bare outline. Mounting holes, connector heights, cable bends, buttons, light pipes and service access are checked before the first prototype.
@@ -1077,6 +1067,14 @@ We design the enclosure around the populated PCB, not the bare outline. Mounting
 The same review chooses the process: 3D printing or CNC for a fit check and low volume, then injection mold tooling when the design is stable and the volume can carry it.
 
 Typical timing: about 15 days from custom design to prototype sample, and about 30 days from mold start to shipment. Tooling scope and testing can change the schedule. Confirm the dates in the quote.
+
+## At a glance
+
+- Enclosure design, prototype fit and production tooling are handled by one team.
+
+- 3D printing or CNC for fit and low volume; injection molding when the design is stable.
+
+- About 15 days to prototype and 30 days from mold start to shipment.
 
 ## Design and tooling review points
 
@@ -1232,14 +1230,6 @@ Take a schematic or a product requirement through layout, fabrication and SMT as
 
 [Request a Quote](https://www.pcbmold.com/request-a-quote.html?service=pcb)
 
-## At a glance
-
-- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
-
-- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
-
-- About 15 days from custom design to prototype sample; dates confirmed in the quote.
-
 ## From schematic to populated board
 
 PCBMold supports PCB design and layout, bare-board fabrication, component sourcing and SMT or through-hole assembly. The board is reviewed against the connectors, mounting points and housing it has to fit, so design and build decisions support the enclosure instead of arriving after it.
@@ -1247,6 +1237,14 @@ PCBMold supports PCB design and layout, bare-board fabrication, component sourci
 Start from a schematic or a product requirement; if the design already exists, send the Gerber set, BOM and placement data together. We check the stack-up, the parts and the assembly process before quoting.
 
 Typical timing: about 15 days from custom design to prototype sample. The schedule is confirmed with the files, parts and test scope. Confirm the dates in the quote.
+
+## At a glance
+
+- PCB design, fabrication, SMT/THT assembly and test are reviewed as one project.
+
+- Typical first-review range: 1–12 layers, FR-4/high-Tg, 1–2 oz copper, HASL/ENIG/OSP.
+
+- About 15 days from custom design to prototype sample; dates confirmed in the quote.
 
 ## Typical range for the first review
 
@@ -1428,9 +1426,7 @@ Fabrication and assembly are two steps in the same build. These guides go deeper
 
 ## Next steps in the build
 
-[PCB and enclosure cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [Material selection guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Project cases](https://www.pcbmold.com/project-cases.html)
-
-[Prototype PCB Assembly for Small Batches →](https://www.pcbmold.com/prototype-pcb-assembly.html)
+[PCB and enclosure cost drivers](https://www.pcbmold.com/pcb-enclosure-cost-guide.html) [Material selection guide](https://www.pcbmold.com/pcb-enclosure-materials-guide.html) [SMT vs through-hole assembly](https://www.pcbmold.com/smt-vs-through-hole-assembly.html) [Turnkey vs consigned assembly](https://www.pcbmold.com/turnkey-vs-consigned-assembly.html) [Custom electronics enclosures](https://www.pcbmold.com/custom-electronics-enclosures.html) [Box build assembly](https://www.pcbmold.com/box-build-assembly.html) [Project cases](https://www.pcbmold.com/project-cases.html) [Prototype PCB Assembly for Small Batches →](https://www.pcbmold.com/prototype-pcb-assembly.html)
 
 ## From a working PCB to a finished product
 
@@ -1764,22 +1760,6 @@ Source: https://www.pcbmold.com/project-cases.html
 
 Electronics projects that combine a custom board, a housing and an assembly step. Each case shows the parts that had to be planned together, from mounting and connector access to the final build.
 
-## How to read a case
-
-A case is not a gallery of finished parts. It is a record of the interfaces that had to agree: the board outline, the connector height, the housing opening and the order of assembly. The useful question is which decision would have been expensive to change later.
-
-Each case follows the same arc: the brief, the fit problem, the prototype check and the build scope. That makes the cases comparable even when the products are different.
-
-## What the cases have in common
-
-- The board and housing are reviewed together, not one after the other.
-
-- A physical fit sample or first article is checked before tooling.
-
-- The final assembly and test scope is agreed before the pilot.
-
-If your project has a similar interface problem, start with the case closest to your product shape; the [quote form](https://www.pcbmold.com/request-a-quote.html) can carry the same details.
-
 ## Contact & Contactless Card Reader
 
 A dual-interface reader with display, contact slot and contactless area, built with a custom housing and assembly.
@@ -1797,6 +1777,22 @@ A controller assembly showing how PCB mounting, connector openings and a two-par
 A compact USB capture unit with a custom housing, sensor window, populated PCB and cable assembly.
 
 [View product](https://www.pcbmold.com/usb-fingerprint-reader.html)
+
+## How to read a case
+
+A case is not a gallery of finished parts. It is a record of the interfaces that had to agree: the board outline, the connector height, the housing opening and the order of assembly. The useful question is which decision would have been expensive to change later.
+
+Each case follows the same arc: the brief, the fit problem, the prototype check and the build scope. That makes the cases comparable even when the products are different.
+
+## What the cases have in common
+
+- The board and housing are reviewed together, not one after the other.
+
+- A physical fit sample or first article is checked before tooling.
+
+- The final assembly and test scope is agreed before the pilot.
+
+If your project has a similar interface problem, start with the case closest to your product shape; the [quote form](https://www.pcbmold.com/request-a-quote.html) can carry the same details.
 
 ## What each case includes
 
@@ -5413,16 +5409,6 @@ Source: https://www.pcbmold.com/news.html
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
-## Topics on this page
-
-The notes fall into three groups: manufacturing decisions, project build notes, and updates to the engineering guides. They are written for a product team that has to choose a process, a material or a test scope, not for a general news feed.
-
-- Engineering decisions: sensor windows, seals, thermal paths, materials and tooling.
-
-- Build notes: how a board, housing and assembly came together in a real project.
-
-- Guide updates: new comparisons for cost, lead time, MOQ and terms.
-
 2026-12-21
 
 ## TH-01 Concept Adds Oxygen, CO and H₂S to the Display
@@ -5510,6 +5496,16 @@ Three guides follow one board from fabrication to assembly and into the tooling 
 How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow.
 
 [Read more](https://www.pcbmold.com/news-full-process-solution.html)
+
+## Topics on this page
+
+The notes fall into three groups: manufacturing decisions, project build notes, and updates to the engineering guides. They are written for a product team that has to choose a process, a material or a test scope, not for a general news feed.
+
+- Engineering decisions: sensor windows, seals, thermal paths, materials and tooling.
+
+- Build notes: how a board, housing and assembly came together in a real project.
+
+- Guide updates: new comparisons for cost, lead time, MOQ and terms.
 
 ## Between the updates
 

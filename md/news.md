@@ -9,16 +9,6 @@ updated: 2026-12-21
 
 Project notes and manufacturing updates from PCBMold: how boards, housings and assembly are planned together, and what changes when a design moves from prototype to production.
 
-## Topics on this page
-
-The notes fall into three groups: manufacturing decisions, project build notes, and updates to the engineering guides. They are written for a product team that has to choose a process, a material or a test scope, not for a general news feed.
-
-- Engineering decisions: sensor windows, seals, thermal paths, materials and tooling.
-
-- Build notes: how a board, housing and assembly came together in a real project.
-
-- Guide updates: new comparisons for cost, lead time, MOQ and terms.
-
 2026-12-21
 
 ## TH-01 Concept Adds Oxygen, CO and H₂S to the Display
@@ -106,6 +96,16 @@ Three guides follow one board from fabrication to assembly and into the tooling 
 How PCBMold connects schematic planning, PCB manufacturing, custom enclosures, assembly and final delivery in one workflow.
 
 [Read more](https://www.pcbmold.com/news-full-process-solution.html)
+
+## Topics on this page
+
+The notes fall into three groups: manufacturing decisions, project build notes, and updates to the engineering guides. They are written for a product team that has to choose a process, a material or a test scope, not for a general news feed.
+
+- Engineering decisions: sensor windows, seals, thermal paths, materials and tooling.
+
+- Build notes: how a board, housing and assembly came together in a real project.
+
+- Guide updates: new comparisons for cost, lead time, MOQ and terms.
 
 ## Between the updates
 
