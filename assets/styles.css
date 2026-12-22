@@ -721,6 +721,17 @@ input[readonly] { background: var(--soft); }
   text-decoration: none;
 }
 .whatsapp-pill:hover { background: #128c55; }
+@media (prefers-reduced-motion: no-preference) {
+  .whatsapp-pill:not(:hover, :focus-visible, :active) {
+    animation: whatsapp-pulse 2s ease-in-out infinite;
+  }
+}
+@keyframes whatsapp-pulse {
+  50% {
+    background-color: #128c55;
+    box-shadow: 0 0 14px #25d36666, 0 0 0 var(--wa-halo, 10px) #25d36655;
+  }
+}
 .wa-icon { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; background: white; }
 .wa-icon svg { width: 28px; height: 28px; fill: #25d366; }
 .wa-label { font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
@@ -738,7 +749,7 @@ input[readonly] { background: var(--soft); }
 @media (max-width: 860px) {
   .quote-grid, .service-specs, .service-process, .listing-notes:has(> div + div) { grid-template-columns: 1fr; gap: 24px; }
   .quote-aside { grid-template-columns: 1fr 1fr; }
-  .whatsapp-pill { position: static; flex: none; margin-left: auto; padding: 4px; box-shadow: none; }
+  .whatsapp-pill { --wa-halo: 5px; position: static; flex: none; margin-left: auto; padding: 4px; box-shadow: none; }
   .wa-icon { width: 40px; height: 40px; }
   .wa-icon svg { width: 24px; height: 24px; }
   .wa-label { display: none; }
